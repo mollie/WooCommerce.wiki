@@ -1,0 +1,1 @@
+Mollie Payments for WooCommerce (M4W) supports WooCommerce Subscriptions. 
