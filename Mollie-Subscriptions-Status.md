@@ -1,7 +1,7 @@
 ## The problem
 There have been reports that some subscriptions where incorrectly set to status "On-Hold" and had their payment method changed to "Manual Renewal". We suspect that the payment status update for a SEPA Direct Debit renewal payment came just a few days late (after 15 days), prompting the "Mollie Payments for WooCommerce" plugin to change the status of these subscriptions a few days too early. Developers: this is done by function checkPendingPaymentOrdersExpiration(). 
 
-This shouldn't be possible anymore because Mollie will now (May 2017) update the payment a lot earlier (changes announced via email on April 25th). Just to be sure, the June update of the "Mollie Payments for WooCommerce" plugin will only process the pending payments after 21 days. 
+This shouldn't be possible anymore because Mollie will now (May 2017) update the payment a lot earlier (changes announced via email on April 25th, confirmed by Mollie June 1st 2017). Just to be sure, the June update of the "Mollie Payments for WooCommerce" plugin will only process the pending payments after 21 days. 
 
 Despite this you still might have subscriptions with this incorrect status in your store. This tool finds those subscriptions and updates them. 
 
