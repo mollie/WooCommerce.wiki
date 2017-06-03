@@ -13,5 +13,8 @@ The M4W plugin supports [Subscription Switching](https://docs.woocommerce.com/do
 ## Changing Payment Method
 No. Will [research](https://github.com/mollie/WooCommerce/issues/118) why. 
 
+## Free trials
+Mollie doesn’t have an option to only register the payment method (IBAN details or creditcard details), so to automatically process the payment after the trial you will need a payment upfront. What you could do is set the first payment to €1 (sign-up fee), that would verify the payment method, and set the free trial to whatever you want with the renewal payment being the full amount to be charged after that.
+
 For reference:
 - [Subscription Payment Gateway Integration Guide](https://docs.woocommerce.com/document/subscriptions/develop/payment-gateway-integration/)
