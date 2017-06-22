@@ -16,6 +16,17 @@ No. Will [research](https://github.com/mollie/WooCommerce/issues/118) why.
 ## Free trials
 Mollie doesn’t have an option to only register the payment method (IBAN details or creditcard details), so to automatically process the payment after the trial you will need a payment upfront. What you could do is set the first payment to €1 (sign-up fee), that would verify the payment method, and set the free trial to whatever you want with the renewal payment being the full amount to be charged after that.
 
+## Frequently asked questions
+
+### FAQ 1: All subscriptions are set to "Manual Renewal"
+If a new subscription is automatically set to "Manual Renewal" even when the payment was paid, it might be possible that your site is in staging mode. Please see 
+[WooCommerce Subscriptions Staging Mode](https://docs.woocommerce.com/document/subscriptions-handles-staging-sites/), which explains how to see if a site is in staging mode and how to change it to live mode. This doesn't just happen when you use a staging site, these examples can also cause a site to go to staging mode:
+* move from domain.com to test.domain.com
+* move from olddomain.com to newdomain.com
+* move from domain.com/site to domain.com
+
+If your site is not in staging mode, and existing subscriptions are set to Manual Renewal for/after renewal payments, please see the [Mollie Subscription Status tool](https://github.com/mollie/WooCommerce/wiki/Mollie-Subscriptions-Status) tool.
+
 ***
 
 For reference:
