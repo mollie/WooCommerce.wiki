@@ -1,4 +1,4 @@
-Mollie Payments for WooCommerce (M4W) supports WooCommerce Subscriptions. 
+Mollie Payments for WooCommerce (MOWO) supports WooCommerce Subscriptions. 
 
 Uses the Mollie [Recurring API](https://www.mollie.com/be/docs/recurring), not the Subscriptions API. That means that:
 - a customer get's a mandate after a first successful payment. 
