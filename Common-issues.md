@@ -17,3 +17,14 @@ Search for errors like this in the debug log:
 If you see those errors, you are experiencing a known issue n GoDaddy servers. To fix this (via FTP) go to /wp-content/object-cache.php and rename that to /wp-content/object-cache-old.php. Also let GoDaddy know you are experiencing this issue and refer to the below link.
 
 [Source](https://nl.godaddy.com/community/Building-and-Managing-a-Website/fatal-error/td-p/31814)
+
+## No status updates - extended testing
+
+**WIP: Work In Progress, for internal use**
+
+If the payment status is not updated and all regular tests have not provided the cause and solution, use this list:
+* Plugins: Akismet, Google Analytics, VrouwenSysteem, WP Maintenance, WP Super Cache
+* Headway > Options > Disable Headway Caching
+* WP Debug log (wp-config.php) & PHP Notices of Warnings
+* Theme functions.php
+* Theme WooCommerce templates
