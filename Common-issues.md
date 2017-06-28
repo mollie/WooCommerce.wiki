@@ -23,7 +23,7 @@ If you see those errors, you are experiencing a known issue n GoDaddy servers. T
 **WIP: Work In Progress, for internal use**
 
 If the payment status is not updated and all regular tests have not provided the cause and solution, use this list:
-* Plugins: Akismet, Google Analytics, VrouwenSysteem, WP Maintenance, WP Super Cache
+* Plugins: Akismet, WP Maintenance, WP Super Cache
 * Headway > Options > Disable Headway Caching
 * WP Debug log (wp-config.php) & PHP Notices of Warnings
 * Theme functions.php
