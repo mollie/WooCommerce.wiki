@@ -18,7 +18,7 @@ By @afeistenauer in [Issue 99](https://github.com/mollie/WooCommerce/issues/99)
 
 Unfortunately it's not possible to change our module to support payment fees. The problem is that our module adds multiple payment methods, and the payment fee modules don't support this.
 
-What I did find was that with some programming you could add the payment fees with the Pay for Payment module ([WordPress plugin directory](https://wordpress.org/plugins/woocommerce-pay-for-payment/) or [GitHub](https://github.com/mcguffin/woocommerce-payforpayment)). You should add the following code to the plugin [Code Snippets](https://wordpress.org/plugins/code-snippets/) or add it to your functions.php file.
+What I did find was that with some programming you could add the payment fees with the Pay for Payment module ([WordPress plugin directory](https://wordpress.org/plugins/woocommerce-pay-for-payment/) or [GitHub](https://github.com/mcguffin/woocommerce-payforpayment)). You should add the following code to the plugin [Code Snippets](https://wordpress.org/plugins/code-snippets/) or add it to your functions.php file. Below an example for the creditcard payment method.
 
 ```php
 //add 8 euro's for credit card
