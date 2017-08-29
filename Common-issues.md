@@ -2,13 +2,13 @@
 There seems to be some confusion about how payments should be processed in WooCommerce. This FAQ describes how 
 the Mollie plugin for WooCommerce does this. 
 
-First, you should note that the plugin tries to log as much information as possible in the WooCommerce order notes for the individual order (WooCommerce, Orders, Edit order) and in the WooCommerce logs at WooCommerce > System status > Logs > mollie-payments-for-woocommerce.
+First, you should note that the plugin tries to log as much information as possible in the WooCommerce order notes for the individual order (WooCommerce, Orders, Edit order) and in the WooCommerce logs at WooCommerce > System status > Logs > mollie-payments-for-woocommerce. So, always view those if you aren't sure what's happening for a certain order or payment. 
 
 A failed or cancelled payment does not cancel the whole order immediately, because customers can try to place a new payment with another payment method (this is default WooCommerce functionality). The plugin will add a message about a cancelled payment to the WooCommerce order notes. An order will be cancelled automatically **later** if there is no new payment with a paid status.
 
-Please note that failed, expired and cancelled payments are handled in the same way (as cancelled orders) by the plugin. So one of those payments translate to a cancelled order, as that's the right WooCommerce status for that situation. 
+Please note that failed, expired and cancelled payments are handled in the same way (as cancelled orders) by the plugin. So all payments with those statuses translate to a cancelled payment in WooCommerce, as that's the right WooCommerce status for that situation. 
 
-It is possible that on a cancelled payment, users see a message "Order complete - Thank you. Your order has been received". This might be confusing to some users, but it is correct the **order** was received, but not the payment. If you find the text "Order Complete - Thank you. Your order has been received. " confusing I suggest you  [change it](https://nicola.blog/2015/01/21/customize-the-thank-you-page-in-woocommerce/).
+It is possible that on returning to the shop from a cancelled payment, users see a message "Order complete - Thank you. Your order has been received". This might be confusing to some users, but it is correct the **order** was received, but not the payment. If you find the text "Order Complete - Thank you. Your order has been received. " confusing I suggest you [change it](https://nicola.blog/2015/01/21/customize-the-thank-you-page-in-woocommerce/).
 
 ## Issues on staging/test sites
 There have been multiple people with issues when they copy their site to a staging or test location.
