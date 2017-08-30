@@ -32,6 +32,11 @@ If you see those errors, you are experiencing a known issue n GoDaddy servers. T
 
 [Source](https://nl.godaddy.com/community/Building-and-Managing-a-Website/fatal-error/td-p/31814)
 
+## Cancelling payments with WooCommerce Germanized
+
+The plugin "WooCommerce Germanized" has a setting "Avoid changing the payment method after ordering by the customer" in WooCommerce > Settings > Germanized > General. This makes it impossible for users to select a new payment method after cancelling the payment. Disable that if you do want customers to be able to select another payment method.
+https://monosnap.com/file/peCQDhm9Fz4bFBGg5nbKFomS9ppwf1.png
+
 ## No status updates - extended testing
 
 **WIP: Work In Progress, for internal use**
