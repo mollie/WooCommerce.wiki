@@ -47,3 +47,5 @@ If the payment status is not updated and all regular tests have not provided the
 * WP Debug log (wp-config.php) & PHP Notices of Warnings
 * Theme functions.php
 * Theme WooCommerce templates
+* Check Scheduled actions
+* WIP: Explain how to read and understand logs (If "Mollie payment tr_xxxxxxx (live) webhook call for order xxxxx" is called, webhook called correctly, other issue like "Order xxxxx does not need a payment (payment webhook tr_xxxxxxx)." Might be because of "WooCommerce - Autocomplete Orders". 
