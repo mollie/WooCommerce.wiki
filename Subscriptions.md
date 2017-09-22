@@ -7,6 +7,10 @@ Uses the Mollie [Recurring API](https://www.mollie.com/be/docs/recurring), not t
 - amount, times, interval are all flexible ([on-demand](https://www.mollie.com/be/docs/recurring#on-demand))
 - subscription management is done by WooCommerce Subscriptions, which then sends the actual renewal payment to Mollie
 
+## TODO
+Add advanced features support
+https://docs.woocommerce.com/document/subscriptions/payment-gateways/#section-3
+
 ## Switching subscriptions
 The M4W plugin supports [Subscription Switching](https://docs.woocommerce.com/document/subscriptions/switching-guide/). Check your settings in WooCommerce > Settings > Subscriptions.
 
