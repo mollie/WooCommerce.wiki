@@ -42,7 +42,7 @@ https://monosnap.com/file/peCQDhm9Fz4bFBGg5nbKFomS9ppwf1.png
 According to the developer of WP-SpamShield, the plugin should not block communications from Mollie. Unfortunately we have seen that this happens anyway. There are two ways in which you can "fix" this. The first solution will keep the WP-SpamShield anti-spam protection in place on your site except for communication from Mollie, the second will disable WP-SpamShield for all forms except WP-SpamShield, CF7 and GravityForms.
 
 * Add the [Mollie's IPs](https://help.mollie.com/hc/nl/articles/213470829-Welke-IP-adressen-gebruikt-Mollie-Vanaf-welke-IP-range-kan-ik-requests-verwachten-) to the WP-SpamShield Whitelist (Settings > WP-SpamShield > General settings).
-* Uncheck "Disable anti-spam for miscellaneous forms" in Settings > WP-SpamShield > General settings.
+* Uncheck "Disable anti-spam for miscellaneous forms" in Settings > WP-SpamShield > General settings. This is what WP-SpamShield advices themselves [(step 6 in Next Steps After Installation)](https://www.redsandmarketing.com/plugins/wp-spamshield/installation-instructions/).
 
 ## No status updates - extended testing
 
