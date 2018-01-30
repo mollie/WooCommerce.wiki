@@ -14,17 +14,17 @@ add_action( 'woocommerce_email_after_order_table', 'remove_mollie_payment_status
 
 By @afeistenauer in [Issue 99](https://github.com/mollie/WooCommerce/issues/99)
 
-## Add payment fee to payment methods
+## Add payment fee to payment methods v1
 
-Unfortunately it's not possible to change our module to support payment fees. The problem is that our module adds multiple payment methods, and the payment fee modules don't support this.
+To add a payment fee to individual payment methods in WooCommerce, you can use one of the various plugins that handle this. We have tested and recommend [WooCommerce Pay for Payment](https://wordpress.org/plugins/woocommerce-pay-for-payment/) from the WordPress plugin directory.
 
-What I did find was that with some programming you could add the payment fees with the Pay for Payment module ([WordPress plugin directory](https://wordpress.org/plugins/woocommerce-pay-for-payment/) or [GitHub](https://github.com/mcguffin/woocommerce-payforpayment)). You should add the following code to the plugin [Code Snippets](https://wordpress.org/plugins/code-snippets/) or add it to your functions.php file. Below an example for the creditcard payment method.
+## Add payment fee to payment methods v2
+
+If you prefer and have a bit of technical experience, you can also consider another solution from [GitHub](https://github.com/vyskoczilova/woocommerce-payforpayment)). You should add the following code to the plugin [Code Snippets](https://wordpress.org/plugins/code-snippets/) or add it to your functions.php file. Below an example for the creditcard payment method.
 
 ```php
-//add 8 euro's for credit card
 function mollie_creditcard_amount ($cost, $calculation_base, $current_gateway, $taxable, $include_taxes, $tax_class)
 {
-    // CreditCard costs 25 cents + 2.8%
     return 8;
 }
 add_filter("woocommerce_pay4pay_mollie_wc_gateway_creditcard_amount", "mollie_creditcard_amount", 10, 6);
