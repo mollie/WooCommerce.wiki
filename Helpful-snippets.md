@@ -31,3 +31,17 @@ add_filter("woocommerce_pay4pay_mollie_wc_gateway_creditcard_amount", "mollie_cr
 ```
 
 Source: [Issue 24](https://github.com/mollie/WooCommerce/issues/24#issuecomment-321209910)
+
+## Change 'Payment completed by' text on return page.
+
+The below snippet will shorten the 'Payment completed by' by text on the return page for iDEAL, Sofort, Direct Debit and bank transfer payments. The IBAN and BIC are omitted. 
+
+```
+function mollie_payments_change_payment_completed_text( $translated_text ) {
+if ( $translated_text == 'Payment completed by <strong>%s</strong> (IBAN (last 4 digits): %s, BIC: %s)' ) {
+$translated_text = 'Payment completed by <strong>%s</strong>.';
+}
+return $translated_text;
+}
+add_filter( 'gettext', 'mollie_payments_change_payment_completed_text', 20 );
+```
