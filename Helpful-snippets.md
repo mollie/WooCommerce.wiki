@@ -2,7 +2,7 @@ Want to make small changes to the "Mollie Payments for WooCommerce" plugin? Use 
 
 ***
 
-## remove notice in emails with uncertain payment status
+## Remove notice in emails with uncertain payment status
 
 ```
 function remove_mollie_payment_status_message_in_mails(){
