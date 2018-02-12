@@ -20,7 +20,9 @@ To add a payment fee to individual payment methods in WooCommerce, you can use o
 
 At the moment we have tested and can recommend [Payment Gateway Based Fees and Discounts for WooCommerce](https://wordpress.org/plugins/checkout-fees-for-woocommerce/). Other plugins might also work.
 
-We can't recommend [WooCommerce Pay for Payment](https://wordpress.org/plugins/woocommerce-pay-for-payment/) as we have noticed [PHP fatal errors](https://wordpress.org/support/topic/unsupported-operand-types-2/) with that plugin. [WooCommerce Extra Charges To Payment Gateway (Standard)](https://wordpress.org/plugins/woocommerce-extra-charges-to-payment-gateways/) doesn't support Mollie Payments in the free version.
+We also recommend [WooCommerce Pay for Payment 2.0.7 and up](https://wordpress.org/plugins/woocommerce-pay-for-payment/).
+
+[WooCommerce Extra Charges To Payment Gateway (Standard)](https://wordpress.org/plugins/woocommerce-extra-charges-to-payment-gateways/) doesn't support Mollie Payments in the free version.
 
 If you prefer and have a bit of technical experience, you can also consider another solution from [GitHub](https://github.com/vyskoczilova/woocommerce-payforpayment)). You should add the following code to the plugin [Code Snippets](https://wordpress.org/plugins/code-snippets/) or add it to your functions.php file. Below an example for the creditcard payment method.
 
