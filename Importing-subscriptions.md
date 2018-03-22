@@ -10,7 +10,12 @@ It's possible to import existing SEPA direct debit (recurring) payments into a W
 
 * The CSV file should use quotes like "data" to wrap information in a CSV column. 
 
-*
+## Also importing other data
+It's possible to also import other customer or subscription data into WordPress. This data will be added to the user or subscription that will be created for the import, as custom user meta or custom post meta (for subscriptions). 
+
+Please note that adding other customer data will increase the size of the CSV file and can result in server timeouts on less performant servers. Therefor, only add the customer data that is essential to your website or business. 
+
+Adding custom data to the WordPress database on import does not immediately make this data visible in the WordPress UI. To show this custom meta in the user edit view or the subscription edit view, you will need to do additional programming. This page about [Custom Fields](https://codex.wordpress.org/Custom_Fields#Displaying_Custom_Fields) is a good starting point if you haven't done this before. 
 
 
 
