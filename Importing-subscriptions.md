@@ -19,6 +19,8 @@ Adding custom data to the WordPress database on import does not immediately make
 
 To add other information to the WooCommerce subscription, add that information (string of text) to the CSV row for that subscription with a prefix of `custom_post_meta_` and then your preferred post meta key for that information. So a complete column header could be `custom_post_meta__my_custom_field`. 
 
+To add other information to the WooCommerce customer/WordPress user, add that information (string of text) to the CSV row for that subscription with a prefix of `custom_user_meta_` and then your preferred user meta key for that information. So a complete column header could be `custom_user_meta__my_custom_field`. 
+
 
 
 
