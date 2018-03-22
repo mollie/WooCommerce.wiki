@@ -10,6 +10,28 @@ It's possible to import existing SEPA direct debit (recurring) payments into a W
 
 * The CSV file should use quotes like "data" to wrap information in a CSV column. 
 
+* During the import, keep a close eye on the logs as success and failure is communicated there. The logs can be found at WooCommerce > System status > Logs > mollie-payments-for-woocommerce.
+
+* The script will automatically try to [create a mandate](https://www.mollie.com/nl/docs/reference/mandates/create) for the recurring payment, so subscription renewals payments are processed automatically. You do not have to create the mandates yourself! If this fails for a subscription import, this will be communicated in the logs at WooCommerce > System status > Logs > mollie-payments-for-woocommerce.
+
+* For subscriptions in WooCommerce, a WordPress user account is required. The script will try to create one for every subscription. 
+
+* All subscription products that you will import will need to be created in WooCommerce before the import. The ID of those products will need to be added to the CSV.
+
+* WooCommerce, WooCommerce Subscriptions and Mollie Payments for WooCommerce needs to be completely set up before the import. Test imports should be done with Mollie Payments for WooCommerce set to test mode, so "Enable test mode" should be checked and the final production import should be done with "Enable test mode" unchecked (on the correct live API key. You can not change your API key after the subscriptions are imported, as the mandates are connected to that single API key. 
+
+## Required data
+
+
+* customer_iban 
+* customer_bic
+* customer_email - required for creating the mandatory WordPress account, if unknown, add fake but unique emails to the CSV.
+
+## Optional data
+
+* order_shipping (integer) - an amount for the shipping costs. Now uses default description "Verzendkosten" on the subscription and default tax "21%". For other descriptions or tax rates, contact mollie@paytium.nl. 
+* customer_bank_name - not required, add if the actual name connected to the IBAN account is known. Otherwise we will use shipping first name + shipping last name. 
+
 ## Importing other data
 It's possible to also import other customer or subscription data into WordPress. This data will be added to the user or subscription that will be created for the import, as custom user meta or custom post meta (for subscriptions). 
 
