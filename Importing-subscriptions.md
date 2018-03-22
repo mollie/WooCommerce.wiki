@@ -26,6 +26,9 @@ It's possible to import existing SEPA direct debit (recurring) payments into a W
 * customer_iban 
 * customer_bic
 * customer_email - required for creating the mandatory WordPress account, if unknown, add fake but unique emails to the CSV.
+* billing_interval
+* billing_period
+* next_payment_date - WooCommerce Subscriptions can;t handle subscriptions with a date in the past, so next_payment_date should be at least 24 hours in the future from the current date (today+24 hours). The script will automatically adjust older dates to today+24 hours.
 
 ## Optional data
 
