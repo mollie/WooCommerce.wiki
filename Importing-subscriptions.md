@@ -6,7 +6,7 @@ It's possible to import existing SEPA direct debit (recurring) payments into a W
 
 * Importing with other import plugins or tools for WooCommerce or WooCommerce Subscriptions is not possible, as these do not handle the payments part for Mollie.
 
-* PHP and WordPress coding experience is required. It is likely that custom modifications have to be made to this PHP script to allow it to better fit your situation and data. 
+* PHP and WordPress coding experience is required. It is likely that custom modifications have to be made to this PHP script to allow it to better fit your situation and data. If you have a non-default WordPress installation you might need to update the WordPress file includes at the beginning of the script. 
 
 * The data that is required, is a combination of customer (general, billing, shipping) data for WooCommerce and payment information for Mollie (IBAN, BIC etc).
 
@@ -24,7 +24,7 @@ It's possible to import existing SEPA direct debit (recurring) payments into a W
 
 * For subscriptions in WooCommerce, a WordPress user account is required. The script will try to create one for every subscription. 
 
-* All subscription products that you will import will need to be created in WooCommerce before the import. The ID of those products will need to be added to the CSV.
+* All subscription products that you will import will need to be created in WooCommerce before the import. The ID of those products will need to be added to the CSV. If you want to use another product ID during testing, create a database option in WordPress with key 'davdebcom_import_test_product' and as value set the product ID.
 
 * WooCommerce, WooCommerce Subscriptions and Mollie Payments for WooCommerce needs to be completely set up before the import. Test imports should be done with Mollie Payments for WooCommerce set to test mode, so "Enable test mode" should be checked and the final production import should be done with "Enable test mode" unchecked (on the correct live API key. You can not change your API key after the subscriptions are imported, as the mandates are connected to that single API key. 
 
@@ -43,7 +43,10 @@ It's possible to import existing SEPA direct debit (recurring) payments into a W
 
 So after completing the import, it is a good idea to check the logs for the message "IMPORT FAILED". Check all logs for all days that you imported. Use CTRL + F or CMD + F shortcuts to quickly search long log files for that message. Read why the subscription import failed in the log, adjust the subscription data in a new CSV (with all failed subscriptions) and try importing those failed subscriptions again. 
 
-
+* When starting the production import after testing, a few changes need to be made to the script.
+    * At the beginning of the script find `$mollie_test` and change this to false. The API status is hardcoded into the script to make sure that imports aren't accidentally done on the live API when Mollie Payments for WooCommerce is set to live. Changing this value will mean that imports are added to the Mollie live API on the next import. 
+    * In the WordPress options database table create a new option `davdebcom_import_status` and set the value to live.
+   * The counter needs a reset when you restart the import on production. In the options database remove the following key `davdebcom_import_counter`.
 
 ## Tips
 
