@@ -1,5 +1,7 @@
 It's possible to import existing SEPA direct debit (recurring) payments into a WooCommerce shop with WooCommerce Subscriptions and Mollie Payments for WooCommerce if all required information is available. The import can be done if all required data is available in a CSV file in the correct format. Mollie provides a PHP script which can then process the CSV file and import the data into WooCommerce in the correct way. 
 
+Get the script from the gist: '[Mollie Payments & WooCommerce Subscriptions import](https://gist.github.com/davdebcom/c4ac989bfd9b9c3ad071ffcd056ee1b7)'.
+
 ## Introduction
 
 * Importing existing credit card (recurring) payments is not possible. 
