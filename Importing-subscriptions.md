@@ -26,7 +26,7 @@ It's possible to import existing SEPA direct debit (recurring) payments into a W
 
 * All subscription products that you will import will need to be created in WooCommerce before the import. The ID of those products will need to be added to the CSV. If you want to use another product ID during testing, create a database option in WordPress with key 'davdebcom_import_test_product' and as value set the product ID.
 
-* WooCommerce, WooCommerce Subscriptions and Mollie Payments for WooCommerce needs to be completely set up before the import. Test imports should be done with Mollie Payments for WooCommerce set to test mode, so "Enable test mode" should be checked and the final production import should be done with "Enable test mode" unchecked (on the correct live API key. You can not change your API key after the subscriptions are imported, as the mandates are connected to that single API key. 
+* WooCommerce, WooCommerce Subscriptions and Mollie Payments for WooCommerce needs to be completely set up before the import. Test imports should be done with Mollie Payments for WooCommerce set to test mode, so "Enable test mode" should be checked and the final production import should be done with "Enable test mode" unchecked (on the correct live API key). You can not change your API key after the subscriptions are imported, as the mandates are connected to that single API key. 
 
 ## Import workflow
 * The import script can be called via a cron job (to automate things). If you don't have a lot of experience with cron jobs, consider a service like easycron.com. 
@@ -40,6 +40,8 @@ It's possible to import existing SEPA direct debit (recurring) payments into a W
 * Only when you see "IMPORT FAILED" the import of a subscription is completely failed. With message "ERROR" the script will try to fix the import by switching the subscription to "manual renewal" instead of "Automatic renewal with SEPA". This will all be described in the logs.
 
 * If a one subscription import permanently fails, the script will continue with the next subscription import on the next load.
+
+* When the script is set to test, it uses a dummy email as customer e-mail, to make sure that actual customers don't get any emails during import (even if you disabled emails as described above). Change this email address to one you have access too, so emails with customer details aren't sent to '@example.com'. E-mails set here need to be unique, as they are used for the WordPress users too. Therefor `+microtime()`is added. Gmail support these kind of emails. If your system does not, those emails will probably bounce. The email can be changed at the top of function `davdebcom_import_create_user()`.
 
 So after completing the import, it is a good idea to check the logs for the message "IMPORT FAILED". Check all logs for all days that you imported. Use CTRL + F or CMD + F shortcuts to quickly search long log files for that message. Read why the subscription import failed in the log, adjust the subscription data in a new CSV (with all failed subscriptions) and try importing those failed subscriptions again. 
 
@@ -55,21 +57,44 @@ So after completing the import, it is a good idea to check the logs for the mess
 * Download the script and place it in te root of the website. 
 * In the same location add a file with name subscriptions.csv (if needed, the name can be changed in the script).
 
-## Required data
+## Required data/columns in CSV
 
-
-* customer_iban 
-* customer_bic
 * customer_email - required for creating the mandatory WordPress account, if unknown, add fake but unique emails to the CSV.
+* customer_iban - example: NL00INGB0000000000
+* customer_bic - example: INGBNL2A
 
-* billing_interval
-* billing_period
-* next_payment_date - WooCommerce Subscriptions can't handle subscriptions with a date in the past, so next_payment_date should be at least 48 hours in the future from the current date (today+48 hours). The script will automatically adjust older dates to today+7 days.
+* shipping_company
+* shipping_first_name
+* shipping_last_name
+* shipping_address_1
+* shipping_address_2
+* shipping_postcode
+* shipping_city
+* shipping_country
 
-## Optional data
+* billing_company
+* billing_first_name
+* billing_last_name
+* billing_address_1
+* billing_address_2
+* billing_postcode
+* billing_city
+* billing_country
 
-* order_shipping (integer) - an amount for the shipping costs. Now uses default description "Verzendkosten" on the subscription and default tax "21%". For other descriptions or tax rates, contact mollie@paytium.nl. 
-* customer_bank_name - not required, add if the actual name connected to the IBAN account is known. Otherwise we will use shipping first name + shipping last name. 
+* billing_phone
+* billing_email
+
+* start_date - example format: 2018-09-21 0:00:00.
+* last_payment_date - example format: 2018-09-21 0:00:00.
+* next_payment_date - example format: 2018-09-21 0:00:00. WooCommerce Subscriptions can't handle subscriptions with a date in the past, so next_payment_date should be at least 48 hours in the future from the current date (today+48 hours). The script will automatically adjust older dates to today+7 days.
+
+* billing_interval - unit of time, for "1 year(s)" this would be 1.
+* billing_period - time period, for "1 year(s)", this would be year. Options: year, month, day.
+
+* product_id (integer) - WooCommerce subscription product ID
+* order_shipping (integer) - an amount for the shipping costs. Now uses default description "Verzendkosten" on the subscription and default tax "21%". For other descriptions or tax rates, contact mollie@paytium.nl.
+
+
 
 ## Importing other data
 It's possible to also import other customer or subscription data into WordPress. This data will be added to the user or subscription that will be created for the import, as custom user meta or custom post meta (for subscriptions). 
