@@ -88,7 +88,7 @@ So after completing the import, it is a good idea to check the logs for the mess
 * last_payment_date - example format: 2018-09-21 0:00:00.
 * next_payment_date - example format: 2018-09-21 0:00:00. WooCommerce Subscriptions can't handle subscriptions with a date in the past, so next_payment_date should be at least 48 hours in the future from the current date (today+48 hours). The script will automatically adjust older dates to today+7 days.
 
-* billing_interval - unit of time, for "1 year(s)" this would be 1.
+* billing_interval - unit of time, for "1 year(s)", this would be 1.
 * billing_period - time period, for "1 year(s)", this would be year. Options: year, month, day.
 
 * product_id (integer) - WooCommerce subscription product ID
