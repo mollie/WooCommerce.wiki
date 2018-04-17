@@ -48,11 +48,12 @@ According to the developer of WP-SpamShield, the plugin should not block communi
 * Add the [Mollie's IPs](https://help.mollie.com/hc/nl/articles/213470829-Welke-IP-adressen-gebruikt-Mollie-Vanaf-welke-IP-range-kan-ik-requests-verwachten-) to the WP-SpamShield Whitelist (Settings > WP-SpamShield > General settings).
 * Uncheck "Disable anti-spam for miscellaneous forms" in Settings > WP-SpamShield > General settings. This is what WP-SpamShield advices themselves [(step 6 in Next Steps After Installation)](https://www.redsandmarketing.com/plugins/wp-spamshield/installation-instructions/).
 
-## No status updates - extended testing
+## No status updates and extended testing manual
 
 **WIP: Work In Progress, for internal use**
 
 If the payment status is not updated and all regular tests have not provided the cause and solution, use this list:
+* Update settings to refresh cache (WooCommerce > Settings > Checkout)
 * Plugins: Akismet, WP Maintenance, WP Super Cache
 * Headway > Options > Disable Headway Caching
 * WP Debug log (wp-config.php) & PHP Notices of Warnings
