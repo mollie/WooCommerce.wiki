@@ -1,3 +1,9 @@
+## Issues with Polylang or other multilanguage plugins
+
+To use Polylang with WooCommerce and Mollie Payments for WooCommerce, it is required to also have [Polylang for WooCommerce](https://polylang.pro/products/). If you are using another multilanguage plugin (such as WPML), we also strongly recommend also getting the (often commercial) version that explicitly supports WooCommerce. 
+
+These "upgrades" make important changes to allow a better integration of multilanguage plugins with WooCommerce, and your site might break without them. We have seen this multiple times. 
+
 ## How are payments processed
 There seems to be some confusion about how payments should be processed in WooCommerce. This FAQ describes how 
 the Mollie plugin for WooCommerce does this. 
