@@ -1,3 +1,14 @@
+## Communicating with Mollie failed
+
+Please check the following conditions. You can ask your webhoster/system administrator to help with this.
+
+- Please check if you've inserted your API key correctly.
+- Make sure outside connections to **https://api.mollie.com** are not blocked, for example in a site or server firewall.
+- Make sure [SSL v3 is disabled on your server](http://disablessl3.com/), Mollie does not support it anymore.
+- Make sure your server is up-to-date and the latest security patches have been installed.
+
+Please contact [info@mollie.com](info@mollie.com) if this still does not fix your problem.
+
 ## Issues with Polylang or other multilanguage plugins
 
 To use Polylang with WooCommerce and Mollie Payments for WooCommerce, it is required to also have [Polylang for WooCommerce](https://polylang.pro/products/). If you are using another multilanguage plugin (such as WPML), we also strongly recommend also getting the (often commercial) version that explicitly supports WooCommerce. 
