@@ -2,7 +2,7 @@
 
 Please check the following conditions. You can ask your webhoster/system administrator to help with this.
 
-- Please check if you've inserted your API key correctly.
+- Please check if you've inserted your API key's correctly, find them in [Profiles](https://www.mollie.com/dashboard/settings/profiles).
 - Make sure outside connections to **https://api.mollie.com** are not blocked, for example in a site or server firewall.
 - Make sure [SSL v3 is disabled on your server](http://disablessl3.com/), Mollie does not support it anymore.
 - Make sure your server is up-to-date and the latest security patches have been installed.
