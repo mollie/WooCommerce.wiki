@@ -1,6 +1,6 @@
 WIP WIP WIP
 
-Starting with version 4.0 the Mollie Payments for WooCommerce plugin will require PHP 5.6. This is required for the new Mollie API v2, which adds the ability for multi-currency payments. 
+Starting with version 4.0 the Mollie Payments for WooCommerce plugin will require PHP 5.6. This is required for the new Mollie API v2, which supports multicurrency payments. 
 
 ### How to upgrade to PHP 5.6 or higher
 
