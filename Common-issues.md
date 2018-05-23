@@ -33,6 +33,10 @@ In the case of open payments, the Mollie plugin already changes the title of the
 
 Also, for cancelled payments, review your settings at WooCommerce > Settings > Checkout > Mollie > Order status after cancelled payment. 
 
+## Unable to communicate with Mollie
+## Failed to connect to api.mollie.nl port 443: Connection refused.
+Please contact your hoster 
+
 ## Issues on staging/test sites
 There have been multiple people with issues when they copy their site to a staging or test location.
 * WooCommerce Subscriptions: all payments are on Manual Renewal, see [this FAQ](https://github.com/mollie/WooCommerce/wiki/Subscriptions)
