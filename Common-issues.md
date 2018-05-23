@@ -33,9 +33,15 @@ In the case of open payments, the Mollie plugin already changes the title of the
 
 Also, for cancelled payments, review your settings at WooCommerce > Settings > Checkout > Mollie > Order status after cancelled payment. 
 
-## Unable to communicate with Mollie
-## Failed to connect to api.mollie.nl port 443: Connection refused.
-Please contact your hoster 
+## Unable to communicate with Mollie, Failed to connect to api.mollie.com
+
+Please contact your hoster, this is probably a server configuration issue. You can send the below explanation. 
+
+A hoster might try to connect to api.mollie.com via the terminal, but that doesn't for 100% mean that the website can connect to api.mollie.com too. There is a difference between a curl request via PHP and a curl request via the terminal. The request via PHP might encounter a firewall that the request via the terminal does not. 
+
+The hoster needs to double-check that a curl request **via PHP** to port 443 on api.mollie.com works. Lot's of [discussions](https://www.google.nl/search?q=proxy_fcgi%3Aerror+failed+to+make+connection+to+backend+&oq=proxy_fcgi%3Aerror+failed+to+make+connection+to+backend) online points to this being a server configuration issue. 
+
+
 
 ## Issues on staging/test sites
 There have been multiple people with issues when they copy their site to a staging or test location.
