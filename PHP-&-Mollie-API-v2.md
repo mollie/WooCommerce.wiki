@@ -21,7 +21,7 @@ How PHP can be updated depends on your host. You can either ask your hoster to u
 
 [Overview of popular hosts, by Yoast.](https://kb.yoast.com/kb/how-to-update-your-php-version/)
 
-You will need to make sure your website supports this PHP version. The latest version of WordPress and WordPress plugins should run perfectly on a higher PHP version, but outdated plugins might have issues. Make sure that you review your website after updating the PHP version. 
+You will need to make sure your website supports this PHP version. The latest version of WordPress, WooCommerce and other WordPress plugins should run perfectly on a higher PHP version, but outdated plugins might have issues. Make sure that you review your website after updating the PHP version. 
 
 ### What to do if you can't upgrade PHP
 First of all, is there really a good reason why you can't upgrade? Should you consider moving to another host? If you really can't update PHP, select your situation below. You will basically keep using the 3.x version of the plugin. Do note: you will not have access to bug fixes or new features in the plugin or gt any of the benefits of the new Mollie API v2. 
