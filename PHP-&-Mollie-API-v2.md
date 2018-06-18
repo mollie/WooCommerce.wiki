@@ -24,9 +24,7 @@ How PHP can be updated depends on your host. You can either ask your hoster to u
 You will need to make sure your website supports this PHP version. The latest version of WordPress and WordPress plugins should run perfectly on a higher PHP version, but outdated plugins might have issues. Make sure that you review your website after updating the PHP version. 
 
 ### What to do if you can't upgrade PHP
-First of all, is there really a good reason why you can't upgrade? Should you consider moving to another host?
-
-If you really can't update PHP, select your situation below.
+First of all, is there really a good reason why you can't upgrade? Should you consider moving to another host? If you really can't update PHP, select your situation below. You will basically keep using the 3.x version of the plugin. Do note: you will not have access to bug fixes or new features in the plugin or gt any of the benefits of the new Mollie API v2. 
 
 #### I'm still using version 3.0.x of the Mollie plugin
 Do nothing! Do not update the Mollie Payments for WooCommerce plugin to version 4.0 until you can upgrade to at least PHP 5.6.
