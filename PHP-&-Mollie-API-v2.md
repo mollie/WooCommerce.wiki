@@ -44,4 +44,5 @@ To install the old version:
 2. Scroll down to "PREVIOUS VERSIONS", in the dropdown select 3.0.5 and click "Download".
 3. Go to WordPress > Plugins > Add new > Upload plugin
 4. Select "Choose File" and select the ZIP archive you just downloaded on your computer
-5. Click "Install Now", activate the plugin
+5. Click "Install Now"
+6. Activate the plugin
