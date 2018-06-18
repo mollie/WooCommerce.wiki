@@ -11,35 +11,37 @@ Non-technical explanation: Mollie wants to be able to use new technologies which
 
 Version 4.0 of the plugin works with the Mollie API v2. The plugin uses the Mollie API PHP client to communicate with the Mollie API. The API PHP client requires the usage of PHP 5.6. 
 
-There are other reasons to update to at least PHP 5.6 (or better yet, PHP 7+): speed and security.
-
-Have a look at this recommended article by Joost de Valk of the Yoast plugin: 
+There are other reasons to update to at least PHP 5.6 (or better yet, PHP 7+): speed and security. Read this recommended article by Joost de Valk of the Yoast plugin: 
 [Whipping your hosting into shape](https://yoast.com/whipping-your-hosting-into-shape/)
 
 ### How to upgrade to PHP 5.6 or higher
 How PHP can be updated depends on your host. You can either ask your hoster to upgrade the PHP version on your account, or upgrade it yourself if you know how, and have enough privileges. 
 
 [Email for your hoster, by Yoast.](https://kb.yoast.com/kb/example-mail-to-request-your-host-updating-your-php-version/)
+
 [Overview of popular hosts, by Yoast.](https://kb.yoast.com/kb/how-to-update-your-php-version/)
 
 You will need to make sure your website supports this PHP version. The latest version of WordPress and WordPress plugins should run perfectly on a higher PHP version, but outdated plugins might have issues. Make sure that you review your website after updating the PHP version. 
 
 ### What to do if you can't upgrade PHP
-First of all, is there really a good reason why you can't update? Should you consider moving to another host?
+First of all, is there really a good reason why you can't upgrade? Should you consider moving to another host?
 
 If you really can't update PHP, select your situation below.
 
-#### I'm still using version 3.0 of the Mollie plugin
-Do nothing! Do not update the Mollie Payments for WooCommerce plugin to version 4.0 until you can update PHP to at least 5.6. 
+#### I'm still using version 3.0.x of the Mollie plugin
+Do nothing! Do not update the Mollie Payments for WooCommerce plugin to version 4.0 until you can upgrade to at least PHP 5.6.
 
 #### I've updated to 4.0 and can't update PHP, now getting issues...
-Download and install the old plugin version, 3.0.5 and keep using that until you can update to at least PHP 5.6. Do install the old version:
+Download and install the old plugin version, 3.0.5 and keep using that until you can update to at least PHP 5.6. If you can not access your WordPress admin anymore, first, remove the Mollie plugin (information will not be lost) via FTP.
 
+To remove Mollie Payments for WooCommerce via FTP:
+1. Login to FTP with your favourite FTP program
+2. Navigate to `wp-content/plugins`
+3. Find and remove the folder `mollie-payments-for-woocommerce`
 
+To install the old version:
 1. Go to [WordPress.org](https://wordpress.org/plugins/mollie-payments-for-woocommerce/advanced/).
 2. Scroll down to "PREVIOUS VERSIONS", in the dropdown select 3.0.5 and click "Download".
-2. Go to WordPress > Plugins > Installed Plugins
-3. Find "Mollie Payments for WooCommerce", deactivate and remove it
-4. Go to WordPress > Plugins > Add new > Upload plugin
-5. Select "Choose File" and select the ZIP archive you just downloaded on your computer
-6. Click "Install Now", activate the plugin
+3. Go to WordPress > Plugins > Add new > Upload plugin
+4. Select "Choose File" and select the ZIP archive you just downloaded on your computer
+5. Click "Install Now", activate the plugin
