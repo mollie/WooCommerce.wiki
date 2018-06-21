@@ -39,7 +39,7 @@ To remove Mollie Payments for WooCommerce via FTP:
 
 To install the old version:
 1. Go to [WordPress.org](https://wordpress.org/plugins/mollie-payments-for-woocommerce/advanced/).
-2. Scroll down to "PREVIOUS VERSIONS", in the dropdown select 3.0.5 and click "Download".
+2. Scroll down to "PREVIOUS VERSIONS", in the dropdown select 3.x and click "Download".
 3. Go to WordPress > Plugins > Add new > Upload plugin
 4. Select "Choose File" and select the ZIP archive you just downloaded on your computer
 5. Click "Install Now"
