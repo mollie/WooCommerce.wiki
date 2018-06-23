@@ -1,5 +1,7 @@
 Starting with version 4.0 the Mollie Payments for WooCommerce plugin will require PHP 5.6. This is required for the new Mollie API v2, which supports multicurrency payments. 
 
+[WooCommerce actually recommends PHP 7 or higher](https://docs.woocommerce.com/document/server-requirements/). 
+
 ### Why should I care about API v2?
 The biggest benefit to merchants it that API v2 fully supports multicurrency. You can create payments, subscriptions, and refunds in non-EUR currencies. Your account will still be settled in EUR, so new fields have been added in the API to reflect the settlement amount for various resources.
 
