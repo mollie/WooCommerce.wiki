@@ -12,7 +12,7 @@ Non-technical explanation: Mollie wants to be able to use new technologies which
 Version 4.0 of the plugin works with the Mollie API v2. The plugin uses the Mollie API PHP client to communicate with the Mollie API. The API PHP client requires the usage of PHP 5.6. 
 
 There are other reasons to update to at least PHP 5.6 (or better yet, PHP 7+): speed and security. Read this recommended article by Joost de Valk of the Yoast plugin: 
-[Whipping your hosting into shape](https://yoast.com/whipping-your-hosting-into-shape/)
+[Whipping your hosting into shape](https://yoast.com/whipping-your-hosting-into-shape/) and the [WooCommerce documentation](https://docs.woocommerce.com/document/how-to-update-your-php-version/).
 
 ### How to upgrade to PHP 5.6 or higher
 How PHP can be updated depends on your host. You can either ask your hoster to upgrade the PHP version on your account, or upgrade it yourself if you know how, and have enough privileges. 
