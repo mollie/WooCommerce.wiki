@@ -8,8 +8,8 @@ Multicurrency in WooCommerce can be achieved in 3 ways:
 2. Shop's use a default currency other than EUR in WooCommerce. When our plugin is updated to use API v2, this will be supported by WooCommerce & Mollie out of the box. This is NOT multicurrency of course. Just 'other than EUR currency'.
 3. Shop's show prices in various currencies (other than EUR) and shop-customers can also checkout in those currencies. This is the real deal, full multicurrency. WooCommerce does not support this by default, and Mollie API v2 does. Shop-owners will need to use third party plugins to add support for this in WooCommerce, and hopefully this will work together with our updated plugin.
 
-| Plugin | Installs | WooSubs | Basic test |
-| --- | --- | ---  | ---  |
+| Plugin | Installs | WooSubs | Status | Costs | 
+| --- | --- | ---  | ---  | --- |
 |[WooCommerce Multilingual](https://wordpress.org/plugins/woocommerce-multilingual/)| 80k | Needs test | tested & seems compatible | 
 |[WooCommerce Currency Switcher](https://wordpress.org/plugins/woocommerce-currency-switcher/)| 30k | Needs test | tested & seems compatible | 
 |[WooCommerce Price Based on Country](https://wordpress.org/plugins/woocommerce-product-price-based-on-countries/)| 9k | Needs test | tested & seems compatible |
