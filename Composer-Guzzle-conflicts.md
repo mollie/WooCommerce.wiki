@@ -1,6 +1,8 @@
-> I don’t think that is the issue, but actually that the plugin Leadpages plugin also uses the library Guzzle, but a different version. Could you temporarily disable the Leadpages plugin and check if the error is then gone?
+Mollie Payments for WooCommerce uses the lirbary Guzzle for handling communication with the Mollie API. Some other WordPress plugins also use Guzzle, but a different version. This can result into conflicts when the Mollie plugin requires another version. Please update all plugins to the latest versions to make sure that they all use the latest version of the required libraries.  
 
-> Are you using the latest version of the Leadpages plugin? If there is a newer version that has the latest Guzzle version, this might also solve the issue.
+At the moment the Mollie plugin uses Guzzle 6.3.3.
 
+Plugins that can cause conflicts:
 - Leadpages
-- Klarna
+- Klarna, uses Guzzle 5.3.1
+- ConstantContact
