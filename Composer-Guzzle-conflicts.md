@@ -6,3 +6,6 @@ Plugins that can cause conflicts:
 - Leadpages
 - Klarna, uses Guzzle 5.3.1
 - ConstantContact
+
+Fixed:
+- Cardinity (updated within 24 hours)
