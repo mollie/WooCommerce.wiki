@@ -4,7 +4,7 @@ At the moment the Mollie plugin uses Guzzle 6.3.3.
 
 Plugins that can cause conflicts:
 - Leadpages
-- Klarna, uses Guzzle 5.3.1
+- Klarna, uses Guzzle 5.3.1. Part of Klarna's SDK, they will not be updating it as that plugin is retired and will be replaced by [Klarna Checkout for WooCommerce](wordpress.org/plugins/klarna-checkout-for-woocommerce.). [Users are asked to migrate to the new plugin which does not use Guzzle.](https://docs.woocommerce.com/document/moving-v2-v3-klarna/)
 - ConstantContact
 
 Fixed:
