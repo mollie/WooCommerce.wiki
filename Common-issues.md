@@ -9,6 +9,15 @@ Please check the following conditions. You can ask your webhoster/system adminis
 
 Please contact [info@mollie.com](info@mollie.com) if this still does not fix your problem.
 
+## Don't show all credit card icons in checkout
+
+The icons in checkout are of the format SVG. That means that they can be edited via CSS. To remove, for example, the last icon, use this CSS:
+
+`.payment_method_mollie_wc_gateway_creditcard img {
+clip-path: inset(0 27px 0 0);
+margin-right: -30px;
+}`
+
 ## Issues with Polylang or other multilanguage plugins
 
 To use Polylang with WooCommerce and Mollie Payments for WooCommerce, it is required to also have [Polylang for WooCommerce](https://polylang.pro/products/). If you are using another multilanguage plugin (such as WPML), we also strongly recommend also getting the (often commercial) version that explicitly supports WooCommerce. 
