@@ -1,6 +1,5 @@
-# All issues with Guzzle should be fixed in Mollie Payments for WooCommerce 4.0.1 which will be available as an update in the WordPress dashboard starting August 6th.
-
-=== BELOW INFORMATION IS OUTDATED ===
+=== Update: reverted to older version of Mollie API PHP client in Mollie Payments for WooCommerce 4.0.2, because the supposed fix created more issues than it solved. Use Mollie Payments For WooCommerce 3.0.6 if you also use plugins Klarna, Simple Locator, Cardinity, LeadPages, ConstantContact until we can provide a solution. If you experience issues, please contact us.
+===
 
 Mollie Payments for WooCommerce uses the library Guzzle for handling communication with the Mollie API. Some other WordPress plugins also use Guzzle, but a different version. This can result into conflicts when the Mollie plugin requires another version. Please update all plugins to the latest versions to make sure that they all use the latest version of the required libraries.  
 
