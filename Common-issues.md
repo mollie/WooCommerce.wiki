@@ -40,7 +40,7 @@ In the case of open payments, the Mollie plugin already changes the title of the
 
 [This video](https://youtu.be/z9RdKAEaEeU) shows how payments can be cancelled, but the order remains "pending" so a new payment can be started immediately after the user returns to the store or from the WooCommerce Account page.
 
-Also, for cancelled payments, review your settings at WooCommerce > Settings > Checkout > Mollie > Order status after cancelled payment. 
+Also, for cancelled payments, review your settings at WooCommerce > Settings > Payments > Mollie > Order status after cancelled payment. 
 
 ## Unable to communicate with Mollie, Failed to connect to api.mollie.com
 
@@ -89,7 +89,7 @@ According to the developer of WP-SpamShield, the plugin should not block communi
 **WIP: Work In Progress, for internal use**
 
 If the payment status is not updated and all regular tests have not provided the cause and solution, use this list:
-* Update settings to refresh cache (WooCommerce > Settings > Checkout)
+* Update settings to refresh cache (WooCommerce > Settings > Payments)
 * Plugins: Akismet, WP Maintenance, WP Super Cache
 * Headway > Options > Disable Headway Caching
 * WP Debug log (wp-config.php) & PHP Notices of Warnings
