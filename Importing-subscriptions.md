@@ -20,6 +20,8 @@ Get the script from the gist: '[Mollie Payments & WooCommerce Subscriptions impo
 
 * The CSV file should use quotes like "data" to wrap information in a CSV column. 
 
+* The CSV file should be encoded as UTF-8 encoded text file.
+
 * During the import, keep a close eye on the logs as success and failure is communicated there. The logs can be found at WooCommerce > System status > Logs > mollie-payments-for-woocommerce.
 
 * The script will automatically try to [create a mandate](https://www.mollie.com/nl/docs/reference/mandates/create) for the recurring payment, so subscription renewals payments are processed automatically. You do not have to create the mandates yourself! If this fails for a subscription import, this will be communicated in the logs at WooCommerce > System status > Logs > mollie-payments-for-woocommerce.
