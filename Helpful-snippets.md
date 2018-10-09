@@ -16,7 +16,7 @@ By @afeistenauer in [Issue 99](https://github.com/mollie/WooCommerce/issues/99)
 
 ## Add payment fee to payment methods
 
-Please not that for some EU payments and countries, it's not allowed to add extra fees for payment methods. Read more [Webshops mogen straks geen betaaltoeslagen meer doorberekenen aan consumenten](https://ictrecht.nl/2018/01/22/webshops-mogen-straks-geen-betaaltoeslagen-meer-doorberekenen-aan-consumenten/). To add a payment fee to individual payment methods in WooCommerce, you can use one of the various plugins that handle this. 
+Please note that for some EU payments and countries, it's not allowed to add extra fees for payment methods. Read more [Webshops mogen straks geen betaaltoeslagen meer doorberekenen aan consumenten](https://ictrecht.nl/2018/01/22/webshops-mogen-straks-geen-betaaltoeslagen-meer-doorberekenen-aan-consumenten/). To add a payment fee to individual payment methods in WooCommerce, you can use one of the various plugins that handle this. 
 
 At the moment we have tested and can recommend [Payment Gateway Based Fees and Discounts for WooCommerce](https://wordpress.org/plugins/checkout-fees-for-woocommerce/). Other plugins might also work.
 
