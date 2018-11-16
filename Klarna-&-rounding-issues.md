@@ -13,3 +13,6 @@ First of all, check your site for plugins like these, disable them temporarily a
 
 ### [WooCommerce Table Rate Shipping Module](https://wordpress.org/plugins/woocommerce-table-rate-shipping/)
 This plugin hasn't had updates in 5 years and isn't updated for WooCommerce 3.x. Use another plugin, and if that plugin also has these rounding issues, please contact mollie@paytium.nl. We will not support issues with WooCommerce Table Rate Shipping Module.
+
+### [Table Rate Shipping for WooCommerce](https://codecanyon.net/item/table-rate-shipping-for-woocommerce/3796656)
+Update to at least 4.1.3 that contains fix "Fixed: Improper rounding in Subtotal condition for comma decimal separators".
