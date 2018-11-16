@@ -7,7 +7,10 @@ This is probably due to custom code or another plugin that will round amounts at
 - plugins that add costs to the payment methods
 - plugins that influence shipping costs (table rate shipping)
 
-First of all, check your site for plugins like these, disable them temporarily and try to find out of they are indeed the cause of the issue. 
+Check your site for plugins like these, disable them temporarily and try to find out of they are indeed the cause of the issue. 
+
+You can also get rounding issues when this option is enabled:
+WooCommerce > Settings > Tax > Round tax at subtotal level, instead of rounding per line
 
 ## Plugins with known issues
 
