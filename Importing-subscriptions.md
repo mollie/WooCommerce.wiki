@@ -9,25 +9,34 @@ You can create [customers](https://docs.mollie.com/reference/v2/customers-api/cr
 
 * Create all users/customers via the WordPress admin > Users
 * Create all subscriptions via WooCommerce > Subscriptions > Add subscription
+	* Select on of the users
 	* Leave "Parent order" empty
 	* Add the subscription product manually
 	* Make sure status is "Active" and "Save" the subscription
 * Remember the Subscription ID, in this example we will use 701
 
-You'll need to repeat these steps for all subscriptions:
-
 * Install the plugin ARI Adminer, this allows you to edit the database via a UI
 * Open ARI Adminer (you will see the settings)
+
+You'll need to repeat these steps for all subscriptions:
+
 * Open ARI Adminer again
 * Now click on "Run ARI Adminer in modal window"
-* Go to table that "#__postmeta" where #_ is the database prefix for your site.
-* Click on "Search", change the dropdowns to "post_id = your subscription ID" (in this example 701), example http://take.ms/W3pCA
-* Set the next dropdown to "meta_key = _requires_manual_renewal", example: http://take.ms/NuoUh
-Verander true naar false en klik op Save
-Klik daarna op "New Item"
-- In dit scherm zet je de post_id op jouw subscription ID (in dit voorbeeld 701)
-- Bij meta_key vul je in: _mollie_customer_id
-- Bij meta_value vul je de Mollie Customer ID in, die je al hebt als je mandates hebt. De customer ID kun je vinden via de Mollie dashboard > Customers of via de API
+* Go to table that `#__postmeta` where #_ is the database prefix for your site.
+* Click on "Search", change the dropdowns to `post_id = your subscription ID` (in this example 701), example http://take.ms/W3pCA
+* Set the next dropdown to `meta_key = _requires_manual_renewal`, example: http://take.ms/NuoUh
+* Click "Select"
+* Click "Edit", see: http://take.ms/NuoUh
+* In this screen, change `true` to `false`
+* Click "Save"
+
+* Now click "New Item" in the top right
+* In this screen set post_id to the subscription ID (in this example 701)
+* At meta_key enter `_mollie_customer_id`
+* At meta_value enter the Mollie Customer ID. If your customers already have valid mandates, they will have a customer ID. The customer ID can be found in Mollie Dashboard > Customers or via the API. The Mollie Customer ID is not the same as the WooCommerce customer ID!
+* Click "Save"
+
+To test, go to WooCommerce > Subscriptions, open one of the new subscriptions. On the right find a dropdown, select "Process renewal" and save. A new renewal order should be created with a Mollie payment connected (and stored in the order notes) to it for SEPA Direct Debit or credit card. 
 
 # Automatic import via script
 **This script was developed for Mollie Payments for WooCommerce 3.x. If you want to use this script, also use that version of the plugin. **
