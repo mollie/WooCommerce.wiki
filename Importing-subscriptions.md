@@ -1,3 +1,35 @@
+When importing subscriptions there are two ways to do this:
+- manual (time consuming) via WordPress admin, but non-technical, no coding experience required
+- automatic import via script, very technical, PHP experience required
+
+# Manual import via WordPress admin
+This option is only possible if you already have your customers as customers in the Mollie API with a valid mandate, for example because you where already using another system for recurring payments via Mollie and want to migrate to WooCommerce/WooCommerce Subscriptions. 
+
+You can create [customers](https://docs.mollie.com/reference/v2/customers-api/create-customer) and [mandates](https://docs.mollie.com/reference/v2/mandates-api/create-mandate) via the Mollie API, but then this would become a technical solution to importing, for which we have the script. 
+
+* Create all users/customers via the WordPress admin > Users
+* Create all subscriptions via WooCommerce > Subscriptions > Add subscription
+	* Leave "Parent order" empty
+	* Add the subscription product manually
+	* Make sure status is "Active" and "Save" the subscription
+* Remember the Subscription ID, in this example we will use 701
+
+You'll need to repeat these steps for all subscriptions:
+
+* Install the plugin ARI Adminer, this allows you to edit the database via a UI
+* Open ARI Adminer (you will see the settings)
+* Open ARI Adminer again
+* Now click on "Run ARI Adminer in modal window"
+* Go to table that "#__postmeta" where #_ is the database prefix for your site.
+* Click on "Search", change the dropdowns to "post_id = your subscription ID" (in this example 701), example http://take.ms/W3pCA
+* Set the next dropdown to "meta_key = _requires_manual_renewal", example: http://take.ms/NuoUh
+Verander true naar false en klik op Save
+Klik daarna op "New Item"
+- In dit scherm zet je de post_id op jouw subscription ID (in dit voorbeeld 701)
+- Bij meta_key vul je in: _mollie_customer_id
+- Bij meta_value vul je de Mollie Customer ID in, die je al hebt als je mandates hebt. De customer ID kun je vinden via de Mollie dashboard > Customers of via de API
+
+# Automatic import via script
 **This script was developed for Mollie Payments for WooCommerce 3.x. If you want to use this script, also use that version of the plugin. **
 
 It's possible to import existing SEPA direct debit (recurring) payments into a WooCommerce shop with WooCommerce Subscriptions and Mollie Payments for WooCommerce if all required information is available. The import can be done if all required data is available in a CSV file in the correct format. Mollie provides a PHP script which can then process the CSV file and import the data into WooCommerce in the correct way.
