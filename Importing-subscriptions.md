@@ -141,6 +141,7 @@ So after completing the import, it is a good idea to check the logs for the mess
 * billing_period - time period, for "1 year(s)", this would be year. Options: year, month, day.
 
 * product_id (integer) - WooCommerce subscription product ID
+* product_quantity (integer) - Quantity of subscription product (defaults to 1)
 * order_shipping (integer) - an amount for the shipping costs. Now uses default description "Verzendkosten" on the subscription and default tax "21%". For other descriptions or tax rates, contact mollie@paytium.nl.
 
 
