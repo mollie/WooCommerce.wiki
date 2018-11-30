@@ -133,7 +133,7 @@ So after completing the import, it is a good idea to check the logs for the mess
 * billing_phone
 * billing_email
 
-* start_date - example format: 2018-09-21 0:00:00.
+* start_date - example format: 2018-09-21 0:00:00. The next_payment date must occur after the start date (not on the same date!) and the script will automatically adjust the next payment date to start_date+7days if the start date is in the future. But the advice is to adjust this in the CSV before importing!
 * last_payment_date - example format: 2018-09-21 0:00:00.
 * next_payment_date - example format: 2018-09-21 0:00:00. WooCommerce Subscriptions can't handle subscriptions with a date in the past, so next_payment_date should be at least 48 hours in the future from the current date (today+48 hours). The script will automatically adjust older dates to today+7 days. The next_payment date must occur after the start date (not on the same date!) and the script will automatically adjust the next payment date to today+7days if needed. But the advice is to adjust this in the CSV before importing!
 
