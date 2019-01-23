@@ -5,7 +5,8 @@ Want to make small changes to the "Mollie Payments for WooCommerce" plugin? Use 
 ## Add custom information to Mollie payment object metadata
 Possible since Mollie Payments for WooCommerce 5.1. Do not remove default meta data, only add your own! Provide any data you like, for example a string or a JSON object. We will save the data alongside the payment. Whenever you fetch the payment with our API, we’ll also include the metadata. You can use up to approximately 1kB.
 
-```
+Example snippet:
+```php
 function custom_mollie_metadata( $metadata ) {
 
 	$metadata += array( "vendor_id" => 456 );
