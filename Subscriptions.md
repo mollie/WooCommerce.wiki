@@ -12,7 +12,7 @@ The following [Advanced Features](https://docs.woocommerce.com/document/subscrip
 - multiple subscriptions
 - modify recurring total
 - modify payment date
-- customer change payment method
+- payment method change by customer
 
 ## Switching subscriptions
 The M4W plugin supports [Subscription Switching](https://docs.woocommerce.com/document/subscriptions/switching-guide/). Check your settings in WooCommerce > Settings > Subscriptions.
