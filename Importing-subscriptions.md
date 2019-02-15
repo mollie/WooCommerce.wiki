@@ -21,6 +21,7 @@ You can create [customers](https://docs.mollie.com/reference/v2/customers-api/cr
 
 You'll need to repeat these steps for all subscriptions:
 
+### Setting _requires_manual_renewal to false
 * Open ARI Adminer again
 * Now click on "Run ARI Adminer in modal window"
 * Go to table that `#__postmeta` where #_ is the database prefix for your site.
@@ -31,25 +32,28 @@ You'll need to repeat these steps for all subscriptions:
 * In this screen, change `true` to `false`
 * Click "Save"
 
+### Checking payment method title
 * Open ARI Adminer again
 * Now click on "Run ARI Adminer in modal window"
 * Go to table that `#__postmeta` where #_ is the database prefix for your site.
 * Click on "Search", change the dropdowns to `post_id = your subscription ID` (in this example 701), example http://take.ms/W3pCA
 * Set the next dropdown to `meta_key = _payment_method_title`
 * Click "Select"
-* IF this is already "iDEAL" or something like that and not empty, go to the next section
+* IF this is already "iDEAL" or something like that and not empty, go to the "Checking payment method"
 * Otherwise click "Edit"
 * In this screen, type "iDEAL"
 * Click "Save"
 
+### Checking payment method
 * Click on "Search", change the dropdowns to `post_id = your subscription ID` (in this example 701), example http://take.ms/W3pCA
 * Set the next dropdown to `meta_key = _payment_method`
 * Click "Select"
-* IF this is already "mollie_wc_gateway_ideal" or something like that and not empty, go to the next section
+* IF this is already "mollie_wc_gateway_ideal" or something like that and not empty, go to "Adding Mollie Customer ID"
 * Otherwise click "Edit"
 * In this screen, type "mollie_wc_gateway_ideal"
 * Click "Save"
 
+### Adding Mollie Customer ID
 * Now click "New Item" in the top right
 * In this screen set post_id to the subscription ID (in this example 701)
 * At meta_key enter `_mollie_customer_id`
