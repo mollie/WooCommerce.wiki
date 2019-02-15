@@ -11,6 +11,7 @@ You can create [customers](https://docs.mollie.com/reference/v2/customers-api/cr
 * Create all subscriptions via WooCommerce > Subscriptions > Add subscription
 	* Select on of the users
 	* Leave "Parent order" empty
+	* Select the correct payment method (for example iDEAL)
 	* Add the subscription product manually
 	* Make sure status is "Active" and "Save" the subscription
 * Remember the Subscription ID, in this example we will use 701
@@ -28,6 +29,25 @@ You'll need to repeat these steps for all subscriptions:
 * Click "Select"
 * Click "Edit", see: http://take.ms/NuoUh
 * In this screen, change `true` to `false`
+* Click "Save"
+
+* Open ARI Adminer again
+* Now click on "Run ARI Adminer in modal window"
+* Go to table that `#__postmeta` where #_ is the database prefix for your site.
+* Click on "Search", change the dropdowns to `post_id = your subscription ID` (in this example 701), example http://take.ms/W3pCA
+* Set the next dropdown to `meta_key = _payment_method_title`
+* Click "Select"
+* IF this is already "iDEAL" or something like that and not empty, go to the next section
+* Otherwise click "Edit"
+* In this screen, type "iDEAL"
+* Click "Save"
+
+* Click on "Search", change the dropdowns to `post_id = your subscription ID` (in this example 701), example http://take.ms/W3pCA
+* Set the next dropdown to `meta_key = _payment_method`
+* Click "Select"
+* IF this is already "mollie_wc_gateway_ideal" or something like that and not empty, go to the next section
+* Otherwise click "Edit"
+* In this screen, type "mollie_wc_gateway_ideal"
 * Click "Save"
 
 * Now click "New Item" in the top right
