@@ -33,8 +33,6 @@ You'll need to repeat these steps for all subscriptions:
 * Click "Save"
 
 ### Checking payment method title
-* Open ARI Adminer again
-* Now click on "Run ARI Adminer in modal window"
 * Go to table that `#__postmeta` where #_ is the database prefix for your site.
 * Click on "Search", change the dropdowns to `post_id = your subscription ID` (in this example 701), example http://take.ms/W3pCA
 * Set the next dropdown to `meta_key = _payment_method_title`
