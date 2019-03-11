@@ -1,4 +1,4 @@
-## Communicating with Mollie failed
+## Communicating with Mollie failed, Failed to connect to api.mollie.com
 
 Please check the following conditions. You can ask your webhoster/system administrator to help with this.
 
@@ -6,6 +6,11 @@ Please check the following conditions. You can ask your webhoster/system adminis
 - Make sure outside connections to **https://api.mollie.com** are not blocked, for example in a site or server firewall.
 - Make sure [SSL v3 is disabled on your server](http://disablessl3.com/), Mollie does not support it anymore.
 - Make sure your server is up-to-date and the latest security patches have been installed.
+- Contact your hoster, this might be a server configuration issue. You can send the below explanation. 
+
+A hoster might try to connect to api.mollie.com via the terminal, but that doesn't for 100% mean that the website can connect to api.mollie.com too. There is a difference between a curl request via PHP and a curl request via the terminal. The request via PHP might encounter a firewall that the request via the terminal does not. 
+
+The hoster needs to double-check that a curl request **via PHP** to port 443 on api.mollie.com works. Lot's of [discussions](https://www.google.nl/search?q=proxy_fcgi%3Aerror+failed+to+make+connection+to+backend+&oq=proxy_fcgi%3Aerror+failed+to+make+connection+to+backend) online points to this being a server configuration issue. 
 
 Please contact [info@mollie.com](info@mollie.com) if this still does not fix your problem.
 
@@ -41,16 +46,6 @@ In the case of open payments, the Mollie plugin already changes the title of the
 [This video](https://youtu.be/z9RdKAEaEeU) shows how payments can be cancelled, but the order remains "pending" so a new payment can be started immediately after the user returns to the store or from the WooCommerce Account page.
 
 Also, for cancelled payments, review your settings at WooCommerce > Settings > Payments > Mollie > Order status after cancelled payment. 
-
-## Unable to communicate with Mollie, Failed to connect to api.mollie.com
-
-Please contact your hoster, this is probably a server configuration issue. You can send the below explanation. 
-
-A hoster might try to connect to api.mollie.com via the terminal, but that doesn't for 100% mean that the website can connect to api.mollie.com too. There is a difference between a curl request via PHP and a curl request via the terminal. The request via PHP might encounter a firewall that the request via the terminal does not. 
-
-The hoster needs to double-check that a curl request **via PHP** to port 443 on api.mollie.com works. Lot's of [discussions](https://www.google.nl/search?q=proxy_fcgi%3Aerror+failed+to+make+connection+to+backend+&oq=proxy_fcgi%3Aerror+failed+to+make+connection+to+backend) online points to this being a server configuration issue. 
-
-
 
 ## Issues on staging/test sites
 There have been multiple people with issues when they copy their site to a staging or test location.
