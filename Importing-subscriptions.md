@@ -11,7 +11,6 @@ You can create [customers](https://docs.mollie.com/reference/v2/customers-api/cr
 * Create all subscriptions via WooCommerce > Subscriptions > Add subscription
 	* Select one of the users
 	* Leave "Parent order" empty
-	* Select the correct payment method (for example iDEAL)
 	* Add the subscription product manually
 	* Make sure status is "Active" and "Save" the subscription
 * Remember the Subscription ID, in this example we will use 701
