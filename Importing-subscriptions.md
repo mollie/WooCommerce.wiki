@@ -9,7 +9,7 @@ You can create [customers](https://docs.mollie.com/reference/v2/customers-api/cr
 
 * Create all users/customers via the WordPress admin > Users
 * Create all subscriptions via WooCommerce > Subscriptions > Add subscription
-	* Select on of the users
+	* Select one of the users
 	* Leave "Parent order" empty
 	* Select the correct payment method (for example iDEAL)
 	* Add the subscription product manually
