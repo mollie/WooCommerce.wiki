@@ -4,7 +4,7 @@ Here we will guide you through the need to knows about the plugin.
 
 ## Getting Started With Mollie Payments for WooCommerce
 * ### [Overview](https://github.com/mollie/WooCommerce/wiki/Overview) 
-* ### Requirements
+* ### [Requirements](https://github.com/mollie/WooCommerce/wiki/Requirements)
 * ### Installation
 * ### Setting up Mollie Payments for WooCommerce
 
