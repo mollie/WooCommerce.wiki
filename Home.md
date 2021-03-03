@@ -51,6 +51,28 @@ Please go to the [signup page](https://www.mollie.com/signup) to create a new Mo
 
 ![](https://github.com/mollie/WooCommerce/blob/develop/wiki_images/Mollie_peymant_methods.PNG)
 
+## Setting up Bank Transfer payment gateway
+## Setting up SEPA Direct Debit gateway
+## Setting up iDEAL gateway
+## Setting up Klarna Pay later gateway
+## Setting up PayPal gateway
+## Setting up SOFORT Banking gateway
+## Setting up MyBank gateway
+## Setting up Belfius Direct Net gateway
+## Setting up EPS gateway
+## Setting up Klarna Slice it gateway
+## Setting up paysafecard gateway
+## Setting up Gift cards gateway
+## Setting up Voucher gateway
+## Setting up Credit Card gateway
+## Setting up Giropay gateway
+## Setting up KBC/CBC Payment Button gateway
+## Setting up Bancontact gateway
+## Setting up Przelewy24 gateway
+## Setting up Apple Pay gateway
+## Mollie Components
+## Apple Pay Button
+## Mollie Advanced Settings
 
 
 
