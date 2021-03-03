@@ -48,3 +48,9 @@ Pay after delivery payment methods:
 * Klarna Slice it (Germany, Austria, Finland)
 
 Please go to the [signup page](https://www.mollie.com/signup) to create a new Mollie account and start receiving payments in a couple of minutes. Payment methods must be enabled on your Mollie account to be able to use them.
+
+![](https://github.com/mollie/WooCommerce/blob/develop/wiki_images/Mollie_peymant_methods.PNG)
+
+
+
+
