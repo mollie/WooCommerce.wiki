@@ -2,7 +2,7 @@
 
 **[HOME](https://github.com/mollie/WooCommerce/wiki)**
 
-### Getting Started With Mollie Payments for WooCommerce
+### Getting Started
 * [Overview](https://github.com/mollie/WooCommerce/wiki/Overview)
 * [Requirements](https://github.com/mollie/WooCommerce/wiki/Requirements) 
 * [Installation](https://github.com/mollie/WooCommerce/wiki/Installation)
