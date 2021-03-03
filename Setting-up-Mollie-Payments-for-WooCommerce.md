@@ -8,3 +8,5 @@ Follow the steps below to connect the plugin to your Mollie account:
 4. Click on the **Save Changes** button.
 
 Mollie status is now **Connected**.
+
+![](https://github.com/mollie/WooCommerce/blob/develop/wiki_images/Mollie_Settings_Connected.PNG)
