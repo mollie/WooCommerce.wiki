@@ -51,7 +51,7 @@ Please go to the [signup page](https://www.mollie.com/signup) to create a new Mo
 
 ![](https://github.com/mollie/WooCommerce/blob/develop/wiki_images/Mollie_peymant_methods.PNG)
 
-## Setting up Bank Transfer payment gateway
+## [Setting up Bank Transfer payment gateway](https://github.com/mollie/WooCommerce/wiki/Setting-up-Bank-Transfer-payment-gateway)
 ## Setting up SEPA Direct Debit gateway
 ## Setting up iDEAL gateway
 ## Setting up Klarna Pay later gateway
