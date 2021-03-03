@@ -1,3 +1,3 @@
 ## **Mollie Payment for WooCommerce plugin**
 
-* **[HOME](https://github.com/mollie/WooCommerce/wiki)**
+**[HOME](https://github.com/mollie/WooCommerce/wiki)**
