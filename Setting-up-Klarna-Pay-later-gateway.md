@@ -1,7 +1,7 @@
 After you have completed the onboarding process, follow these steps to navigate to the Klarna Pay later payment method settings:
 
-* Go to WooCommerce  > Settings > Mollie Settings > General.
-* Click the Klarna Pay later edit button under Mollie Settings.
+* Go to **WooCommerce  > Settings > Mollie Settings > General**.
+* Click the **Klarna Pay later** edit button under Mollie Settings.
 
 ![](https://github.com/mollie/WooCommerce/blob/develop/wiki_images/Klarna_Pay_later_Gateway.PNG)
 
