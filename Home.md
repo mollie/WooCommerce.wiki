@@ -64,7 +64,7 @@ Please go to the [signup page](https://www.mollie.com/signup) to create a new Mo
 ## [Setting up paysafecard gateway](https://github.com/mollie/WooCommerce/wiki/Setting-up-paysafecard-gateway)
 ## [Setting up Gift cards gateway](https://github.com/mollie/WooCommerce/wiki/Setting-up-Gift-cards-gateway)
 ## [Setting up Voucher gateway](https://github.com/mollie/WooCommerce/wiki/Setting-up-Voucher-gateway)
-## Setting up Credit Card gateway
+## [Setting up Credit Card gateway](https://github.com/mollie/WooCommerce/wiki/Setting-up-Credit-Card-gateway)
 ## Setting up Giropay gateway
 ## Setting up KBC/CBC Payment Button gateway
 ## Setting up Bancontact gateway
