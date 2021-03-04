@@ -3,7 +3,7 @@ After you have completed the onboarding process, follow these steps to navigate 
 * Go to **WooCommerce  > Settings > Mollie Settings > General**.
 * Click the **EPS** edit button under Mollie Settings.
 
-https://github.com/mollie/WooCommerce/blob/develop/wiki_images/EPS_Gateway.PNG
+![](https://github.com/mollie/WooCommerce/blob/develop/wiki_images/EPS_Gateway.PNG)
 
 You can configure the following settings for EPS gateway:
 
