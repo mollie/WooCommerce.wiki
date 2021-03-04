@@ -13,3 +13,4 @@
 * [Setting up SEPA Direct Debit gateway](https://github.com/mollie/WooCommerce/wiki/Setting-up-SEPA-Direct-Debit-gateway)
 * [Setting up iDEAL gateway](https://github.com/mollie/WooCommerce/wiki/Setting-up-iDEAL-gateway)
 * [Setting up Klarna Pay later gateway](https://github.com/mollie/WooCommerce/wiki/Setting-up-Klarna-Pay-later-gateway)
+* [Setting up PayPal gateway](https://github.com/mollie/WooCommerce/wiki/Setting-up-PayPal-gateway)
