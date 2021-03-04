@@ -17,3 +17,4 @@
 * [Setting up SOFORT Banking gateway](https://github.com/mollie/WooCommerce/wiki/Setting-up-SOFORT-Banking-gateway)
 * [Setting up MyBank gateway](https://github.com/mollie/WooCommerce/wiki/Setting-up-MyBank-gateway)
 * [Setting up Belfius Direct Net gateway](https://github.com/mollie/WooCommerce/wiki/Setting-up-Belfius-Direct-Net-gateway)
+* [Setting up EPS gateway](https://github.com/mollie/WooCommerce/wiki/Setting-up-EPS-gateway)
