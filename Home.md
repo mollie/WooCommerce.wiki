@@ -9,7 +9,8 @@ Here we will guide you through the need to knows about the plugin.
 ##  [Setting up Mollie Payments for WooCommerce](https://github.com/mollie/WooCommerce/wiki/Setting-up-Mollie-Payments-for-WooCommerce)
 
 #  Payment Methods
-Credit cards:
+
+**Credit cards**:
 
 * VISA (International)
 * MasterCard (International)
@@ -17,12 +18,12 @@ Credit cards:
 * Cartes Bancaires (France)
 * CartaSi (Italy)
 
-Debit cards:
+**Debit cards**:
 
 * V Pay (International)
 * Maestro (International)
 
-European and local payment methods:
+**European and local payment methods**:
 
 * iDEAL (Netherlands)
 * Bancontact (Belgium)
@@ -37,12 +38,12 @@ European and local payment methods:
 * SEPA – Direct Debit (EU)
 * Gift cards (Netherlands)
 
-International payment methods:
+**International payment methods**:
 
 * PayPal (International)
 * Paysafecard (International)
 
-Pay after delivery payment methods:
+**Pay after delivery payment methods**:
 
 * Klarna Pay later (Netherlands, Germany, Austria, Finland)
 * Klarna Slice it (Germany, Austria, Finland)
