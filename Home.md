@@ -72,7 +72,7 @@ Please go to the [signup page](https://www.mollie.com/signup) to create a new Mo
 ## [Setting up Apple Pay gateway](https://github.com/mollie/WooCommerce/wiki/Setting-up-Apple-Pay-gateway)
 ## [Mollie Components](https://github.com/mollie/WooCommerce/wiki/Mollie-Components)
 ## [Apple Pay Button](https://github.com/mollie/WooCommerce/wiki/Apple-Pay-Button)
-## Mollie Advanced Settings
+## [Mollie Advanced Settings](https://github.com/mollie/WooCommerce/wiki/Mollie-Advanced-Settings)
 
 
 
