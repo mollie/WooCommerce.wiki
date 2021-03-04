@@ -68,7 +68,7 @@ Please go to the [signup page](https://www.mollie.com/signup) to create a new Mo
 ## [Setting up Giropay gateway](https://github.com/mollie/WooCommerce/wiki/Setting-up-Giropay-gateway)
 ## [Setting up KBC CBC Payment Button gateway](https://github.com/mollie/WooCommerce/wiki/Setting-up-KBC-CBC-Payment-Button-gateway)
 ## [Setting up Bancontact gateway](https://github.com/mollie/WooCommerce/wiki/Setting-up-Bancontact-gateway)
-## Setting up Przelewy24 gateway
+## [Setting up Przelewy24 gateway](https://github.com/mollie/WooCommerce/wiki/Setting-up-Przelewy24-gateway)
 ## Setting up Apple Pay gateway
 ## Mollie Components
 ## Apple Pay Button
