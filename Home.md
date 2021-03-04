@@ -55,7 +55,7 @@ Please go to the [signup page](https://www.mollie.com/signup) to create a new Mo
 ## [Setting up SEPA Direct Debit gateway](https://github.com/mollie/WooCommerce/wiki/Setting-up-SEPA-Direct-Debit-gateway)
 ## [Setting up iDEAL gateway](https://github.com/mollie/WooCommerce/wiki/Setting-up-iDEAL-gateway)
 ## [Setting up Klarna Pay later gateway](https://github.com/mollie/WooCommerce/wiki/Setting-up-Klarna-Pay-later-gateway)
-## Setting up PayPal gateway
+## [Setting up PayPal gateway](https://github.com/mollie/WooCommerce/wiki/Setting-up-PayPal-gateway)
 ## Setting up SOFORT Banking gateway
 ## Setting up MyBank gateway
 ## Setting up Belfius Direct Net gateway
