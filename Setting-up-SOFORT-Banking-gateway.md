@@ -1,7 +1,7 @@
 After you have completed the onboarding process, follow these steps to navigate to the SOFORT Banking payment method settings:
 
-* Go to WooCommerce  > Settings > Mollie Settings > General.
-* Click the SOFORT Banking edit button under Mollie Settings.
+* Go to **WooCommerce  > Settings > Mollie Settings > General**.
+* Click the **SOFORT Banking** edit button under Mollie Settings.
 
 ![](https://github.com/mollie/WooCommerce/blob/develop/wiki_images/SOFORT_Banking_Gateway.PNG)
 
