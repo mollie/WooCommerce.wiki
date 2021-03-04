@@ -1,0 +1,17 @@
+After you have completed the onboarding process, follow these steps to navigate to the Belfius Direct Net payment method settings:
+
+* Go to **WooCommerce  > Settings > Mollie Settings > General**.
+* Click the **Belfius Direct** Net edit button under Mollie Settings.
+
+![](https://github.com/mollie/WooCommerce/blob/develop/wiki_images/Belfus_Direct_Net_Gateway.PNG)
+
+You can configure the following settings for Belfius Direct Net gateway:
+
+![](https://github.com/mollie/WooCommerce/blob/develop/wiki_images/Belfus_Direct_Net_Settings.PNG)
+
+* **Enable/Disable** - Once enabled, the Belfius Direct Net option will show up in checkout.
+* **Title** - This controls the title that the user sees during checkout. Default Belfius Direct Net.
+* **Display logo** - Display logo on the checkout page. Default enabled.
+* **Description** - Payment method description that the customer will see on your checkout.
+* **Sell to specific countries** - Drop down list of all available countries. To select the  desired countries select one or several countries from the drop down list. To select all countries click on the “Select all” button, or if you wish to unselect all countries click on the “Select none” button.
+* **Initial order status** - Select box with options Pending payment and On hold (default). Some payment methods take longer than a few hours to complete. The initial order state is then set to 'On hold'. This ensures the order is not cancelled when the setting Hold Stock (minutes) is used.
