@@ -59,7 +59,7 @@ Please go to the [signup page](https://www.mollie.com/signup) to create a new Mo
 ## [Setting up SOFORT Banking gateway](https://github.com/mollie/WooCommerce/wiki/Setting-up-SOFORT-Banking-gateway)
 ## [Setting up MyBank gateway](https://github.com/mollie/WooCommerce/wiki/Setting-up-MyBank-gateway)
 ## [Setting up Belfius Direct Net gateway](https://github.com/mollie/WooCommerce/wiki/Setting-up-Belfius-Direct-Net-gateway)
-## Setting up EPS gateway
+## [Setting up EPS gateway](https://github.com/mollie/WooCommerce/wiki/Setting-up-EPS-gateway)
 ## Setting up Klarna Slice it gateway
 ## Setting up paysafecard gateway
 ## Setting up Gift cards gateway
