@@ -1,0 +1,14 @@
+After you have completed the onboarding process, follow these steps to navigate to the paysafecard payment method settings:
+
+* Go to **WooCommerce  > Settings > Mollie Settings > General**.
+* Click the **paysafecard** edit button under Mollie Settings.
+
+![](https://github.com/mollie/WooCommerce/blob/develop/wiki_images/paysafecard_Gateway.PNG)
+
+You can configure the following settings for paysafecard gateway:
+
+* **Enable/Disable** - Once enabled, the paysafecard option will show up in checkout.
+* **Title** - This controls the title that the user sees during checkout. Default paysafecard.
+* **Display logo** - Display logo on the checkout page. Default enabled.
+* **Description** - Payment method description that the customer will see on your checkout.
+* **Sell to specific countries** - Drop down list of all available countries. To select the  desired countries select one or several countries from the drop down list. To select all countries click on the “Select all” button, or if you wish to unselect all countries click on the “Select none” button.
