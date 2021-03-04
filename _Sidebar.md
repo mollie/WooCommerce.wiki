@@ -15,3 +15,4 @@
 * [Setting up Klarna Pay later gateway](https://github.com/mollie/WooCommerce/wiki/Setting-up-Klarna-Pay-later-gateway)
 * [Setting up PayPal gateway](https://github.com/mollie/WooCommerce/wiki/Setting-up-PayPal-gateway)
 * [Setting up SOFORT Banking gateway](https://github.com/mollie/WooCommerce/wiki/Setting-up-SOFORT-Banking-gateway)
+* [Setting up MyBank gateway](https://github.com/mollie/WooCommerce/wiki/Setting-up-MyBank-gateway)
