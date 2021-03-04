@@ -21,3 +21,4 @@
 * [Setting up Klarna Slice it gateway](https://github.com/mollie/WooCommerce/wiki/Setting-up-Klarna-Slice-it-gateway)
 * [Setting up paysafecard gateway](https://github.com/mollie/WooCommerce/wiki/Setting-up-paysafecard-gateway)
 * [Setting up Gift cards gateway](https://github.com/mollie/WooCommerce/wiki/Setting-up-Gift-cards-gateway)
+* [Setting up Voucher gateway](https://github.com/mollie/WooCommerce/wiki/Setting-up-Voucher-gateway)
