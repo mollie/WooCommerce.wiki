@@ -25,3 +25,4 @@
 * [Setting up Credit Card gateway](https://github.com/mollie/WooCommerce/wiki/Setting-up-Credit-Card-gateway)
 * [Setting up Giropay gateway](https://github.com/mollie/WooCommerce/wiki/Setting-up-Giropay-gateway)
 * [Setting up KBC CBC Payment Button gateway](https://github.com/mollie/WooCommerce/wiki/Setting-up-KBC-CBC-Payment-Button-gateway)
+* [Setting up Bancontact gateway](https://github.com/mollie/WooCommerce/wiki/Setting-up-Bancontact-gateway)
