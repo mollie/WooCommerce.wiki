@@ -28,3 +28,4 @@
 * [Setting up Bancontact gateway](https://github.com/mollie/WooCommerce/wiki/Setting-up-Bancontact-gateway)
 * [Setting up Przelewy24 gateway](https://github.com/mollie/WooCommerce/wiki/Setting-up-Przelewy24-gateway)
 * [Setting up Apple Pay gateway](https://github.com/mollie/WooCommerce/wiki/Setting-up-Apple-Pay-gateway)
+* [Mollie Components](https://github.com/mollie/WooCommerce/wiki/Mollie-Components)
