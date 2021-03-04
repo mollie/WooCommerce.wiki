@@ -7,7 +7,7 @@ After you have completed the onboarding process, follow these steps to navigate 
 
 You can configure the following settings for Credit Card gateway:
 
-![](https://github.com/mollie/WooCommerce/blob/develop/wiki_images/Gift_cards_Settings.PNG)
+![](https://github.com/mollie/WooCommerce/blob/develop/wiki_images/Credit_Card_Settings.PNG)
 
 * **Enable/Disable** - Once enabled, the Credit Card option will show up in checkout.
 * **Title** - This controls the title that the user sees during checkout. Default Credit Card.
