@@ -37,3 +37,4 @@
 ## Developer Documentation
 
 * [Apple Pay Direct](https://github.com/mollie/WooCommerce/wiki/Apple-Pay-Direct)
+* [How to find the status report in WooCommerce?](https://github.com/mollie/WooCommerce/wiki/How-to-find-the-status-report-in-WooCommerce%3F)
