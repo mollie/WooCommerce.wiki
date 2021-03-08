@@ -84,5 +84,8 @@ Please go to the [signup page](https://www.mollie.com/signup) to create a new Mo
 ### [Common issues](https://github.com/mollie/WooCommerce/wiki/Common-issues)
 ### [Multicurrency](https://github.com/mollie/WooCommerce/wiki/Multicurrency)
 
+## Help
 
+### FAQ
+### Support
 
