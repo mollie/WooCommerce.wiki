@@ -85,6 +85,7 @@ Please go to the [signup page](https://www.mollie.com/signup) to create a new Mo
 ### [Multicurrency](https://github.com/mollie/WooCommerce/wiki/Multicurrency)
 ### [Composer Guzzle conflicts](https://github.com/mollie/WooCommerce/wiki/Composer-Guzzle-conflicts)
 ### [Importing subscriptions](https://github.com/mollie/WooCommerce/wiki/Importing-subscriptions)
+### [Klarna & rounding issues](https://github.com/mollie/WooCommerce/wiki/Klarna-&-rounding-issues)
 
 ## Help
 
