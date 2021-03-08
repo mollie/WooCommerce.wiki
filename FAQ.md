@@ -31,3 +31,21 @@ Most of the time a white screen means a PHP error. Because PHP won’t show erro
 
 Yes, you can with a separate plugin. At the moment we have tested and can recommend [Payment Gateway Based Fees and Discounts for WooCommerce](https://wordpress.org/plugins/checkout-fees-for-woocommerce/). Other plugins might also work. For more specific information, also see [helpful snippets](https://github.com/mollie/WooCommerce/wiki/Helpful-snippets#add-payment-fee-to-payment-methods). We are currently developing this feature so you will have it in the future as a part of Mollie payments for WooCommerce.
 
+### Can I set up payment methods to show based on customers country?
+
+Yes, you can with Mollie Payments for WooCommerce plugin. Every payment method has a sell to a specific countries option.
+
+![](https://github.com/mollie/WooCommerce/blob/develop/wiki_images/Credit_Card_Settings.PNG)
+
+### Why do orders with payment method BankTransfer and Direct Debit get the status ‘on-hold’?
+
+These payment methods take longer than a few hours to complete. The order status is set to ‘on-hold’ to prevent the WooCommerce setting ‘Hold stock (minutes)’ ([inventory options](https://docs.woocommerce.com/document/configuring-woocommerce-settings/#inventory-options)) will cancel the order. The order stock is also reduced to reserve stock for these orders. The stock is restored if the payment fails or is cancelled. You can change the initial order status for these payment methods on their setting page.
+
+### I have a different question about this plugin
+
+Please contact info@mollie.com with your Mollie partner ID, please describe your problem as detailed as possible. Include screenshots where appropriate.
+
+Where possible, also include the Mollie log file. You can find the Mollie log files in /wp-content/uploads/wc-logs/ or /wp-content/plugin/woocommerce/logs.
+
+
+
