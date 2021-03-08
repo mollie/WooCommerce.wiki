@@ -53,3 +53,34 @@ There have been multiple people with issues when they copy their site to a stagi
 * Statuses after payment not updated because production site is set to https, staging site is not, and https>http redirect "blocks" the Mollie Webhook communication. Solution: disable https on staging site.
 * Mollie payments don't work on a localhost installation because the Webhook URL is not accepted by the Mollie API
 
+## Status not updated on GoDaddy servers
+
+If you are on a GoDaddy server and the payment status is not updated:
+
+* enable WP Debug
+* Place a new order
+* Wait 5 minutes and check the debug log
+
+Search for errors like this in the debug log:
+
+* Fatal error: Call to undefined method APCu_Object_Cache::incr2()
+* Fatal error: Call to undefined method Redis_Object_Cache::incr2()
+
+If you see those errors, you are experiencing a known issue n GoDaddy servers. To fix this (via FTP) go to /wp-content/object-cache.php and rename that to /wp-content/object-cache-old.php. Also let GoDaddy know you are experiencing this issue and refer to the below link.
+
+[Source](https://nl.godaddy.com/help)
+
+## Cancelling payments with WooCommerce Germanized
+
+The plugin "WooCommerce Germanized" has a setting "Avoid changing the payment method after ordering by the customer" in WooCommerce > Settings > Germanized > General. This makes it impossible for users to select a new payment method after cancelling the payment. Disable that if you do want customers to be able to select another payment method. 
+
+[https://monosnap.com/file/peCQDhm9Fz4bFBGg5nbKFomS9ppwf1.png](https://d1ro8r1rbfn3jf.cloudfront.net/ms_29927/qeAJMnPUAvhiIRqEwQsL4TpKOanTaT/WooCommerce%2BEinstellungen%2B%25E2%2580%25B9%2BChok%2BChai%2B-%2BWir%2Bkochen%2BThailand%2521%2B%25E2%2580%2594%2BWordPress%2B2017-08-30%2B10-01-15.png?Expires=1615201200&Signature=KWkyteyMfYTQZrPAq8HzXAsjNjzd1PeJUz1rtc-CcpliNhxPKOUdzJuKyZPMkkrl8Q04ESUx1LUw5dqs48Jxr-Aiga~~lLKF~o38vmGz-rGgVPzd6QY4L9Vah0EctFqDa0LhY1~13vxRyBG2Y6s~ezWSyHe-dVm-pz~5SqsjYryTtM4jn27Drd3c5KH~ZMVVjrrJAbLCxvmcuWBK3lPsNgE0h-mLV7eN0bz21ZnZhAIFGLbAKdfoCzFApbvjqEaFaxCclgatnfUGek-KKba3ZzcawzlqbRIVvzYXqcSe4QZoUty7PNE8nlqBPIJjXHSdjLGCgOy6Ys70eyhiN1T48w__&Key-Pair-Id=APKAJBCGYQYURKHBGCOA)
+
+## No status updates - WP-SpamShield
+
+According to the developer of WP-SpamShield, the plugin should not block communications from Mollie. Unfortunately we have seen that this happens anyway. There are two ways in which you can "fix" this. The first solution will keep the WP-SpamShield anti-spam protection in place on your site except for communication from Mollie, the second will disable WP-SpamShield for all forms except WP-SpamShield, CF7 and GravityForms.
+
+* Add the [Mollie's IPs](https://help.mollie.com/hc/nl/articles/213470829-Welke-IP-adressen-gebruikt-Mollie-Vanaf-welke-IP-range-kan-ik-requests-verwachten-) to the WP-SpamShield Whitelist (Settings > WP-SpamShield > General settings).
+* Uncheck "Disable anti-spam for miscellaneous forms" in Settings > WP-SpamShield > General settings. This is what WP-SpamShield advices themselves.
+
+
