@@ -1,4 +1,4 @@
-An order has a Status. Order statuses let you know how far along the order is, starting with “Pending payment” and ending with “Completed.” The following order statuses are used:
+An order has a **Status**. Order statuses let you know how far along the order is, starting with “Pending payment” and ending with “Completed.” The following order statuses are used:
 
 * **Pending payment** — Order received, no payment initiated. Awaiting payment (unpaid).
 * **Failed** — Payment failed or was declined (unpaid) or requires authentication (SCA). Note that this status may not show immediately and instead show as Pending until verified (e.g., PayPal).
