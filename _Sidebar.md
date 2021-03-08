@@ -33,3 +33,5 @@
 * [Mollie Components](https://github.com/mollie/WooCommerce/wiki/Mollie-Components)
 * [Apple Pay Button](https://github.com/mollie/WooCommerce/wiki/Apple-Pay-Button)
 * [Mollie Advanced Settings](https://github.com/mollie/WooCommerce/wiki/Mollie-Advanced-Settings)
+
+### Developer Documentation
