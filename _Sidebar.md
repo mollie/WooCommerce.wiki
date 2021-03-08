@@ -9,7 +9,7 @@
 * [Installation](https://github.com/mollie/WooCommerce/wiki/Installation)
 * [Setting up Mollie Payments for WooCommerce](https://github.com/mollie/WooCommerce/wiki/Setting-up-Mollie-Payments-for-WooCommerce)
 
-### Payment Methods
+## Payment Methods
 
 * [Setting up Bank Transfer payment gateway](https://github.com/mollie/WooCommerce/wiki/Setting-up-Bank-Transfer-payment-gateway)
 * [Setting up SEPA Direct Debit gateway](https://github.com/mollie/WooCommerce/wiki/Setting-up-SEPA-Direct-Debit-gateway)
