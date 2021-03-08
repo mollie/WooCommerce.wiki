@@ -82,6 +82,7 @@ Please go to the [signup page](https://www.mollie.com/signup) to create a new Mo
 ### [How to find the WooCommerce Mollie log files?](https://github.com/mollie/WooCommerce/wiki/How-to-find-the-WooCommerce-Mollie-log-files%3F)
 ### [Helpful snippets](https://github.com/mollie/WooCommerce/wiki/Helpful-snippets)
 ### [Common issues](https://github.com/mollie/WooCommerce/wiki/Common-issues)
+### [Multicurrency](https://github.com/mollie/WooCommerce/wiki/Multicurrency)
 
 
 
