@@ -45,6 +45,7 @@
 * [Composer Guzzle conflicts](https://github.com/mollie/WooCommerce/wiki/Composer-Guzzle-conflicts)
 * [Importing subscriptions](https://github.com/mollie/WooCommerce/wiki/Importing-subscriptions)
 * [Klarna & rounding issues](https://github.com/mollie/WooCommerce/wiki/Klarna-&-rounding-issues)
+* [Mollie Subscriptions Status](https://github.com/mollie/WooCommerce/wiki/Mollie-Subscriptions-Status)
 
 ## Help
 * FAQ
