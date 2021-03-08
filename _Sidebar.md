@@ -50,3 +50,4 @@
 ## Help
 * FAQ
 * Support
+* Payment Statuses
