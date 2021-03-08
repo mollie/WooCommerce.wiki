@@ -48,6 +48,6 @@
 * [Mollie Subscriptions Status](https://github.com/mollie/WooCommerce/wiki/Mollie-Subscriptions-Status)
 
 ## Help
-* FAQ
+* [FAQ](https://github.com/mollie/WooCommerce/wiki/FAQ)
 * Support
 * Payment Statuses
