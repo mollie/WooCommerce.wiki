@@ -16,12 +16,4 @@ Multicurrency in WooCommerce can be achieved in 3 ways:
 |[WooCommerce Multi Currency](https://wordpress.org/plugins/woo-multi-currency/)| 4k | Needs test | tested & seems compatible |
 |[Currency Switcher for WooCommerce](https://wordpress.org/plugins/currency-switcher-woocommerce/)| 3k | Needs test | tested & seems compatible |
 
-After testing it seems that most plugins implemented this in an ideal way, so the Mollie plugin with API v2 should support them without extra modifications. The area that will need extra testing and attention is these multicurrency plugins in combination with WooCommerce Subscriptions, when currency switching happens in the checkout. I'll also need to verify how the currency is set for renewal orders.
-
-Changes required in:
-- supported currency is now set plugin-wide in getSupportedCurrencies(), this should become payment method specific (see API v2 docs > Multicurrency > Supported currencies)
-- process_payment()
-- is_available() - min/max amounts
-- isValidForUse()
-- search for get_woocommerce_currency() usage
-- WooCommerce Subscriptions, [details](https://aelia.freshdesk.com/support/solutions/articles/3000045478-subscription-renewals-or-resubscriptions-are-processed-in-the-wrong-currency)
+After testing it seems that most plugins implemented this in an ideal way, so the Mollie plugin with API v2 should support them without extra modifications. The area that will need extra testing and attention is these multicurrency plugins in combination with WooCommerce Subscriptions, when currency switching happens in the checkout.
