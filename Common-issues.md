@@ -53,28 +53,3 @@ There have been multiple people with issues when they copy their site to a stagi
 * Statuses after payment not updated because production site is set to https, staging site is not, and https>http redirect "blocks" the Mollie Webhook communication. Solution: disable https on staging site.
 * Mollie payments don't work on a localhost installation because the Webhook URL is not accepted by the Mollie API
 
-## Status not updated on GoDaddy servers
-If you are on a GoDaddy server and the payment status is not updated: 
-* enable WP Debug
-* Place a new order
-* Wait 5 minutes and check the debug log
-
-Search for errors like this in the debug log:
-* Fatal error: Call to undefined method APCu_Object_Cache::incr2()
-* Fatal error: Call to undefined method Redis_Object_Cache::incr2() 
-
-If you see those errors, you are experiencing a known issue n GoDaddy servers. To fix this (via FTP) go to /wp-content/object-cache.php and rename that to /wp-content/object-cache-old.php. Also let GoDaddy know you are experiencing this issue and refer to the below link.
-
-[Source](https://nl.godaddy.com/community/Building-and-Managing-a-Website/fatal-error/td-p/31814)
-
-## Cancelling payments with WooCommerce Germanized
-
-The plugin "WooCommerce Germanized" has a setting "Avoid changing the payment method after ordering by the customer" in WooCommerce > Settings > Germanized > General. This makes it impossible for users to select a new payment method after cancelling the payment. Disable that if you do want customers to be able to select another payment method.
-https://monosnap.com/file/peCQDhm9Fz4bFBGg5nbKFomS9ppwf1.png
-
-## No status updates - WP-SpamShield
-
-According to the developer of WP-SpamShield, the plugin should not block communications from Mollie. Unfortunately we have seen that this happens anyway. There are two ways in which you can "fix" this. The first solution will keep the WP-SpamShield anti-spam protection in place on your site except for communication from Mollie, the second will disable WP-SpamShield for all forms except WP-SpamShield, CF7 and GravityForms.
-
-* Add the [Mollie's IPs](https://help.mollie.com/hc/nl/articles/213470829-Welke-IP-adressen-gebruikt-Mollie-Vanaf-welke-IP-range-kan-ik-requests-verwachten-) to the WP-SpamShield Whitelist (Settings > WP-SpamShield > General settings).
-* Uncheck "Disable anti-spam for miscellaneous forms" in Settings > WP-SpamShield > General settings. This is what WP-SpamShield advices themselves [(step 6 in Next Steps After Installation)](https://www.redsandmarketing.com/plugins/wp-spamshield/installation-instructions/).
