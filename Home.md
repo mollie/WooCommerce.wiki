@@ -83,6 +83,7 @@ Please go to the [signup page](https://www.mollie.com/signup) to create a new Mo
 ### [Helpful snippets](https://github.com/mollie/WooCommerce/wiki/Helpful-snippets)
 ### [Common issues](https://github.com/mollie/WooCommerce/wiki/Common-issues)
 ### [Multicurrency](https://github.com/mollie/WooCommerce/wiki/Multicurrency)
+### [Composer Guzzle conflicts](https://github.com/mollie/WooCommerce/wiki/Composer-Guzzle-conflicts)
 
 ## Help
 
