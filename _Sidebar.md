@@ -35,3 +35,5 @@
 * [Mollie Advanced Settings](https://github.com/mollie/WooCommerce/wiki/Mollie-Advanced-Settings)
 
 ### Developer Documentation
+
+* [Apple Pay Direct](https://github.com/mollie/WooCommerce/wiki/Apple-Pay-Direct)
