@@ -43,6 +43,7 @@
 * [Common issues](https://github.com/mollie/WooCommerce/wiki/Common-issues)
 * [Multicurrency](https://github.com/mollie/WooCommerce/wiki/Multicurrency)
 * [Composer Guzzle conflicts](https://github.com/mollie/WooCommerce/wiki/Composer-Guzzle-conflicts)
+* [Importing subscriptions](https://github.com/mollie/WooCommerce/wiki/Importing-subscriptions)
 
 ## Help
 * FAQ
