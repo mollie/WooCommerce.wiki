@@ -28,31 +28,33 @@ add_action( 'woocommerce_email_after_order_table', 'remove_mollie_payment_status
 
 By @afeistenauer in [Issue 99](https://github.com/mollie/WooCommerce/issues/99)
 
-Add payment fee to payment methods
+## Add payment fee to payment methods
 
-Please note that for some EU payments and countries, it's not allowed to add extra fees for payment methods. Read more Webshops mogen straks geen betaaltoeslagen meer doorberekenen aan consumenten. To add a payment fee to individual payment methods in WooCommerce, you can use one of the various plugins that handle this.
+Please note that for some EU payments and countries, it's not allowed to add extra fees for payment methods. Read more [Webshops mogen straks geen betaaltoeslagen meer doorberekenen aan consumenten](https://www.ictrecht.nl/blog/webshops-mogen-straks-geen-betaaltoeslagen-meer-doorberekenen-aan-consumenten). To add a payment fee to individual payment methods in WooCommerce, you can use one of the various plugins that handle this.
 
-At the moment we have tested and can recommend Payment Gateway Based Fees and Discounts for WooCommerce. Other plugins might also work.
+At the moment we have tested and can recommend [Payment Gateway Based Fees and Discounts for WooCommerce](https://wordpress.org/plugins/checkout-fees-for-woocommerce/). Other plugins might also work.
 
-We also recommend WooCommerce Pay for Payment 2.0.7 and up.
+We also recommend [WooCommerce Pay for Payment 2.0.7 and up](https://wordpress.org/plugins/woocommerce-pay-for-payment/).
 
 Latest compatibility test for payment gateway fees plugins (September 2018) with Mollie for WooCommerce 4.0.2 and WooCommerce 3.5 beta:
 
-    YES - WooCommerce Pay for Payment
-    YES - Booster
-    YES - WooCommerce Payment Fees Lite, but requires a change to is_available() that will be in Mollie for WooCommerce 4.0.3.
-    NO - Payment Gateway Based Fees and Discounts for WooCommerce
-    NO - WooCommerce Extra Charges To Payment Gateway (Standard) doesn't support Mollie Payments in the free version.
+* YES - WooCommerce Pay for Payment
+* YES - Booster
+* YES - WooCommerce Payment Fees Lite, but requires a change to is_available() that will be in Mollie for WooCommerce 4.0.3.
+* NO - Payment Gateway Based Fees and Discounts for WooCommerce
+* NO - [WooCommerce Extra Charges To Payment Gateway (Standard)](https://wordpress.org/plugins/woocommerce-extra-charges-to-payment-gateways/) doesn't support Mollie Payments in the free version.
 
-If you prefer and have a bit of technical experience, you can also consider another solution from GitHub). You should add the following code to the plugin Code Snippets or add it to your functions.php file. Below an example for the creditcard payment method.
+If you prefer and have a bit of technical experience, you can also consider another solution from [GitHub](https://github.com/vyskoczilova/woocommerce-payforpayment)). You should add the following code to the plugin [Code Snippets](https://wordpress.org/plugins/code-snippets/) or add it to your functions.php file. Below an example for the creditcard payment method.
 
+```php
 function mollie_creditcard_amount ($cost, $calculation_base, $current_gateway, $taxable, $include_taxes, $tax_class)
 {
     return 8;
 }
 add_filter("woocommerce_pay4pay_mollie_wc_gateway_creditcard_amount", "mollie_creditcard_amount", 10, 6);
+```
 
-Source: Issue 24
+Source: [Issue 24](https://github.com/mollie/WooCommerce/issues/24#issuecomment-321209910)
 
 ## Change 'Payment completed by' text on return page.
 
