@@ -90,6 +90,6 @@ Please go to the [signup page](https://www.mollie.com/signup) to create a new Mo
 ## Help
 
 ### [FAQ](https://github.com/mollie/WooCommerce/wiki/FAQ)
-### Support
+### [Support](https://github.com/mollie/WooCommerce/wiki/Support)
 ### Payment Statuses
 
