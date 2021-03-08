@@ -42,3 +42,7 @@
 * [Helpful snippets](https://github.com/mollie/WooCommerce/wiki/Helpful-snippets)
 * [Common issues](https://github.com/mollie/WooCommerce/wiki/Common-issues)
 * [Multicurrency](https://github.com/mollie/WooCommerce/wiki/Multicurrency)
+
+## Help
+* FAQ
+* Support
