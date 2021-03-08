@@ -39,3 +39,4 @@
 * [Apple Pay Direct](https://github.com/mollie/WooCommerce/wiki/Apple-Pay-Direct)
 * [How to find the status report in WooCommerce?](https://github.com/mollie/WooCommerce/wiki/How-to-find-the-status-report-in-WooCommerce%3F)
 * [How to find the WooCommerce Mollie log files?](https://github.com/mollie/WooCommerce/wiki/How-to-find-the-WooCommerce-Mollie-log-files%3F)
+* [Helpful snippets](https://github.com/mollie/WooCommerce/wiki/Helpful-snippets)
