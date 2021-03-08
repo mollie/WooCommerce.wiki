@@ -51,4 +51,4 @@
 
 * [FAQ](https://github.com/mollie/WooCommerce/wiki/FAQ)
 * [Support](https://github.com/mollie/WooCommerce/wiki/Support)
-* Payment Statuses
+* [Payment Statuses](https://github.com/mollie/WooCommerce/wiki/Payment-Statuses)
