@@ -36,6 +36,7 @@ These are called Automatic refunds as when you process refunds that are connecte
 2. **Scope**: Refunds normally extend to products, taxes, and shipping fees. However, transaction fees charged by the payment gateway will likely be lost and not refunded.
 3. **Setup**: Make sure that your API settings are set and test your payment gateway and refunds while in sandbox or test mode:
 4. **WooCommerce**: Refunds can be processed through the Orders.
+
    * Go to: **WooCommerce > Orders**.
    * Select the order to refund.
    * Go to the order summary, and select “Refund” to start.
