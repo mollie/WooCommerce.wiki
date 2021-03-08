@@ -1,8 +1,8 @@
-## **Mollie Payments for WooCommerce plugin**
+# **Mollie Payments for WooCommerce plugin**
 
 **[HOME](https://github.com/mollie/WooCommerce/wiki)**
 
-### Getting Started
+## Getting Started
 
 * [Overview](https://github.com/mollie/WooCommerce/wiki/Overview)
 * [Requirements](https://github.com/mollie/WooCommerce/wiki/Requirements) 
@@ -34,6 +34,6 @@
 * [Apple Pay Button](https://github.com/mollie/WooCommerce/wiki/Apple-Pay-Button)
 * [Mollie Advanced Settings](https://github.com/mollie/WooCommerce/wiki/Mollie-Advanced-Settings)
 
-### Developer Documentation
+## Developer Documentation
 
 * [Apple Pay Direct](https://github.com/mollie/WooCommerce/wiki/Apple-Pay-Direct)
