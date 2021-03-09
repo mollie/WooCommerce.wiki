@@ -3,11 +3,11 @@ After you have completed the onboarding process, follow these steps to navigate 
 * Go to **WooCommerce  > Settings > Mollie Settings > General**.
 * Click the **iDEAL** edit button under Mollie Settings.
 
-![](https://github.com/mollie/WooCommerce/blob/develop/wiki_images/iDEAL_Gateway.PNG)
+![](images/iDEAL_Gateway.PNG)
 
 You can configure the following settings for iDEAL gateway:
 
-![](https://github.com/mollie/WooCommerce/blob/develop/wiki_images/iDEAL_Settings.PNG)
+![](images/iDEAL_Settings.PNG)
 
 * **Enable/Disable** - Once enabled, the iDEAL option will show up in checkout.
 * **Title** - This controls the title that the user sees during checkout. Default iDEAL.
