@@ -3,11 +3,11 @@ After you have completed the onboarding process, follow these steps to navigate 
 * Go to **WooCommerce  > Settings > Mollie Settings > General**.
 * Click the **Bank Transfer** edit button under Mollie Settings.
 
-![](https://github.com/mollie/WooCommerce/blob/develop/wiki_images/Bank_Transfer_Gateway.PNG)
+![](images/Bank_Transfer_Gateway.PNG)
 
 You can configure the following settings for Bank Transfer gateway:
 
-![](https://github.com/mollie/WooCommerce/blob/develop/wiki_images/Bank_Transfer_Settings.PNG)
+![](images/Bank_Transfer_Settings.PNG)
 
 * **Enable/Disable** - Once enabled, the Bank Transfer option will show up in checkout. 
 * **Title** - This controls the title that the user sees during checkout. Default Bank Transfer.
