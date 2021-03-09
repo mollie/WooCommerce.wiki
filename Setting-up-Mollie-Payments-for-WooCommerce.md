@@ -9,7 +9,7 @@ Follow the steps below to connect the plugin to your Mollie account:
 
 Mollie status is now **Connected**.
 
-![](https://github.com/mollie/WooCommerce/blob/develop/wiki_images/Mollie_Settings_Connected.PNG)
+![](images/Mollie_Settings_Connected.PNG)
 
 You can set up, manage, enable and disable Mollie payment gateways through **WooCommerce  > Settings > Payments**
 
