@@ -2,7 +2,7 @@ After you have completed the onboarding process, follow these steps to navigate 
 
 * Go to **WooCommerce  > Settings > Mollie Settings > Advanced**
 
-![](https://github.com/mollie/WooCommerce/blob/develop/wiki_images/Mollie_Advanced_Settings.PNG)
+![](images/Mollie_Advanced_Settings.PNG)
 
 The following options are required to use the plugin and are used by all Mollie payment methods:
 
