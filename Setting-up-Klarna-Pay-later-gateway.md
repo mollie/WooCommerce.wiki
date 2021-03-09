@@ -3,7 +3,7 @@ After you have completed the onboarding process, follow these steps to navigate 
 * Go to **WooCommerce  > Settings > Mollie Settings > General**.
 * Click the **Klarna Pay later** edit button under Mollie Settings.
 
-![](https://github.com/mollie/WooCommerce/blob/develop/wiki_images/Klarna_Pay_later_Gateway.PNG)
+![](images/Klarna_Pay_later_Gateway.PNG)
 
 To accept payments via Klarna, all default WooCommerce checkout fields should be enabled and required:
 
@@ -18,7 +18,7 @@ To accept payments via Klarna, all default WooCommerce checkout fields should be
 
 You can configure the following settings for Klarna Pay later gateway:
 
-![](https://github.com/mollie/WooCommerce/blob/develop/wiki_images/Klarna_Pay_later_Settings.PNG)
+![](images/Klarna_Pay_later_Settings.PNG)
 
 * **Enable/Disable** - Once enabled, the Klarna Pay later option will show up in checkout.
 * **Title** - This controls the title that the user sees during checkout. Default Klarna Pay later.
