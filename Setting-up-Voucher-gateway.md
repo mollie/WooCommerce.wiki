@@ -3,11 +3,11 @@ After you have completed the onboarding process, follow these steps to navigate 
 * Go to **WooCommerce  > Settings > Mollie Settings > General**.
 * Click the **Voucher** edit button under Mollie Settings.
 
-![](https://github.com/mollie/WooCommerce/blob/develop/wiki_images/Voucher_Gateway.PNG)
+![](images/Voucher_Gateway.PNG)
 
 You can configure the following settings for Voucher gateway:
 
-![](https://github.com/mollie/WooCommerce/blob/develop/wiki_images/Voucher_Settings.PNG)
+![](images/Voucher_Settings.PNG)
 
 * **Enable/Disable** - Once enabled, the Voucher option will show up in checkout.
 * **Title** - This controls the title that the user sees during checkout. Default Voucher.
@@ -18,13 +18,13 @@ You can configure the following settings for Voucher gateway:
 
 Once you enable Voucher gateway, navigate to any Simple or Variable product and choose one of the four options for the Product voucher category under Mollie Settings:
 
-![](https://github.com/mollie/WooCommerce/blob/develop/wiki_images/Product_Mollie_Settings.PNG)
+![](images/Product_Mollie_Settings.PNG)
 
 Once you enable Voucher gateway, navigate to product categories and choose one of the four options for the Mollie voucher category to apply to all products with the chosen category:
 
-![](https://github.com/mollie/WooCommerce/blob/develop/wiki_images/Product_categories.PNG)
+![](images/Product_categories.PNG)
 
 Once you enable Voucher gateway, when you do the bulk edit on the products overview you will have an option to choose one of the four options for the Mollie voucher category  for the selected products:
 
-![](https://github.com/mollie/WooCommerce/blob/develop/wiki_images/Products%20bulk.PNG)
+![](images/Products%20bulk.PNG)
 
