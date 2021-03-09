@@ -3,11 +3,11 @@ After you have completed the onboarding process, follow these steps to navigate 
 * Go to * WooCommerce  > Settings > Mollie Settings > General.
 * Click the **KBC/CBC Payment Button** edit button under Mollie Settings.
 
-![](https://github.com/mollie/WooCommerce/blob/develop/wiki_images/KBC_CBC_Payment_Button_Gateway.PNG)
+![](images/KBC_CBC_Payment_Button_Gateway.PNG)
 
 You can configure the following settings for KBC/CBC Payment Button gateway:
 
-![](https://github.com/mollie/WooCommerce/blob/develop/wiki_images/KBC_CBC_Payment_Button_Settings.PNG)
+![](images/KBC_CBC_Payment_Button_Settings.PNG)
 
 * **Enable/Disable** - Once enabled, the KBC/CBC Payment Button option will show up in checkout.
 * **Title** - This controls the title that the user sees during checkout. Default KBC/CBC Payment Button.
