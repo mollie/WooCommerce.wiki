@@ -3,11 +3,11 @@ After you have completed the onboarding process, follow these steps to navigate 
 * Go to **WooCommerce  > Settings > Mollie Settings > General**.
 * Click the **EPS** edit button under Mollie Settings.
 
-![](https://github.com/mollie/WooCommerce/blob/develop/wiki_images/EPS_Gateway.PNG)
+![](images/EPS_Gateway.PNG)
 
 You can configure the following settings for EPS gateway:
 
-![](https://github.com/mollie/WooCommerce/blob/develop/wiki_images/EPS_Settings.PNG)
+![](images/EPS_Settings.PNG)
 
 * **Enable/Disable** - Once enabled, the EPS option will show up in checkout.
 * **Title** - This controls the title that the user sees during checkout. Default EPS.
