@@ -3,11 +3,11 @@ After you have completed the onboarding process, follow these steps to navigate 
 * Go to **WooCommerce  > Settings > Mollie Settings > General**.
 * Click the **Credit Card** edit button under Mollie Settings.
 
-![](https://github.com/mollie/WooCommerce/blob/develop/wiki_images/Credit_Card_Gateway.PNG)
+![](images/Credit_Card_Gateway.PNG)
 
 You can configure the following settings for Credit Card gateway:
 
-![](https://github.com/mollie/WooCommerce/blob/develop/wiki_images/Credit_Card_Settings.PNG)
+![](images/Credit_Card_Settings.PNG)
 
 * **Enable/Disable** - Once enabled, the Credit Card option will show up in checkout.
 * **Title** - This controls the title that the user sees during checkout. Default Credit Card.
