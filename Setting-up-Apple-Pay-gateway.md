@@ -3,11 +3,11 @@ After you have completed the onboarding process, follow these steps to navigate 
 * Go to **WooCommerce  > Settings > Mollie Settings > General**.
 * Click the **Apple Pay** edit button under Mollie Settings.
 
-![](https://github.com/mollie/WooCommerce/blob/develop/wiki_images/Apple_Pay_Gateway.PNG)
+![](images/Apple_Pay_Gateway.PNG)
 
 You can configure the following settings for Apple Pay gateway:
 
-![](https://github.com/mollie/WooCommerce/blob/develop/wiki_images/Apple_Pay_Settings.PNG)
+![](images/Apple_Pay_Settings.PNG)
 
 * **Enable/Disable** - Once enabled, the Apple Pay option will show up in checkout.
 * **Title** - This controls the title that the user sees during checkout. Default Apple Pay.
