@@ -35,7 +35,7 @@ Yes, you can with a separate plugin. At the moment we have tested and can recomm
 
 Yes, you can with Mollie Payments for WooCommerce plugin. Every payment method has a sell to a specific countries option.
 
-![](https://github.com/mollie/WooCommerce/blob/develop/wiki_images/Credit_Card_Settings.PNG)
+![](images/Credit_Card_Settings.PNG)
 
 ### Why do orders with payment method BankTransfer and Direct Debit get the status ‘on-hold’?
 
