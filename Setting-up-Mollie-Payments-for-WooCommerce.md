@@ -13,7 +13,7 @@ Mollie status is now **Connected**.
 
 You can set up, manage, enable and disable Mollie payment gateways through **WooCommerce  > Settings > Payments**
 
-![](https://github.com/mollie/WooCommerce/blob/develop/wiki_images/Payment_Methods.PNG)
+![](images/Payment_Methods.PNG)
 
 To set up the desired payment method, click on **Set up** button and you will be redirected to the payment method edit screen.
 
