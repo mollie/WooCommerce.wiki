@@ -50,7 +50,7 @@ Here we will guide you through the need to knows about the plugin.
 
 Please go to the [signup page](https://www.mollie.com/signup) to create a new Mollie account and start receiving payments in a couple of minutes. Payment methods must be enabled on your Mollie account to be able to use them.
 
-![](https://github.com/mollie/WooCommerce/blob/develop/wiki_images/Mollie_peymant_methods.PNG)
+![](images/Mollie_peymant_methods.PNG)
 
 ### [Setting up Bank Transfer payment gateway](https://github.com/mollie/WooCommerce/wiki/Setting-up-Bank-Transfer-payment-gateway)
 ### [Setting up SEPA Direct Debit gateway](https://github.com/mollie/WooCommerce/wiki/Setting-up-SEPA-Direct-Debit-gateway)
