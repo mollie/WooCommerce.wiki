@@ -3,11 +3,11 @@ After you have completed the onboarding process, follow these steps to navigate 
 * Go to **WooCommerce  > Settings > Mollie Settings > General**.
 * Click the **SEPA Direct Debit** edit button under Mollie Settings.
 
-![](https://github.com/mollie/WooCommerce/blob/develop/wiki_images/SEPA_Direct_Debit_Gateway.PNG)
+![](images/SEPA_Direct_Debit_Gateway.PNG)
 
 You can configure the following settings for SEPA Direct Debit gateway:
 
-![](https://github.com/mollie/WooCommerce/blob/develop/wiki_images/SEPA_Direct_Debit_Settings.PNG)
+![](images/SEPA_Direct_Debit_Settings.PNG)
 
 * **Enable/Disable** - Once enabled, the SEPA Direct Debit option will show up in checkout.
 * **Title** - This controls the title that the user sees during checkout. Default SEPA Direct Debit.
