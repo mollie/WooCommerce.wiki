@@ -3,11 +3,11 @@ After you have completed the onboarding process, follow these steps to navigate 
 * Go to **WooCommerce  > Settings > Mollie Settings > Genera**l.
 * Click the **Bancontact** edit button under Mollie Settings.
 
-![](https://github.com/mollie/WooCommerce/blob/develop/wiki_images/Bancontact_Gateway.PNG)
+![](images/Bancontact_Gateway.PNG)
 
 You can configure the following settings for Bancontact gateway:
 
-![](https://github.com/mollie/WooCommerce/blob/develop/wiki_images/Bancontact_Settings.PNG)
+![](images/Bancontact_Settings.PNG)
 
 * **Enable/Disable** - Once enabled, the Bancontact option will show up in checkout.
 * **Title**- This controls the title that the user sees during checkout. Default Bancontact.
