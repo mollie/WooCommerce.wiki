@@ -3,11 +3,11 @@ After you have completed the onboarding process, follow these steps to navigate 
 * Go to **WooCommerce  > Settings > Mollie Settings > General**.
 * Click the **MyBank** edit button under Mollie Settings.
 
-![](https://github.com/mollie/WooCommerce/blob/develop/wiki_images/MyBank_Gateway.PNG)
+![](images/MyBank_Gateway.PNG)
 
 You can configure the following settings for MyBank gateway:
 
-![](https://github.com/mollie/WooCommerce/blob/develop/wiki_images/MyBank_Settings.PNG)
+![](images/MyBank_Settings.PNG)
 
 * **Enable/Disable** - Once enabled, the MyBank option will show up in checkout.
 * **Title** - This controls the title that the user sees during checkout. Default MyBank.
