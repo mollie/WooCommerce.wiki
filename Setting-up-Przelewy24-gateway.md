@@ -3,13 +3,13 @@ After you have completed the onboarding process, follow these steps to navigate 
 * Go to **WooCommerce  > Settings > Mollie Settings > General**.
 * Click the **Przelewy24** edit button under Mollie Settings.
 
-![](https://github.com/mollie/WooCommerce/blob/develop/wiki_images/Przelewy24_Gateway.PNG)
+![](images/Przelewy24_Gateway.PNG)
 
 To accept payments via Przelewy24, a customer email is required for every payment.
 
 You can configure the following settings for Przelewy24 gateway:
 
-![](https://github.com/mollie/WooCommerce/blob/develop/wiki_images/Przelewy24_Settings.PNG)
+![](images/Przelewy24_Settings.PNG)
 
 * **Enable/Disable** - Once enabled, the Przelewy24 option will show up in checkout.
 * **Title** - This controls the title that the user sees during checkout. Default Przelewy24.
