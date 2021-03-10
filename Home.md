@@ -48,6 +48,8 @@ Here we will guide you through the need to knows about the plugin.
 
 ## Mixed
 
+### [Refunds](https://github.com/mollie/WooCommerce/wiki/Refunds)
+
 ## Help
 
 ### [FAQ](https://github.com/mollie/WooCommerce/wiki/FAQ)
