@@ -46,6 +46,8 @@ Here we will guide you through the need to knows about the plugin.
 ### [Importing subscriptions](https://github.com/mollie/WooCommerce/wiki/Importing-subscriptions)
 ### [Klarna & rounding issues](https://github.com/mollie/WooCommerce/wiki/Klarna-&-rounding-issues)
 
+## Mixed
+
 ## Help
 
 ### [FAQ](https://github.com/mollie/WooCommerce/wiki/FAQ)
