@@ -37,3 +37,5 @@
 * Klarna Slice it (Germany, Austria, Finland)
 
 Please go to the [signup page](https://www.mollie.com/dashboard/signup?lang=en) to create a new Mollie account and start receiving payments in a couple of minutes. Payment methods must be enabled on your Mollie account to be able to use them.
+
+![](images/Mollie_peymant_methods.PNG)
