@@ -48,6 +48,10 @@
 * [Klarna & rounding issues](https://github.com/mollie/WooCommerce/wiki/Klarna-&-rounding-issues)
 * [Mollie Subscriptions Status](https://github.com/mollie/WooCommerce/wiki/Mollie-Subscriptions-Status)
 
+## Mixed
+
+* [Refunds](https://github.com/mollie/WooCommerce/wiki/Refunds)
+
 ## Help
 
 * [FAQ](https://github.com/mollie/WooCommerce/wiki/FAQ)
