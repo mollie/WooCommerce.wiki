@@ -49,10 +49,10 @@ Here we will guide you through the need to knows about the plugin.
 ## Mixed
 
 ### [Refunds](https://github.com/mollie/WooCommerce/wiki/Refunds)
+### [Payment Statuses](https://github.com/mollie/WooCommerce/wiki/Payment-Statuses)
 
 ## Help
 
 ### [FAQ](https://github.com/mollie/WooCommerce/wiki/FAQ)
 ### [Support](https://github.com/mollie/WooCommerce/wiki/Support)
-### [Payment Statuses](https://github.com/mollie/WooCommerce/wiki/Payment-Statuses)
 
