@@ -15,7 +15,6 @@
 
 * iDEAL (Netherlands)
 * Bancontact (Belgium)
-* ING Home’Pay (Belgium)
 * Giropay (Germany)
 * EPS (Austria)
 * Przelewy24 (Poland)
