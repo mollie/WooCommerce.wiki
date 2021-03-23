@@ -47,6 +47,9 @@
 
 ## Subscriptions
 
+* [WooCommerce Subsriptions](https://github.com/mollie/WooCommerce/wiki/WooCommerce-Subscriptions)
+* eCurring Subscriptions
+
 ## Mixed
 
 * [Refunds](https://github.com/mollie/WooCommerce/wiki/Refunds)
