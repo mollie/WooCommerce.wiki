@@ -41,6 +41,18 @@ Yes, you can with Mollie Payments for WooCommerce plugin. Every payment method h
 
 These payment methods take longer than a few hours to complete. The order status is set to ‘on-hold’ to prevent the WooCommerce setting ‘Hold stock (minutes)’ ([inventory options](https://docs.woocommerce.com/document/configuring-woocommerce-settings/#inventory-options)) will cancel the order. The order stock is also reduced to reserve stock for these orders. The stock is restored if the payment fails or is cancelled. You can change the initial order status for these payment methods on their setting page.
 
+### How to find the status report in WooCommerce?
+
+To view your System Status report:
+
+1. Go to: WooCommerce > Status.
+2. Troubleshoot using the info below, before opening a ticket at Woo Support.
+3. Select Get System Report and copy/paste it into your Support Ticket, if you’re still having issues. The information included will help our support team narrow down the issue much quicker.
+
+Source: 
+
+[Understanding the WooCommerce System Status Report](https://docs.woocommerce.com/document/understanding-the-woocommerce-system-status-report/)
+
 ### I have a different question about this plugin
 
 Please contact info@mollie.com with your Mollie partner ID, please describe your problem as detailed as possible. Include screenshots where appropriate.
