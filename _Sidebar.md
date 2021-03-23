@@ -45,6 +45,8 @@
 * [Klarna & rounding issues](https://github.com/mollie/WooCommerce/wiki/Klarna-&-rounding-issues)
 * [Webhooks](https://github.com/mollie/WooCommerce/wiki/Webhooks)
 
+## Subscriptions
+
 ## Mixed
 
 * [Refunds](https://github.com/mollie/WooCommerce/wiki/Refunds)
