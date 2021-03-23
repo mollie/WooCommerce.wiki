@@ -1,7 +1,7 @@
-Mollie Payments for WooCommerce (MOWO) supports WooCommerce Subscriptions. 
+Mollie Payments for WooCommerce supports WooCommerce Subscriptions. 
 
 Uses the Mollie [Recurring API](https://www.mollie.com/be/docs/recurring), not the Subscriptions API. That means that:
-- a customer get's a mandate after a first successful payment. 
+- a customer gets a mandate after a first successful payment. 
 - for as long as that mandate is valid, payments can be created and completed automatically without the need for the customer to manually confirm. 
 - these payments are processed via credit card or SEPA Direct Debit (whichever payment method has a valid mandate).
 - amount, times, interval are all flexible ([on-demand](https://www.mollie.com/be/docs/recurring#on-demand))
