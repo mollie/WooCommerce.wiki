@@ -9,9 +9,14 @@ You can configure the following settings for Apple Pay gateway:
 
 ![](images/Apple_Pay_Settings.PNG)
 
+The following options are required to use the Apple Pay gateway:
+
 * **Enable/Disable** - Once enabled, the Apple Pay option will show up in checkout.
 * **Title** - This controls the title that the user sees during checkout. Default Apple Pay.
 * **Display logo** - Display logo on the checkout page. Default enabled.
 * **Description** - Payment method description that the customer will see on your checkout.
-* **Sell to specific countries** - Drop down list of all available countries. To select the  desired countries select one or several countries from the drop down list. To select all countries click on the “Select all” button, or if you wish to unselect all countries click on the “Select none” button. If the field is left empty, then the countries from the WooCommerce general settings will be set.
-* **Enable Apple Pay Button** - Enable the Apple Pay direct buy button.
+
+The following options are required to use the Apple Pay Direct button:
+
+* **Enable Apple Pay Button on Cart page** - Enable the Apple Pay direct buy button on the Cart page.
+* **Enable Apple Pay Button on Product page**  - Enable the Apple Pay direct buy button on the Product page.
