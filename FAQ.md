@@ -61,6 +61,18 @@ To access the WooCommerce Mollie log files:
 2. Choose a log file by selecting a date from the drop-down labeled mollie-payments-for-woocommerce
 3. Click View
 
+### How can I send a payment link for unpaid orders?
+
+Orders that are “Pending payment” can be paid for through the payment link.
+
+As the shop manager:
+
+1. Go to: **WooCommerce > Orders**.
+
+2. Go to Order with **Pending Payment** status
+
+Use the **Order Actions** dropdown to Email invoice / order details to the customer with payment instructions.
+
 ### I have a different question about this plugin
 
 Please contact info@mollie.com with your Mollie partner ID, please describe your problem as detailed as possible. Include screenshots where appropriate.
