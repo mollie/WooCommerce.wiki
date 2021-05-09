@@ -1,1 +1,1 @@
-wdawd
+## Setting up Bank Transfer payment gateway
