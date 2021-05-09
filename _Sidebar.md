@@ -12,6 +12,7 @@
 ## Payment Methods
 
 * [Payment Methods Overview](https://github.com/mollie/WooCommerce/wiki/Payment-Methods-Overview)
+* [Setting up Payment Methods](https://github.com/mollie/WooCommerce/wiki/Setting-up-Payment-Methods)
 * [Setting up Bank Transfer payment gateway](https://github.com/mollie/WooCommerce/wiki/Setting-up-Bank-Transfer-payment-gateway)
 * [Setting up SEPA Direct Debit gateway](https://github.com/mollie/WooCommerce/wiki/Setting-up-SEPA-Direct-Debit-gateway)
 * [Setting up iDEAL gateway](https://github.com/mollie/WooCommerce/wiki/Setting-up-iDEAL-gateway)
