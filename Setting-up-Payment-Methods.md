@@ -346,7 +346,7 @@ You can configure the following settings for Giropay gateway:
 
 After you have completed the onboarding process, follow these steps to navigate to the KBC/CBC Payment Button payment method settings:
 
-* Go to * WooCommerce  > Settings > Mollie Settings > General.
+* Go to **WooCommerce  > Settings > Mollie Settings > General.**
 * Click the **KBC/CBC Payment Button** edit button under Mollie Settings.
 
 ![](images/KBC_CBC_Payment_Button_Gateway.PNG)
@@ -368,7 +368,7 @@ You can configure the following settings for KBC/CBC Payment Button gateway:
 
 After you have completed the onboarding process, follow these steps to navigate to the Bancontact payment method settings:
 
-* Go to **WooCommerce  > Settings > Mollie Settings > Genera**l.
+* Go to **WooCommerce  > Settings > Mollie Settings > General**.
 * Click the **Bancontact** edit button under Mollie Settings.
 
 ![](images/Bancontact_Gateway.PNG)
