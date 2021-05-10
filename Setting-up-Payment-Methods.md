@@ -14,8 +14,10 @@ You can configure the following settings for Bank Transfer gateway:
 * **Enable/Disable** - Once enabled, the Bank Transfer option will show up in checkout. 
 * **Title** - This controls the title that the user sees during checkout. Default Bank Transfer.
 * **Display logo** - Display logo on the checkout page. Default enabled.
+* **Enable custom logo** - Enable the feature to add a custom logo for this gateway. This feature will have precedence over other logo options. Default: Disabled.
 * **Description** - Payment method description that the customer will see on your checkout.
 * **Sell to specific countries** - Drop down list of all available countries. To select the  desired countries select one or several countries from the drop down list. To select all countries click on the “Select all” button, or if you wish to unselect all countries click on the “Select none” button. If the field is left empty, then the countries from the WooCommerce general settings will be set.
+* **Payment Surcharge** - Choose between ‘no fee’, ‘fixed fee’, ‘percentage’ and ‘fixed fee and percentage’ payment surcharge for this gateway. Default: No fee.
 * **Initial order status** - Select box with options Pending payment and On hold (default). Some payment methods take longer than a few hours to complete. The initial order state is then set to 'On hold'. This ensures the order is not cancelled when the setting Hold Stock (minutes) is used.
 * **Activate expiry date setting** - Enable expiry date for payments checkbox. Enable this option if you want to be able to set the number of days after the payment will expire. This will turn all transactions into payments instead of orders.
 * **Expiry date** - Number input field. Number of days after the payment will expire. Default 12 days.
@@ -38,7 +40,9 @@ You can configure the following settings for SEPA Direct Debit gateway:
 
 * **Enable/Disable** - Once enabled, the SEPA Direct Debit option will show up in checkout.
 * **Title** - This controls the title that the user sees during checkout. Default SEPA Direct Debit.
+* **Enable custom logo** - Enable the feature to add a custom logo for this gateway. This feature will have precedence over other logo options. Default: Disabled.
 * **Sell to specific countries** - Drop down list of all available countries. To select the  desired countries select one or several countries from the drop down list. To select all countries click on the “Select all” button, or if you wish to unselect all countries click on the “Select none” button. If the field is left empty, then the countries from the WooCommerce general settings will be set.
+* **Payment Surcharge** - Choose between ‘no fee’, ‘fixed fee’, ‘percentage’ and ‘fixed fee and percentage’ payment surcharge for this gateway. Default: No fee.
 * **Initial order status** - Select box with options Pending payment and On hold (default). Some payment methods take longer than a few hours to complete. The initial order state is then set to 'On hold'. This ensures the order is not cancelled when the setting Hold Stock (minutes) is used.
 
 ## Setting up iDEAL gateway
@@ -57,8 +61,10 @@ You can configure the following settings for iDEAL gateway:
 * **Enable/Disable** - Once enabled, the iDEAL option will show up in checkout.
 * **Title** - This controls the title that the user sees during checkout. Default iDEAL.
 * **Display logo** - Display logo on the checkout page. Default enabled.
+* **Enable custom logo** - Enable the feature to add a custom logo for this gateway. This feature will have precedence over other logo options. Default: Disabled.
 * **Description** - Payment method description that the customer will see on your checkout. Default Select your bank.
 * **Sell to specific countries** - Drop down list of all available countries. To select the  desired countries select one or several countries from the drop down list. To select all countries click on the “Select all” button, or if you wish to unselect all countries click on the “Select none” button. If the field is left empty, then the countries from the WooCommerce general settings will be set.
+* **Payment Surcharge** - Choose between ‘no fee’, ‘fixed fee’, ‘percentage’ and ‘fixed fee and percentage’ payment surcharge for this gateway. Default: No fee.
 * **Initial order status** - Select box with options Pending payment and On hold (default). Some payment methods take longer than a few hours to complete. The initial order state is then set to 'On hold'. This ensures the order is not cancelled when the setting Hold Stock (minutes) is used.
 * **Show iDEAL banks dropdown** - If you disable this, a dropdown with various  iDEAL banks will not be shown in WooCommerce checkout, so users will select a iDEAL bank on the Mollie payment page after checkout. Default enabled.
 * **Issuers empty option** - This text will be displayed as the first option in the iDEAL issuers drop down. If nothing is entered, "Select your bank" will be shown. Only if the above 'Show iDEAL banks dropdown' is enabled.
@@ -90,8 +96,10 @@ You can configure the following settings for Klarna Pay later gateway:
 * **Enable/Disable** - Once enabled, the Klarna Pay later option will show up in checkout.
 * **Title** - This controls the title that the user sees during checkout. Default Klarna Pay later.
 * **Display logo** - Display logo on the checkout page. Default enabled.
+* **Enable custom logo** - Enable the feature to add a custom logo for this gateway. This feature will have precedence over other logo options. Default: Disabled.
 * **Description** - Payment method description that the customer will see on your checkout.
 * **Sell to specific countries** - Drop down list of all available countries. To select the  desired countries select one or several countries from the drop down list. To select all countries click on the “Select all” button, or if you wish to unselect all countries click on the “Select none” * button. If the field is left empty, then the countries from the WooCommerce general settings will be set.
+* **Payment Surcharge** - Choose between ‘no fee’, ‘fixed fee’, ‘percentage’ and ‘fixed fee and percentage’ payment surcharge for this gateway. Default: No fee.
 
 ## Setting up PayPal gateway
 
@@ -109,8 +117,10 @@ You can configure the following settings for PayPal gateway:
 * Enable/Disable - Once enabled, the PayPal option will show up in checkout.
 * Title - This controls the title that the user sees during checkout. Default PayPal.
 * Display logo - Display logo on the checkout page. Default enabled.
+* **Enable custom logo** - Enable the feature to add a custom logo for this gateway. This feature will have precedence over other logo options. Default: Disabled.
 * Description - Payment method description that the customer will see on your checkout.
 * Sell to specific countries - Drop down list of all available countries. To select the  desired countries select one or several countries from the drop down list. To select all countries click on the “Select all” button, or if you wish to unselect all countries click on the “Select none” button. If the field is left empty, then the countries from the WooCommerce general settings will be set.
+* **Payment Surcharge** - Choose between ‘no fee’, ‘fixed fee’, ‘percentage’ and ‘fixed fee and percentage’ payment surcharge for this gateway. Default: No fee.
 
 ## Setting up SOFORT Banking gateway
 
@@ -128,8 +138,10 @@ You can configure the following settings for SOFORT Banking gateway:
 * **Enable/Disable** - Once enabled, the SOFORT Banking option will show up in checkout.
 * **Title** - This controls the title that the user sees during checkout. Default SOFORT Banking.
 * **Display logo** - Display logo on the checkout page. Default enabled.
+* **Enable custom logo** - Enable the feature to add a custom logo for this gateway. This feature will have precedence over other logo options. Default: Disabled.
 * **Description** - Payment method description that the customer will see on your checkout.
 * **Sell to specific countries** - Drop down list of all available countries. To select the  desired countries select one or several countries from the drop down list. To select all countries click on the “Select all” button, or if you wish to unselect all countries click on the “Select none” button. If the field is left empty, then the countries from the WooCommerce general settings will be set.
+* **Payment Surcharge** - Choose between ‘no fee’, ‘fixed fee’, ‘percentage’ and ‘fixed fee and percentage’ payment surcharge for this gateway. Default: No fee.
 * **Initial order status** - Select box with options Pending payment and On hold (default). Some payment methods take longer than a few hours to complete. The initial order state is then set to 'On hold'. This ensures the order is not cancelled when the setting Hold Stock (minutes) is used.
 
 ## Setting up MyBank gateway
@@ -148,8 +160,10 @@ You can configure the following settings for MyBank gateway:
 * **Enable/Disable** - Once enabled, the MyBank option will show up in checkout.
 * **Title** - This controls the title that the user sees during checkout. Default MyBank.
 * **Display logo** - Display logo on the checkout page. Default enabled.
+* **Enable custom logo** - Enable the feature to add a custom logo for this gateway. This feature will have precedence over other logo options. Default: Disabled.
 * **Description** - Payment method description that the customer will see on your checkout.
 * **Sell to specific countries** - Drop down list of all available countries. To select the  desired countries select one or several countries from the drop down list. To select all countries click on the “Select all” button, or if you wish to unselect all countries click on the “Select none” button. If the field is left empty, then the countries from the WooCommerce general settings will be set.
+* **Payment Surcharge** - Choose between ‘no fee’, ‘fixed fee’, ‘percentage’ and ‘fixed fee and percentage’ payment surcharge for this gateway. Default: No fee.
 
 ## Setting up Belfius Direct Net gateway
 
@@ -167,8 +181,10 @@ You can configure the following settings for Belfius Direct Net gateway:
 * **Enable/Disable** - Once enabled, the Belfius Direct Net option will show up in checkout.
 * **Title** - This controls the title that the user sees during checkout. Default Belfius Direct Net.
 * **Display logo** - Display logo on the checkout page. Default enabled.
+* **Enable custom logo** - Enable the feature to add a custom logo for this gateway. This feature will have precedence over other logo options. Default: Disabled.
 * **Description** - Payment method description that the customer will see on your checkout.
 * **Sell to specific countries** - Drop down list of all available countries. To select the  desired countries select one or several countries from the drop down list. To select all countries click on the “Select all” button, or if you wish to unselect all countries click on the “Select none” button. If the field is left empty, then the countries from the WooCommerce general settings will be set.
+* **Payment Surcharge** - Choose between ‘no fee’, ‘fixed fee’, ‘percentage’ and ‘fixed fee and percentage’ payment surcharge for this gateway. Default: No fee.
 * **Initial order status** - Select box with options Pending payment and On hold (default). Some payment methods take longer than a few hours to complete. The initial order state is then set to 'On hold'. This ensures the order is not cancelled when the setting Hold Stock (minutes) is used.
 
 ## Setting up EPS gateway
@@ -187,8 +203,10 @@ You can configure the following settings for EPS gateway:
 * **Enable/Disable** - Once enabled, the EPS option will show up in checkout.
 * **Title** - This controls the title that the user sees during checkout. Default EPS.
 * **Display logo** - Display logo on the checkout page. Default enabled.
+* **Enable custom logo** - Enable the feature to add a custom logo for this gateway. This feature will have precedence over other logo options. Default: Disabled.
 * **Description** - Payment method description that the customer will see on your checkout.
 * **Sell to specific countries** - Drop down list of all available countries. To select the  desired countries select one or several countries from the drop down list. To select all countries click on the “Select all” button, or if you wish to unselect all countries click on the “Select none” button. If the field is left empty, then the countries from the WooCommerce general settings will be set.
+* **Payment Surcharge** - Choose between ‘no fee’, ‘fixed fee’, ‘percentage’ and ‘fixed fee and percentage’ payment surcharge for this gateway. Default: No fee.
 * **Initial order status** - Select box with options Pending payment and On hold (default). Some payment methods take longer than a few hours to complete. The initial order state is then set to 'On hold'. This ensures the order is not cancelled when the setting Hold Stock (minutes) is used.
 
 ## Setting up Klarna Slice it gateway
@@ -218,8 +236,10 @@ You can configure the following settings for Klarna Slice it gateway:
 * **Enable/Disable** - Once enabled, the Klarna Slice it option will show up in checkout.
 * **Title** - This controls the title that the user sees during checkout. Default Klarna Slice it.
 * **Display logo** - Display logo on the checkout page. Default enabled.
+* **Enable custom logo** - Enable the feature to add a custom logo for this gateway. This feature will have precedence over other logo options. Default: Disabled.
 * **Description** - Payment method description that the customer will see on your checkout.
 * **Sell to specific countries** - Drop down list of all available countries. To select the  desired countries select one or several countries from the drop down list. To select all countries click on the “Select all” button, or if you wish to unselect all countries click on the “Select none” button. If the field is left empty, then the countries from the WooCommerce general settings will be set.
+* **Payment Surcharge** - Choose between ‘no fee’, ‘fixed fee’, ‘percentage’ and ‘fixed fee and percentage’ payment surcharge for this gateway. Default: No fee.
 
 ## Setting up paysafecard gateway
 
@@ -235,8 +255,10 @@ You can configure the following settings for paysafecard gateway:
 * **Enable/Disable** - Once enabled, the paysafecard option will show up in checkout.
 * **Title** - This controls the title that the user sees during checkout. Default paysafecard.
 * **Display logo** - Display logo on the checkout page. Default enabled.
+* **Enable custom logo** - Enable the feature to add a custom logo for this gateway. This feature will have precedence over other logo options. Default: Disabled.
 * **Description** - Payment method description that the customer will see on your checkout.
 * **Sell to specific countries** - Drop down list of all available countries. To select the  desired countries select one or several countries from the drop down list. To select all countries click on the “Select all” button, or if you wish to unselect all countries click on the “Select none” button. If the field is left empty, then the countries from the WooCommerce general settings will be set.
+* **Payment Surcharge** - Choose between ‘no fee’, ‘fixed fee’, ‘percentage’ and ‘fixed fee and percentage’ payment surcharge for this gateway. Default: No fee.
 
 ## Setting up Gift cards gateway
 
@@ -254,8 +276,10 @@ You can configure the following settings for Gift cards gateway:
 * **Enable/Disable** - Once enabled, the Gift cards option will show up in checkout.
 * **Title** - This controls the title that the user sees during checkout. Default Gift cards.
 * **Display logo** - Display logo on the checkout page. Default enabled.
+* **Enable custom logo** - Enable the feature to add a custom logo for this gateway. This feature will have precedence over other logo options. Default: Disabled.
 * **Description** - Payment method description that the customer will see on your checkout.
 * **Sell to specific countries** - Drop down list of all available countries. To select the  desired countries select one or several countries from the drop down list. To select all countries click on the “Select all” button, or if you wish to unselect all countries click on the “Select none” button. If the field is left empty, then the countries from the WooCommerce general settings will be set.
+* **Payment Surcharge** - Choose between ‘no fee’, ‘fixed fee’, ‘percentage’ and ‘fixed fee and percentage’ payment surcharge for this gateway. Default: No fee.
 * **Show gift cards dropdown** - If you disable this, a dropdown with various gift cards will not be shown in the WooCommerce checkout, so users will select a gift card on the Mollie payment page after checkout.  When enabled you must choose a gift card option before placing the order.
 Issuers empty option - This text will be displayed as the first option in the gift card dropdown, but only if the above 'Show gift cards dropdown' is enabled.
 
@@ -275,8 +299,10 @@ You can configure the following settings for Voucher gateway:
 * **Enable/Disable** - Once enabled, the Voucher option will show up in checkout.
 * **Title** - This controls the title that the user sees during checkout. Default Voucher.
 * **Display logo** - Display logo on the checkout page. Default enabled.
+* **Enable custom logo** - Enable the feature to add a custom logo for this gateway. This feature will have precedence over other logo options. Default: Disabled.
 * **Description** - Payment method description that the customer will see on your checkout.
-* **Sell to specific countrie**s - Drop down list of all available countries. To select the  desired countries select one or several countries from the drop down list. To select all countries click on the “Select all” button, or if you wish to unselect all countries click on the “Select none” button. If the field is left empty, then the countries from the WooCommerce general settings will be set. 
+* **Sell to specific countries** - Drop down list of all available countries. To select the  desired countries select one or several countries from the drop down list. To select all countries click on the “Select all” button, or if you wish to unselect all countries click on the “Select none” button. If the field is left empty, then the countries from the WooCommerce general settings will be set.
+* **Payment Surcharge** - Choose between ‘no fee’, ‘fixed fee’, ‘percentage’ and ‘fixed fee and percentage’ payment surcharge for this gateway. Default: No fee. 
 * **Select the default products category** - You can choose between four options, “Meal”, “Eco”, “Gift” and “No category”. In order to process it, all products in the order must have a category. This selector will assign the default category for the shop products. Default Meal.
 
 Once you enable Voucher gateway, navigate to any Simple or Variable product and choose one of the four options for the Product voucher category under Mollie Settings:
@@ -307,8 +333,10 @@ You can configure the following settings for Credit Card gateway:
 * **Enable/Disable** - Once enabled, the Credit Card option will show up in checkout.
 * **Title** - This controls the title that the user sees during checkout. Default Credit Card.
 * **Display logo** - Display logo on the checkout page. Default enabled.
+* **Enable custom logo** - Enable the feature to add a custom logo for this gateway. This feature will have precedence over other logo options. Default: Disabled.
 * **Description** - Payment method description that the customer will see on your checkout.
 * **Sell to specific countries** - Drop down list of all available countries. To select the  desired countries select one or several countries from the drop down list. To select all countries click on the “Select all” button, or if you wish to unselect all countries click on the “Select none” button. If the field is left empty, then the countries from the WooCommerce general settings will be set.
+* **Payment Surcharge** - Choose between ‘no fee’, ‘fixed fee’, ‘percentage’ and ‘fixed fee and percentage’ payment surcharge for this gateway. Default: No fee.
 * **Enable Mollie Components** - Enable the Mollie Components for this gateway.
 
 **Customize icons** 
@@ -338,8 +366,10 @@ You can configure the following settings for Giropay gateway:
 * **Enable/Disable** - Once enabled, the Giropay option will show up in checkout.
 * **Title** - This controls the title that the user sees during checkout. Default Giropay.
 * **Display logo** - Display logo on the checkout page. Default enabled.
+* **Enable custom logo** - Enable the feature to add a custom logo for this gateway. This feature will have precedence over other logo options. Default: Disabled.
 * **Description** - Payment method description that the customer will see on your checkout.
 * **Sell to specific countries** - Drop down list of all available countries. To select the  desired countries select one or several countries from the drop down list. To select all countries click on the “Select all” button, or if you wish to unselect all countries click on the “Select none” button. If the field is left empty, then the countries from the WooCommerce general settings will be set.
+* **Payment Surcharge** - Choose between ‘no fee’, ‘fixed fee’, ‘percentage’ and ‘fixed fee and percentage’ payment surcharge for this gateway. Default: No fee.
 * **Initial order status** - Select box with options Pending payment and On hold (default). Some payment methods take longer than a few hours to complete. The initial order state is then set to 'On hold'. This ensures the order is not cancelled when the setting Hold Stock (minutes) is used.
 
 ## Setting up KBC CBC Payment Button gateway
@@ -358,8 +388,10 @@ You can configure the following settings for KBC/CBC Payment Button gateway:
 * **Enable/Disable** - Once enabled, the KBC/CBC Payment Button option will show up in checkout.
 * **Title** - This controls the title that the user sees during checkout. Default KBC/CBC Payment Button.
 * **Display logo** - Display logo on the checkout page. Default enabled.
+* **Enable custom logo** - Enable the feature to add a custom logo for this gateway. This feature will have precedence over other logo options. Default: Disabled.
 * **Description** - Payment method description that the customer will see on your checkout.
 * **Sell to specific countries** - Drop down list of all available countries. To select the  desired countries select one or several countries from the drop down list. To select all countries click on the “Select all” button, or if you wish to unselect all countries click on the “Select none” button. If the field is left empty, then the countries from the WooCommerce general settings will be set.
+* **Payment Surcharge** - Choose between ‘no fee’, ‘fixed fee’, ‘percentage’ and ‘fixed fee and percentage’ payment surcharge for this gateway. Default: No fee.
 * **Initial order status** - Select box with options Pending payment and On hold (default). Some payment methods take longer than a few hours to complete. The initial order state is then set to 'On hold'. This ensures the order is not cancelled when the setting Hold Stock (minutes) is used.
 * **Show KBC/CBC Banks dropdown** - If you disable this, a dropdown with various KBC/CBC banks will not be shown in the WooCommerce checkout, so users will select a KBC/CBC bank on the Mollie payment page after checkout. 
 * **Issuers empty option** - This option will be as the first option in the KBC/CBC issuers drop down, if nothing is entered, ‘Select your bank’ will be shown. Only if the above 'Show KBC/CBC banks dropdown' is enabled.
@@ -380,8 +412,10 @@ You can configure the following settings for Bancontact gateway:
 * **Enable/Disable** - Once enabled, the Bancontact option will show up in checkout.
 * **Title**- This controls the title that the user sees during checkout. Default Bancontact.
 * **Display logo** - Display logo on the checkout page. Default enabled.
+* **Enable custom logo** - Enable the feature to add a custom logo for this gateway. This feature will have precedence over other logo options. Default: Disabled.
 * **Description** - Payment method description that the customer will see on your checkout.
 * **Sell to specific countries** - Drop down list of all available countries. To select the  desired countries select one or several countries from the drop down list. To select all countries click on the “Select all” button, or if you wish to unselect all countries click on the “Select none” button. If the field is left empty, then the countries from the WooCommerce general settings will be set.
+* **Payment Surcharge** - Choose between ‘no fee’, ‘fixed fee’, ‘percentage’ and ‘fixed fee and percentage’ payment surcharge for this gateway. Default: No fee.
 * **Initial order status** - Select box with options Pending payment and On hold (default). Some payment methods take longer than a few hours to complete. The initial order state is then set to 'On hold'. This ensures the order is not cancelled when the setting Hold Stock (minutes) is used.
 
 ## Setting up Przelewy24 gateway
@@ -402,8 +436,10 @@ You can configure the following settings for Przelewy24 gateway:
 * **Enable/Disable** - Once enabled, the Przelewy24 option will show up in checkout.
 * **Title** - This controls the title that the user sees during checkout. Default Przelewy24.
 * **Display logo** - Display logo on the checkout page. Default enabled.
+* **Enable custom logo** - Enable the feature to add a custom logo for this gateway. This feature will have precedence over other logo options. Default: Disabled.
 * **Description** - Payment method description that the customer will see on your checkout.
 * **Sell to specific countries** - Drop down list of all available countries. To select the  desired countries select one or several countries from the drop down list. To select all countries click on the “Select all” button, or if you wish to unselect all countries click on the “Select none” button. If the field is left empty, then the countries from the WooCommerce general settings will be set.
+* **Payment Surcharge** - Choose between ‘no fee’, ‘fixed fee’, ‘percentage’ and ‘fixed fee and percentage’ payment surcharge for this gateway. Default: No fee.
 
 ## Setting up Apple Pay gateway
 
@@ -423,6 +459,7 @@ The following options are required to use the Apple Pay gateway:
 * **Enable/Disable** - Once enabled, the Apple Pay option will show up in checkout.
 * **Title** - This controls the title that the user sees during checkout. Default Apple Pay.
 * **Display logo** - Display logo on the checkout page. Default enabled.
+* **Enable custom logo** - Enable the feature to add a custom logo for this gateway. This feature will have precedence over other logo options. Default: Disabled.
 * **Description** - Payment method description that the customer will see on your checkout.
 
 The following options are required to use the Apple Pay Direct button:
