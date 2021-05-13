@@ -252,8 +252,6 @@ After you have completed the onboarding process, follow these steps to navigate 
 
 You can configure the following settings for paysafecard gateway:
 
-![](images/paysafecard_Settings.PNG)
-
 * **Enable/Disable** - Once enabled, the paysafecard option will show up in checkout.
 * **Title** - This controls the title that the user sees during checkout. Default paysafecard.
 * **Display logo** - Display logo on the checkout page. Default enabled.
