@@ -137,6 +137,7 @@ You can configure the following settings for PayPal gateway:
 **PayPay button display settings**
 
 The PayPal button is optimized for digital goods. And will only appear if the product has no shipping.
+
 The customer's address information can only be retrieved if the transaction has been done with the Orders API.
 
 * **Display on cart page** - Enable the PayPal button to be used in the cart page. Default: Disabled.
