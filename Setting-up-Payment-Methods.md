@@ -114,17 +114,39 @@ You can configure the following settings for PayPal gateway:
 
 ![](images/PayPal_Settings.PNG)
 
-* Enable/Disable - Once enabled, the PayPal option will show up in checkout.
-* Title - This controls the title that the user sees during checkout. Default PayPal.
-* Display logo - Display logo on the checkout page. Default enabled.
+* **Enable/Disable** - Once enabled, the PayPal option will show up in your checkout.
+
+**PayPal display settings**
+
+* **Title** - This controls the title that the user sees during checkout. Default: PayPal.
+* **Description** - Payment method description that the customer will see in your checkout.
+* **Display logo** - Display logo in your checkout page. Default enabled.
+
+**Sales countries**
+
+* **Sell to specific countries** - Drop-down list of all available countries. To select the  desired countries, select one or several countries from the drop-down list. To select all countries click the “Select all” button, or if you wish to unselect all countries click the “Select none” button. If the field is left empty, then the countries from the WooCommerce general settings will be set.
+
+**PayPal custom logo**
+
 * **Enable custom logo** - Enable the feature to add a custom logo for this gateway. This feature will have precedence over other logo options. Default: Disabled.
-* Description - Payment method description that the customer will see on your checkout.
-* Sell to specific countries - Drop down list of all available countries. To select the  desired countries select one or several countries from the drop down list. To select all countries click on the “Select all” button, or if you wish to unselect all countries click on the “Select none” button. If the field is left empty, then the countries from the WooCommerce general settings will be set.
+
+**PayPal surcharge**
+
 * **Payment Surcharge** - Choose between ‘no fee’, ‘fixed fee’, ‘percentage’ and ‘fixed fee and percentage’ payment surcharge for this gateway. Default: No fee.
+
+**PayPay button display settings**
+
+The PayPal button is optimized for digital goods. And will only appear if the product has no shipping.
+The customer's address information can only be retrieved if the transaction has been done with the Orders API.
+
+* **Display on cart page** - Enable the PayPal button to be used in the cart page. Default: Disabled.
+* **Display on product page** - Enable the PayPal button to be used in the product page. Default: Disabled.
+* **Button text language and color** - Select the text and the color of the button.
+* **Minimum amount to display button** - If the product or the cart total amount is under this number, then the button will not show up.
 
 ## Setting up SOFORT Banking gateway
 
-After you have completed the onboarding process, follow these steps to navigate to the SOFORT Banking payment method settings:
+After you have completed the on-boarding process, follow these steps to navigate to the SOFORT Banking payment method settings:
 
 * Go to **WooCommerce  > Settings > Mollie Settings > General**.
 * Click the **SOFORT Banking** edit button under Mollie Settings.
