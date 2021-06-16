@@ -41,6 +41,63 @@ Yes, you can with Mollie Payments for WooCommerce plugin. Every payment method h
 
 These payment methods take longer than a few hours to complete. The order status is set to ‘on-hold’ to prevent the WooCommerce setting ‘Hold stock (minutes)’ ([inventory options](https://docs.woocommerce.com/document/configuring-woocommerce-settings/#inventory-options)) will cancel the order. The order stock is also reduced to reserve stock for these orders. The stock is restored if the payment fails or is cancelled. You can change the initial order status for these payment methods on their setting page.
 
+### How to customize icons on Mollie gateway?
+
+**Default:**
+
+![](images/ICON1_CUSTOMIZE.PNG)
+
+**Move icon to left:**
+
+```php
+#payment .payment_methods li img
+{
+float:left;
+margin: 0 .5em 0 0 ;
+} 
+```
+
+![](images/ICON1_CUSTOMIZE_LEFT.PNG)
+
+**Icon between radio button and label:** 
+
+```php
+.mollie-gateway-icon {
+  width: 32px;
+  vertical-align: top;
+  float:left
+}
+
+#payment .payment_methods li img {
+float:left;
+margin: 0 .5em 0 0 ;
+}
+
+#payment .payment_methods>.wc_payment_method>label::before {
+  float:left;
+}
+```
+
+![](images/ICON1_CUSTOMIZE_BETWEEN.PNG)
+
+**Move icon next to the text:**
+
+```php
+#payment .payment_methods li img{
+  float:none;
+  margin-left:1em;
+  display:inline;
+}
+//this will move the credit card icon selector images
+#payment .payment_methods li svg{
+  float:none !important;
+  margin-left:1em;
+  display:inline;
+}
+```
+
+![](images/ICON1_CUSTOMIZE_NEXT.PNG)
+
 ### How to find the status report in WooCommerce?
 
 To view your System Status report:
