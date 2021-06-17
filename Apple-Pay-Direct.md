@@ -8,7 +8,7 @@ Server does not allow access to ./ folders .In this case the user has to put man
 
 Note also that some servers will not see this file as a text file, in that case the suggestion is to put a .htaccess file within the folder with: ForceType text/plain.
 
-”If the validation file is reachable worldwide, but the validation error persists, check with your server hosting as there can be issues regarding timeouts or proxy configuration.”
+If the validation file is reachable worldwide, but the validation error persists, check with your server hosting as there can be issues regarding timeouts or proxy configuration.
 
 ### SHIPPING CONTACT - SHIPPING METHOD
 
