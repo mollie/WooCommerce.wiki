@@ -57,7 +57,7 @@ margin: 0 .5em 0 0 ;
 } 
 ```
 
-![](images/ICON1_CUSTOMIZE_LEFT.PNG)
+![](images/Icon1_customize_left.png)
 
 **Icon between radio button and label:** 
 
@@ -78,7 +78,7 @@ margin: 0 .5em 0 0 ;
 }
 ```
 
-![](images/ICON1_CUSTOMIZE_BETWEEN.PNG)
+![](images/Icon1_customize_between.png)
 
 **Move icon next to the text:**
 
@@ -96,7 +96,7 @@ margin: 0 .5em 0 0 ;
 }
 ```
 
-![](images/ICON1_CUSTOMIZE_NEXT.PNG)
+![](images/Icon1_customize_next.png)
 
 ### How to find the status report in WooCommerce?
 
