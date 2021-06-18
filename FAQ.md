@@ -45,7 +45,7 @@ These payment methods take longer than a few hours to complete. The order status
 
 **Default:**
 
-![](images/Icon1_customize.PNG)
+![](images/Icon1_customize.png)
 
 **Move icon to left:**
 
