@@ -100,7 +100,7 @@ margin: 0 .5em 0 0 ;
 
 ### What is the minimum and maximum amount per payment method?
 
-Every payment method has its own minimum and maximum amount. Banks decide what this amount is. A payment using a credit card or a SEPA transaction carries risks, due to possible fraud, chargebacks and withdrawals. Therefore, we created a limit for these payment methods.
+Every payment method has its own minimum and maximum amount. Banks decide what this amount is. A payment using a credit card or a SEPA transaction carries risks, due to possible fraud, chargebacks and withdrawals. Therefore, we created a [limit](https://help.mollie.com/hc/en-us/articles/115000667365-What-is-the-minimum-and-maximum-amount-per-payment-method-) for these payment methods.
 
 Note that the surcharge fee is added to that amount when it is enabled.
 
