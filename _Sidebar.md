@@ -32,7 +32,6 @@
 * [WooCommerce Subscriptions](https://github.com/mollie/WooCommerce/wiki/WooCommerce-Subscriptions)
 * [eCurring Subscriptions](https://github.com/mollie/WooCommerce/wiki/eCurring-Subscriptions)
 * [Importing subscriptions](https://github.com/mollie/WooCommerce/wiki/Importing-subscriptions)
-* [Mollie Subscriptions Status](https://github.com/mollie/WooCommerce/wiki/Mollie-Subscriptions-Status)
 
 ## Mixed
 
