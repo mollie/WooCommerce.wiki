@@ -2,7 +2,7 @@ Welcome to the Wiki page of the Mollie payments for WooCommerce!
 
 Here we will guide you through the need to knows about the plugin.
 
-[![Mollie Instructions](http://img.youtube.com/vi/bm4nUIUgERE/0.jpg)](http://www.youtube.com/watch?v=bm4nUIUgERE "Mollie Instructions")
+[Mollie Instructions](https://user-images.githubusercontent.com/45061744/133243432-9b5ba527-4830-4ade-9235-2f827c981169.mp4)
 
 ## Getting Started With Mollie Payments for WooCommerce
 ### [Overview](https://github.com/mollie/WooCommerce/wiki/Overview) 
