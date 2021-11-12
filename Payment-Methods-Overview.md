@@ -23,6 +23,7 @@
 * KBC/CBC payment button (Belgium)
 * SEPA – Credit Transfer (EU)
 * SEPA – Direct Debit (EU)
+* Klarna Pay Now (Netherlands, Germany, Austria, Finland and Belgium)
 * Gift cards (Netherlands)
 
 **International payment methods**:
