@@ -39,7 +39,7 @@ A failed or cancelled payment does not cancel the whole order immediately, becau
 
 Please note that failed, expired and cancelled payments are handled in the same way (as cancelled orders) by the plugin. So all payments with those statuses translate to a cancelled payment in WooCommerce, as that's the right WooCommerce status for that situation. 
 
-It is possible that on returning to the shop from a cancelled payment, users see a message "Order complete - Thank you. Your order has been received". This might be confusing to some users, but it is correct the **order** was received, but not the payment. If you find the text "Order Complete - Thank you. Your order has been received. " confusing I suggest you [change it](https://nicola.blog/2015/01/21/customize-the-thank-you-page-in-woocommerce/).
+It is possible that on returning to the shop from a cancelled payment, users see a message "Order complete - Thank you. Your order has been received". This might be confusing to some users, but it is correct the **order** was received, but not the payment. If you find the text "Order Complete - Thank you. Your order has been received. " confusing I suggest you [change it](https://www.tychesoftwares.com/how-to-customize-the-woocommerce-thank-you-page/).
 
 In the case of open payments, the Mollie plugin already changes the title of the order received page to "Bestelling ontvangen, in afwachting van betaling.". 
 
