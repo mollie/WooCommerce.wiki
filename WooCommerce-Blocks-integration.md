@@ -2,4 +2,4 @@ Mollie Payments for WooCommerce now integrates with WooCommerce Blocks cart and 
 Please be aware that the WooCommerce Blocks plugin is still in beta phase. 
 
 ![](images/Cart_block.PNG)
-![](images/Checkout_Block.PNG)
+![](images/Checkout_block.png)
