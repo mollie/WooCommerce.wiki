@@ -7,6 +7,18 @@ Uses the Mollie [Recurring API](https://www.mollie.com/be/docs/recurring), not t
 - amount, times, interval are all flexible ([on-demand](https://www.mollie.com/be/docs/recurring#on-demand))
 - subscription management is done by WooCommerce Subscriptions, which then sends the actual renewal payment to Mollie
 
+## Supported Payment Methods
+The following payment methods provide support for automatic renewal payments via WooCommerce Subscriptions:
+* Apple Pay
+* Bancontact
+* Belfius Direct Net
+* Credit card
+* EPS
+* Giropay
+* iDEAL
+* KBC/CBC
+* SOFORT Banking
+
 ## Advanced features support
 The following [Advanced Features](https://docs.woocommerce.com/document/subscriptions/payment-gateways/#section-3) are supported:
 - multiple subscriptions
