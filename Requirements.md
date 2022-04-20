@@ -1,5 +1,8 @@
 To install Mollie Payments for WooCommerce, you need:
-* WordPress Version 3.8 or newer (installed)
-* WooCommerce Version 3.0 or newer (installed and activated)
-* PHP Version 5.6 or newer
+
+MINIMUM REQUIREMENTS
+* PHP version 7.2 or greater
+* PHP extensions enabled: cURL, JSON
+* WordPress 3.8 or greater
+* WooCommerce 3.0 or greater
 * Mollie account
