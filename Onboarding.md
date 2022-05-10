@@ -4,7 +4,7 @@ Follow the steps below to connect the plugin to your Mollie account:
 ![](images/Mollie_Settings_Disconnected.PNG)
 
 2. The Payment methods list will include several Mollie gateways.
-3. Click one the **Live API key** input field or click on **Enable test mode** checkbox to enable Test API key input field if you want to test the plugin without using real payments. Both keys can be found under the Mollie profile in the [API keys](https://www.mollie.com/dashboard/org_6009374/developers/api-keys) section. Don’t forget to disable **test mode** before going into production.
+3. Click one the **Live API key** input field or click on **Enable test mode** checkbox to enable Test API key input field if you want to test the plugin without using real payments. Both keys can be found under the Mollie profile in the [API keys](https://www.mollie.com/dashboard/developers/api-keys) section. Don’t forget to disable **test mode** before going into production.
 4. Click on the **Save Changes** button.
 
 Mollie status is now **Connected**.
