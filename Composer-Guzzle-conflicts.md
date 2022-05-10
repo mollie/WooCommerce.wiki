@@ -1,3 +1,8 @@
+**Update 15-03-2022:** Guzzle is no longer a dependency of the Mollie SDK implemented in Mollie for WooCommerce plugin versions 7.0.3 and newer.
+Therefore, Guzzle itself does not interfere with the Mollie for WooCommerce integration.
+Third-party plugins that implement older versions of the Mollie SDK may still use Guzzle and could potentially interfere with other plugins the latest Mollie SDK.
+
+
 **Update 23-03-2020:** Guzzle is no longer a dependency of the Leadpages Wordpress plugin as of version 2.2.x [zip]
 Therefore, it no longer has a potential conflict with Mollie WooCommerce.
 
