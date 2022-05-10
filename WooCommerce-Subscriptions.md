@@ -30,10 +30,16 @@ The following [Advanced Features](https://docs.woocommerce.com/document/subscrip
 The M4W plugin supports [Subscription Switching](https://docs.woocommerce.com/document/subscriptions/switching-guide/). Check your settings in WooCommerce > Settings > Subscriptions.
 
 ## Changing Payment Method
-Yes, changing payment methods is supported, but only by customers when the renewal payment failed. See [issue #118](https://github.com/mollie/WooCommerce/issues/118). 
+Yes, changing payment methods is supported, but with certain limitations.
+
+* the user can pay with a different payment method via early renewal or for pending renewal orders but not change the payment method of the subscription
+* the store owner can select which payment method will be used by the subscription for renewal payments
+* a feature for the user to change the payment method from the my-account section will eventually be implemented as well
+* when a renewal payment failed, the user gets to choose a new payment method which will also be used for future renewals
+ 
 
 ## Free trials
-Mollie doesn’t have an option to only register the payment method (IBAN details or creditcard details), so to automatically process the payment after the trial you will need a payment upfront. What you could do is set the first payment to €1 (sign-up fee), that would verify the payment method, and set the free trial to whatever you want with the renewal payment being the full amount to be charged after that.
+All payment methods provided by Mollie have a [minimum and maximum supported amount](https://github.com/mollie/WooCommerce/wiki/FAQ#what-is-the-minimum-and-maximum-amount-per-payment-method). Free trials for subscriptions only work with credit card payments (and eventually with PayPal once support for subscriptions has been added). Other payment methods, such as iDEAL, require a “first payment” for Mollie to establish a mandate. This can be achieved with a [sign-up fee](https://woocommerce.com/document/subscriptions-use-case-charging-one-time-fee-signup-fee-after-the-free-trial-period/#section-1) that covers at least the minimum supported amount.
 
 ## Frequently asked questions
 
@@ -44,7 +50,6 @@ If a new subscription is automatically set to "Manual Renewal" even when the pay
 * move from olddomain.com to newdomain.com
 * move from domain.com/site to domain.com
 
-If your site is not in staging mode, and existing subscriptions are set to Manual Renewal for/after renewal payments, please see the [Mollie Subscription Status tool](https://github.com/mollie/WooCommerce/wiki/Mollie-Subscriptions-Status) tool.
 
 ***
 
