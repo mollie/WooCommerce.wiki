@@ -29,7 +29,7 @@ Most of the time a white screen means a PHP error. Because PHP won’t show erro
 
 ### Can I add payment fees to payment methods?
 
-Yes, you can with a separate plugin. At the moment we have tested and can recommend [Payment Gateway Based Fees and Discounts for WooCommerce](https://wordpress.org/plugins/checkout-fees-for-woocommerce/). Other plugins might also work. For more specific information, also see [helpful snippets](https://github.com/mollie/WooCommerce/wiki/Helpful-snippets#add-payment-fee-to-payment-methods). We are currently developing this feature so you will have it in the future as a part of Mollie payments for WooCommerce.
+Yes, Mollie Payments for WooCommerce includes a feature to add fees that can be individually configured per gateway.
 
 ### Can I set up payment methods to show based on customers country?
 
