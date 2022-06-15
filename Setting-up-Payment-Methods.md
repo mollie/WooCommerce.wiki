@@ -43,6 +43,8 @@ You can configure the following settings for SEPA Direct Debit gateway:
 * **Enable custom logo** - Enable the feature to add a custom logo for this gateway. This feature will have precedence over other logo options. Default: Disabled.
 * **Sell to specific countries** - Drop down list of all available countries. To select the  desired countries select one or several countries from the drop down list. To select all countries click on the “Select all” button, or if you wish to unselect all countries click on the “Select none” button. If the field is left empty, then the countries from the WooCommerce general settings will be set.
 * **Payment Surcharge** - Choose between ‘no fee’, ‘fixed fee’, ‘percentage’ and ‘fixed fee and percentage’ payment surcharge for this gateway. Default: No fee.
+* **Activate expiry date setting** - Enable expiry date for payments checkbox. Enable this option if you want to be able to set the number of days after the payment will expire. This will turn all transactions into payments instead of orders.
+* **Expiry date** - Number input field. Number of minutes after the payment will expire. Default 0 days.
 * **Initial order status** - Select box with options Pending payment and On hold (default). Some payment methods take longer than a few hours to complete. The initial order state is then set to 'On hold'. This ensures the order is not cancelled when the setting Hold Stock (minutes) is used.
 
 ## Setting up iDEAL gateway
@@ -65,7 +67,8 @@ You can configure the following settings for iDEAL gateway:
 * **Description** - Payment method description that the customer will see on your checkout. Default Select your bank.
 * **Sell to specific countries** - Drop down list of all available countries. To select the  desired countries select one or several countries from the drop down list. To select all countries click on the “Select all” button, or if you wish to unselect all countries click on the “Select none” button. If the field is left empty, then the countries from the WooCommerce general settings will be set.
 * **Payment Surcharge** - Choose between ‘no fee’, ‘fixed fee’, ‘percentage’ and ‘fixed fee and percentage’ payment surcharge for this gateway. Default: No fee.
-* **Initial order status** - Select box with options Pending payment and On hold (default). Some payment methods take longer than a few hours to complete. The initial order state is then set to 'On hold'. This ensures the order is not cancelled when the setting Hold Stock (minutes) is used.
+* **Activate expiry date setting** - Enable expiry date for payments checkbox. Enable this option if you want to be able to set the number of days after the payment will expire. This will turn all transactions into payments instead of orders.
+* **Expiry date** - Number input field. Number of minutes after the payment will expire. Default 0 days.
 * **Show iDEAL banks dropdown** - If you disable this, a dropdown with various  iDEAL banks will not be shown in WooCommerce checkout, so users will select a iDEAL bank on the Mollie payment page after checkout. Default enabled.
 * **Issuers empty option** - This text will be displayed as the first option in the iDEAL issuers drop down. If nothing is entered, "Select your bank" will be shown. Only if the above 'Show iDEAL banks dropdown' is enabled.
 
@@ -100,6 +103,8 @@ You can configure the following settings for Klarna Pay later gateway:
 * **Description** - Payment method description that the customer will see on your checkout.
 * **Sell to specific countries** - Drop down list of all available countries. To select the  desired countries select one or several countries from the drop down list. To select all countries click on the “Select all” button, or if you wish to unselect all countries click on the “Select none” * button. If the field is left empty, then the countries from the WooCommerce general settings will be set.
 * **Payment Surcharge** - Choose between ‘no fee’, ‘fixed fee’, ‘percentage’ and ‘fixed fee and percentage’ payment surcharge for this gateway. Default: No fee.
+* **Activate expiry date setting** - Enable expiry date for payments checkbox. Enable this option if you want to be able to set the number of days after the payment will expire. This will turn all transactions into payments instead of orders.
+* **Expiry date** - Number input field. Number of minutes after the payment will expire. Default 0 days.
 
 ## Setting up PayPal gateway
 
