@@ -21,7 +21,6 @@ Here we will guide you through the need to knows about the plugin.
 ## Developer Documentation
 
 ### [Apple Pay Direct](https://github.com/mollie/WooCommerce/wiki/Apple-Pay-Direct)
-### [Helpful snippets](https://github.com/mollie/WooCommerce/wiki/Helpful-snippets)
 ### [Common issues](https://github.com/mollie/WooCommerce/wiki/Common-issues)
 ### [Multicurrency](https://github.com/mollie/WooCommerce/wiki/Multicurrency)
 ### [Composer Guzzle conflicts](https://github.com/mollie/WooCommerce/wiki/Composer-Guzzle-conflicts)
