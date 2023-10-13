@@ -21,7 +21,6 @@ Here we will guide you through the need to knows about the plugin.
 ### [Apple Pay Direct](https://github.com/mollie/WooCommerce/wiki/Apple-Pay-Direct)
 ### [Common issues](https://github.com/mollie/WooCommerce/wiki/Common-issues)
 ### [Multicurrency](https://github.com/mollie/WooCommerce/wiki/Multicurrency)
-### [Composer Guzzle conflicts](https://github.com/mollie/WooCommerce/wiki/Composer-Guzzle-conflicts)
 ### [Klarna & rounding issues](https://github.com/mollie/WooCommerce/wiki/Klarna-&-rounding-issues)
 ### [Webhooks](https://github.com/mollie/WooCommerce/wiki/Webhooks)
 
