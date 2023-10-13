@@ -30,7 +30,6 @@
 
 * [Refunds](https://github.com/mollie/WooCommerce/wiki/Refunds)
 * [Payment Statuses](https://github.com/mollie/WooCommerce/wiki/Payment-Statuses)
-* [WooCommerce Blocks integration](https://github.com/mollie/WooCommerce/wiki/WooCommerce-Blocks-integration)
 
 ## Help
 
