@@ -3,7 +3,7 @@ After you have completed the onboarding process, follow these steps to navigate 
 * Go to **WooCommerce  > Settings > Mollie Settings > Payment Methods**.
 * Click the **Manage Payment Method** button next to **Klarna Pay later** edit button under **Currently Active Payment Methods**.
 
-<img width="1088" height="716" alt="image" src="https://github.com/user-attachments/assets/7b99f64d-ac71-4608-9f19-69d54f7172f3" />
+<img alt="image" src="https://github.com/user-attachments/assets/7b99f64d-ac71-4608-9f19-69d54f7172f3" />
 
 
 To accept payments via Klarna, all default WooCommerce checkout fields should be enabled and required:
