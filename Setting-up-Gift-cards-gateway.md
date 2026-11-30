@@ -1,7 +1,6 @@
 After you have completed the onboarding process, follow these steps to navigate to the Gift cards payment method settings:
 
-* Go to **WooCommerce  > Settings > Mollie Settings > General**.
-* Click the **Gift cards** edit button under Mollie Settings.
+* Go to **WooCommerce > Settings > Payments** and click on **Gift cards** in the payment gateways list. (Alternatively, go to **WooCommerce > Settings > Mollie Settings > Payment methods** and click **Manage Payment Method** next to Gift cards.)
 
 ![](images/Gift_cards_Gateway.PNG)
 

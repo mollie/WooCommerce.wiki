@@ -21,3 +21,7 @@ Users can choose among the different shipping options available and the system w
 ### AUTHORIZATION
 
 After authorization the WooCommerce order is created, so in case something fails in the payment, the user will be advised that something went wrong in the Apple sheet to fix it if possible, or it will close.
+
+### Not the only express wallet
+
+Apple Pay isn't the only express/wallet checkout option anymore — Google Pay is available as a sibling payment method, built on the same shared express-checkout framework described above (session handling, shipping-option recalculation, order resolution). Expect the same validation/shipping/authorization flow to apply conceptually to Google Pay as well, with its own equivalent of Apple's merchant/domain validation step.

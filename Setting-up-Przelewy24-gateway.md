@@ -1,7 +1,6 @@
 After you have completed the onboarding process, follow these steps to navigate to the Przelewy24 payment method settings:
 
-* Go to **WooCommerce  > Settings > Mollie Settings > General**.
-* Click the **Przelewy24** edit button under Mollie Settings.
+* Go to **WooCommerce > Settings > Payments** and click on **Przelewy24** in the payment gateways list. (Alternatively, go to **WooCommerce > Settings > Mollie Settings > Payment methods** and click **Manage Payment Method** next to Przelewy24.)
 
 ![](images/Przelewy24_Gateway.PNG)
 

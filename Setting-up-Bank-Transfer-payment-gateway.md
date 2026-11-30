@@ -1,7 +1,8 @@
 After you have completed the onboarding process, follow these steps to navigate to the Bank Transfer payment method settings:
 
-* Go to **WooCommerce  > Settings > Mollie Settings > General**.
-* Click the **Bank Transfer** edit button under Mollie Settings.
+* Go to **WooCommerce > Settings > Mollie Settings**.
+* Open the **Payment methods** tab.
+* Click **Manage Payment Method** next to Bank Transfer.
 
 ![](images/Bank_Transfer_Gateway.PNG)
 

@@ -1,7 +1,6 @@
 After you have completed the onboarding process, follow these steps to navigate to the KBC/CBC Payment Button payment method settings:
 
-* Go to * WooCommerce  > Settings > Mollie Settings > General.
-* Click the **KBC/CBC Payment Button** edit button under Mollie Settings.
+* Go to **WooCommerce > Settings > Payments** and click on **KBC/CBC Payment Button** in the payment gateways list. (Alternatively, go to **WooCommerce > Settings > Mollie Settings > Payment methods** and click **Manage Payment Method** next to KBC/CBC Payment Button.)
 
 ![](images/KBC_CBC_Payment_Button_Gateway.PNG)
 

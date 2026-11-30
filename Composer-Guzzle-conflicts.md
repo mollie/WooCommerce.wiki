@@ -1,3 +1,5 @@
+**Update:** The plugin is now built with [PHP-Scoper](https://github.com/humbug/php-scoper), which prefixes/namespace-isolates all of its bundled dependencies (e.g. under a `Mollie\Isolated\...` namespace). This is a stronger, structural guarantee against this whole class of conflict: even a library the plugin bundles can no longer collide with the same library bundled by another plugin, because they no longer share a class name. It goes beyond the fix below of simply dropping Guzzle as a dependency.
+
 **Update 15-03-2022:** Guzzle is no longer a dependency of the Mollie SDK implemented in Mollie for WooCommerce plugin versions 7.0.3 and newer.
 Therefore, Guzzle itself does not interfere with the Mollie for WooCommerce integration.
 Third-party plugins that implement older versions of the Mollie SDK may still use Guzzle and could potentially interfere with other plugins the latest Mollie SDK.

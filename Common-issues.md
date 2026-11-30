@@ -33,7 +33,7 @@ These "upgrades" make important changes to allow a better integration of multila
 There seems to be some confusion about how payments should be processed in WooCommerce. This FAQ describes how 
 the Mollie plugin for WooCommerce does this. 
 
-First, you should note that the plugin tries to log as much information as possible in the WooCommerce order notes for the individual order (WooCommerce, Orders, Edit order) and in the WooCommerce logs at WooCommerce > System status > Logs > mollie-payments-for-woocommerce. So, always view those if you aren't sure what's happening for a certain order or payment. 
+First, you should note that the plugin tries to log as much information as possible in the WooCommerce order notes for the individual order (WooCommerce, Orders, Edit order) and in the WooCommerce logs at WooCommerce > System status > Logs > mollie-payments-for-woocommerce. So, always view those if you aren't sure what's happening for a certain order or payment. Note that most of this logging only appears once the plugin's own debug mode setting is enabled; with it switched off, little to nothing is written to the log file.
 
 A failed or cancelled payment does not cancel the whole order immediately, because customers can try to place a new payment with another payment method (this is default WooCommerce functionality). The plugin will add a message about a cancelled payment to the WooCommerce order notes. An order will be cancelled automatically **later** if there is no new payment with a paid status.
 
@@ -45,7 +45,7 @@ In the case of open payments, the Mollie plugin already changes the title of the
 
 [This video](https://youtu.be/z9RdKAEaEeU) shows how payments can be cancelled, but the order remains "pending" so a new payment can be started immediately after the user returns to the store or from the WooCommerce Account page.
 
-Also, for cancelled payments, review your settings at WooCommerce > Settings > Payments > Mollie > Order status after cancelled payment. 
+Also, for cancelled payments, review your settings at WooCommerce > Settings > Mollie Settings > Advanced settings > Order status after cancelled payment. 
 
 ## Issues on staging/test sites
 There have been multiple people with issues when they copy their site to a staging or test location.

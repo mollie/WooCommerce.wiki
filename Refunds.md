@@ -46,3 +46,8 @@ Items selected for a refund will be noted as refunded.
 ### Restocking Products Based on Refunds
 
 When processing a refund, you have the option to restock products by ticking the “Restock refunded items” box.
+
+### Current Limitations on Automatic Refunds
+
+* Mollie doesn't allow refunding only part of the amount or quantity of a single order line. If a refund request would leave an order line partially refunded, the plugin rejects it and falls back to processing it as an amount-based refund instead of a line-item refund.
+* Only order lines in specific states can be touched by an automatic refund: lines still `created` or `authorized` can be cancelled, while only lines that are `paid`, `shipping`, or `completed` can be refunded. Lines in other states can't be refunded or cancelled automatically.

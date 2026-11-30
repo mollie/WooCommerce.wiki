@@ -12,20 +12,9 @@ Most of the time a white screen means a PHP error. Because PHP won’t show erro
 * Check which payment gateways are disabled.
 * Go to the specific payment gateway settings page to find out why the payment gateway is disabled.
 
-### The order status is not getting updated after successfully completing the payment
+### Why isn’t my order status updating after a successful payment?
 
-* Please check the Mollie log file located in /wp-content/uploads/wc-logs/ or /wp-content/plugin/woocommerce/logs for debug info. Please search for the correct order number and check if Mollie has called the shop Webhook to report the payment status.
-* Do you have maintenance mode enabled? Please make sure to whitelist the ‘wc-api’ endpoint otherwise Mollie can’t report the payment status to your website.
-* Please check your Mollie dashboard to check if there are failed webhook reports. Mollie tried to report the payment status to your website but something went wrong.
-* Contact info@mollie.com with your Mollie partner ID and the order number. We can investigate the specific payment and check whether Mollie successfully reported the payment state to your webshop.
-
-
-### The order status is not getting updated after successfully completing the payment
-
-* Please check the Mollie log file located in /wp-content/uploads/wc-logs/ or /wp-content/plugin/woocommerce/logs for debug info. Please search for the correct order number and check if Mollie has called the shop Webhook to report the payment status.
-* Do you have maintenance mode enabled? Please make sure to whitelist the ‘wc-api’ endpoint otherwise Mollie can’t report the payment status to your website.
-* Please check your Mollie dashboard to check if there are failed webhook reports. Mollie tried to report the payment status to your website but something went wrong.
-* Contact info@mollie.com with your Mollie partner ID and the order number. We can investigate the specific payment and check whether Mollie successfully reported the payment state to your webshop.
+Check the Mollie log file, located at /wp-content/uploads/wc-logs/ or /wp-content/plugin/woocommerce/logs, for debug information. Search for the order number and check whether Mollie called your webshop’s webhook to report the payment status. If you have maintenance mode enabled, make sure the wc-api endpoint is whitelisted, otherwise Mollie can’t report the payment status to your site. Check your Mollie Dashboard for failed webhook reports, which shows if Mollie tried to report the payment status but something went wrong. If none of this resolves it, contact info@mollie.com with your Mollie partner ID and the order number, and we’ll check whether Mollie successfully reported the payment status to your webshop.
 
 ### Can I add payment fees to payment methods?
 
@@ -136,6 +125,24 @@ As the shop manager:
 2. Go to Order with **Pending Payment** status
 
 Use the **Order Actions** dropdown to Email invoice / order details to the customer with payment instructions.
+
+### Why aren’t payment methods and emails always shown in my language?
+
+This plugin is translated through [translate.wordpress.org](https://translate.wordpress.org/projects/wp-plugins/mollie-payments-for-woocommerce/). WordPress automatically adds a language’s translations to your site once they reach 100% completion. If the plugin isn’t appearing in your language, it likely hasn’t been fully translated yet, you can check the current status on translate.wordpress.org.
+
+You can either download the incomplete translation yourself or help us complete it. Go to the plugin’s page on translate.wordpress.org, click the percentage in the “Stable” column for your language, scroll down to “Export”, and choose “All current” and “MO – Machine Object”. Upload the file to plugins/languages/mollie-payments-for-woocommerce/, and repeat for any other languages you use. If you’d like to help translate the plugin instead, see the [translating strings instructions](https://make.wordpress.org/polyglots/handbook/tools/glotpress-translate-wordpress-org/#translating-strings) on make.wordpress.org.
+
+### Does this plugin work with the WooCommerce Blocks checkout?
+
+Yes. The plugin has native support for WooCommerce Blocks, built on the Blocks API, so you get the checkout experience WooCommerce is moving towards without relying on a workaround.
+
+### Does this plugin support WooCommerce Subscriptions?
+
+Yes, natively. Card customers renew on securely stored tokens, and customers who first pay through a supported method can be set up on a SEPA Direct Debit mandate for future charges, with no separate subscriptions add-on to configure.
+
+### Can I offer Apple Pay on my product and cart pages, not just at checkout?
+
+Yes. Eligible customers can pay with Apple Pay directly from product and cart pages, using their saved payment and shipping details, without opening the full checkout form first. For full Apple Pay button configuration instructions, read the [guide](https://docs.mollie.com/docs/woo-set-up-payment-options#display-the-apple-pay-button).
 
 ### I have a different question about this plugin
 

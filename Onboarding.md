@@ -1,7 +1,9 @@
 Follow the steps below to connect the plugin to your Mollie account:
-1. After you have activated the Mollie Payments for WooCommerce plugin, go to **WooCommerce  > Settings > Mollie Settings > General**.
+1. After you have activated the Mollie Payments for WooCommerce plugin, go to **WooCommerce  > Settings > Mollie Settings > API keys**. (Sibling tabs: **Payment methods** and **Advanced settings**.)
 
 ![](images/Mollie_Settings_Disconnected.PNG)
+
+*Note: the screenshot above may still show an older tab layout from before the "General" tab was renamed to "API keys".*
 
 2. The Payment methods list will include several Mollie gateways.
 3. Click one the **Live API key** input field or click on **Enable test mode** checkbox to enable Test API key input field if you want to test the plugin without using real payments. Both keys can be found under the Mollie profile in the [API keys](https://www.mollie.com/dashboard/developers/api-keys) section. Don’t forget to disable **test mode** before going into production.

@@ -1,3 +1,5 @@
+> ⚠️ This page describes a separate, no-longer-integrated Mollie product (eCurring) and does not reflect any feature of the current Mollie Payments for WooCommerce plugin (v8.2.0). Kept for historical reference only.
+
 Mollie Payments for WooCommerce supports eCurring Subscriptions.
 
 eCurring is specialised in the processing of subscription payments with the use of SEPA Direct Debit and credit card. Periodic collection of payments, also referred to as recurring payments, has grown exponentially the last few years. However it is often a challenge for companies, to build this process in-house, resulting in long development cycles and high costs.

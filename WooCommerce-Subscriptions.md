@@ -14,10 +14,13 @@ The following payment methods provide support for automatic renewal payments via
 * Belfius Direct Net
 * Credit card
 * EPS
-* Giropay
 * iDEAL
 * KBC/CBC
-* SOFORT Banking
+* PayPal
+* Pay by Bank
+* Trustly
+
+SOFORT Banking and Giropay have been removed as payment methods and can no longer be selected for new subscriptions. Existing subscriptions that were already set up with one of these methods keep renewing as before (via SEPA Direct Debit), but neither method can be chosen for new subscriptions anymore.
 
 ## Advanced features support
 The following [Advanced Features](https://docs.woocommerce.com/document/subscriptions/payment-gateways/#section-3) are supported:
@@ -39,7 +42,7 @@ Yes, changing payment methods is supported, but with certain limitations.
  
 
 ## Free trials
-All payment methods provided by Mollie have a [minimum and maximum supported amount](https://github.com/mollie/WooCommerce/wiki/FAQ#what-is-the-minimum-and-maximum-amount-per-payment-method). Free trials for subscriptions only work with credit card payments (and eventually with PayPal once support for subscriptions has been added). Other payment methods, such as iDEAL, require a “first payment” for Mollie to establish a mandate. This can be achieved with a [sign-up fee](https://woocommerce.com/document/subscriptions-use-case-charging-one-time-fee-signup-fee-after-the-free-trial-period/#section-1) that covers at least the minimum supported amount.
+All payment methods provided by Mollie have a [minimum and maximum supported amount](https://github.com/mollie/WooCommerce/wiki/FAQ#what-is-the-minimum-and-maximum-amount-per-payment-method). Free trials for subscriptions only work with credit card and PayPal payments. Other payment methods, such as iDEAL, require a “first payment” for Mollie to establish a mandate. This can be achieved with a [sign-up fee](https://woocommerce.com/document/subscriptions-use-case-charging-one-time-fee-signup-fee-after-the-free-trial-period/#section-1) that covers at least the minimum supported amount.
 
 ## Frequently asked questions
 

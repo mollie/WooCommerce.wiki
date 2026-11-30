@@ -1,7 +1,8 @@
+**Note:** Since plugin version 7.5.0, new merchants are set up with the unified [Klarna](https://github.com/mollie/WooCommerce/wiki/Setting-up-Klarna-gateway) gateway instead of this individual Klarna Pay later gateway. This page still applies if you already have Klarna Pay later enabled.
+
 After you have completed the onboarding process, follow these steps to navigate to the Klarna Pay later payment method settings:
 
-* Go to **WooCommerce  > Settings > Mollie Settings > General**.
-* Click the **Klarna Pay later** edit button under Mollie Settings.
+* Go to **WooCommerce > Settings > Payments** and click on **Klarna Pay later** in the payment gateways list. (Alternatively, go to **WooCommerce > Settings > Mollie Settings > Payment methods** and click **Manage Payment Method** next to Klarna Pay later.)
 
 ![](images/Klarna_Pay_later_Gateway.PNG)
 

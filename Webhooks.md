@@ -8,9 +8,20 @@ So whenever there is an update for an order, Mollie will fire a webhook and noti
 
 In most cases it's not necessary to configure anything to receive notifications.
 
-However, if you are in a testing or staging environment, please make sure this URL is publicly available:
+The webhook endpoint is a WordPress REST API route, not a `wc-api` endpoint:
 
-"http(s)://{{your domain}}/wc-api/{{gateway class}}?order_id={{id number}}&key=wc_order_{{order key}}"
+"http(s)://{{your domain}}/wp-json/mollie/v1/webhook"
+
+If you are in a testing or staging environment, please make sure this URL is publicly available.
+
+### How are webhook requests authenticated?
+
+Mollie posts the transaction id to the endpoint above. The plugin accepts the request as genuine when either of the following is true:
+
+* it carries a valid `mollie_webhook_secret` parameter, matching a secret generated for the site. This is the mechanism used by webhook URLs created since the secret was introduced, and is the normal case for current installs.
+* it carries a transaction id (prefixed `tr_` for payments or `ord_` for orders) that resolves to an order the shop already knows about. This fallback exists so webhook URLs created before the secret existed keep working for in-flight payments after an upgrade.
+
+A request with neither is rejected with a 401 response. If you're debugging a webhook that isn't arriving, the **Webhook Test** button under **WooCommerce > Settings > Mollie Settings > Advanced settings** will tell you whether Mollie can reach this endpoint at all.
 
 ### What IPs will the webhook requests be originating from?
 

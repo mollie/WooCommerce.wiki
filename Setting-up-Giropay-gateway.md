@@ -1,3 +1,7 @@
+⚠️ **Giropay was discontinued by Mollie and has been removed from this plugin as of version 8.0.1 (07-05-2025).** It is no longer possible to enable or configure Giropay in Mollie Payments for WooCommerce. See Mollie's [Giropay Depreciation FAQ](https://help.mollie.com/hc/en-gb/articles/19745480480786-Giropay-Depreciation-FAQ) for background. This page is kept for historical reference only and the instructions below no longer apply.
+
+---
+
 After you have completed the onboarding process, follow these steps to navigate to the Giropay payment method settings:
 
 * Go to **WooCommerce  > Settings > Mollie Settings > General**.

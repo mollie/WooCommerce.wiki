@@ -1,7 +1,8 @@
+**Note:** Since plugin version 7.5.0, new merchants are set up with the unified [Klarna](https://github.com/mollie/WooCommerce/wiki/Setting-up-Klarna-gateway) gateway instead of this individual Klarna Slice it gateway. This page still applies if you already have Klarna Slice it enabled.
+
 After you have completed the onboarding process, follow these steps to navigate to the Klarna Slice it payment method settings:
 
-* Go to **WooCommerce  > Settings > Mollie Settings > General**.
-* Click the **Klarna Slice it** edit button under Mollie Settings.
+* Go to **WooCommerce > Settings > Payments** and click on **Klarna Slice it** in the payment gateways list. (Alternatively, go to **WooCommerce > Settings > Mollie Settings > Payment methods** and click **Manage Payment Method** next to Klarna Slice it.)
 
 ![](images/Klarna_Slice_it_Gateway.PNG)
 

@@ -2,8 +2,9 @@
 
 After you have completed the onboarding process, follow these steps to navigate to the Bank Transfer payment method settings:
 
-* Go to **WooCommerce  > Settings > Mollie Settings > General**.
-* Click the **Bank Transfer** edit button under Mollie Settings.
+* Go to **WooCommerce > Settings > Mollie Settings**.
+* Open the **Payment methods** tab.
+* Click **Manage Payment Method** next to Bank Transfer.
 
 ![](images/Bank_Transfer_Gateway.PNG)
 
@@ -14,23 +15,26 @@ You can configure the following settings for Bank Transfer gateway:
 * **Enable/Disable** - Once enabled, the Bank Transfer option will show up in checkout. 
 * **Title** - This controls the title that the user sees during checkout. Default Bank Transfer.
 * **Display logo** - Display logo on the checkout page. Default enabled.
-* **Enable custom logo** - Enable the feature to add a custom logo for this gateway. This feature will have precedence over other logo options. Default: Disabled.
+* **Upload custom logo** - Upload a custom logo file for this gateway. Leave empty to use the Mollie API logo.
 * **Description** - Payment method description that the customer will see on your checkout.
 * **Sell to specific countries** - Drop down list of all available countries. To select the  desired countries select one or several countries from the drop down list. To select all countries click on the “Select all” button, or if you wish to unselect all countries click on the “Select none” button. If the field is left empty, then the countries from the WooCommerce general settings will be set.
 * **Payment Surcharge** - Choose between ‘no fee’, ‘fixed fee’, ‘percentage’ and ‘fixed fee and percentage’ payment surcharge for this gateway. Default: No fee.
 * **Initial order status** - Select box with options Pending payment and On hold (default). Some payment methods take longer than a few hours to complete. The initial order state is then set to 'On hold'. This ensures the order is not cancelled when the setting Hold Stock (minutes) is used.
-* **Activate expiry date setting** - Enable expiry date for payments checkbox. Enable this option if you want to be able to set the number of days after the payment will expire. This will turn all transactions into payments instead of orders.
-* **Expiry date** - Number input field. Number of days after the payment will expire. Default 12 days.
+* **Activate expiry time setting** - Enable expiry time for payments checkbox. Enable this option if you want to be able to set the number of days after the payment will expire. This will turn all transactions into payments instead of orders.
+* **Expiry time** - Number input field. Number of days after the payment will expire. Default 12 days.
 * **Skip Mollie payment screen** - Skip Mollie payment screen when Bank Transfer is selected checkbox. Enable this option if you want to skip redirecting your user to the Mollie payment screen, instead this will redirect your user directly to the WooCommerce order received page displaying instructions how to complete the Bank Transfer payment. 
 
 Before you enable Mollie - Bank Transfer gateway, be sure that you have disabled WooCommerce Direct bank transfer to avoid possible conflicts. 
 
 ## Setting up SEPA Direct Debit gateway
 
+SEPA Direct Debit is used for recurring payments with WooCommerce Subscriptions, and will not be shown in the WooCommerce checkout for regular payments. You also need to enable iDEAL and/or other 'first' payment methods if you want to use SEPA Direct Debit.
+
 After you have completed the onboarding process, follow these steps to navigate to the SEPA Direct Debit payment method settings:
 
-* Go to **WooCommerce  > Settings > Mollie Settings > General**.
-* Click the **SEPA Direct Debit** edit button under Mollie Settings.
+* Go to **WooCommerce > Settings > Mollie Settings**.
+* Open the **Payment methods** tab.
+* Click **Manage Payment Method** next to SEPA Direct Debit.
 
 ![](images/SEPA_Direct_Debit_Gateway.PNG)
 
@@ -38,21 +42,22 @@ You can configure the following settings for SEPA Direct Debit gateway:
 
 ![](images/SEPA_Direct_Debit_Settings.PNG)
 
-* **Enable/Disable** - Once enabled, the SEPA Direct Debit option will show up in checkout.
+* **Enable/Disable** - Once enabled, the SEPA Direct Debit option will be used for Subscriptions renewal payments.
 * **Title** - This controls the title that the user sees during checkout. Default SEPA Direct Debit.
-* **Enable custom logo** - Enable the feature to add a custom logo for this gateway. This feature will have precedence over other logo options. Default: Disabled.
 * **Sell to specific countries** - Drop down list of all available countries. To select the  desired countries select one or several countries from the drop down list. To select all countries click on the “Select all” button, or if you wish to unselect all countries click on the “Select none” button. If the field is left empty, then the countries from the WooCommerce general settings will be set.
-* **Payment Surcharge** - Choose between ‘no fee’, ‘fixed fee’, ‘percentage’ and ‘fixed fee and percentage’ payment surcharge for this gateway. Default: No fee.
-* **Activate expiry date setting** - Enable expiry date for payments checkbox. Enable this option if you want to be able to set the number of days after the payment will expire. This will turn all transactions into payments instead of orders.
-* **Expiry date** - Number input field. Number of minutes after the payment will expire. Default 0 days.
+* **Activate expiry time setting** - Enable expiry time for payments checkbox. Enable this option if you want to be able to set the number of minutes after which the payment will expire. This will turn all transactions into payments instead of orders.
+* **Expiry time** - Number input field. Number of minutes after the payment will expire. Default 10 minutes.
 * **Initial order status** - Select box with options Pending payment and On hold (default). Some payment methods take longer than a few hours to complete. The initial order state is then set to 'On hold'. This ensures the order is not cancelled when the setting Hold Stock (minutes) is used.
+
+Note: SEPA Direct Debit has no logo or Payment Surcharge settings of its own, since it is never shown as a selectable option at checkout.
 
 ## Setting up iDEAL gateway
 
 After you have completed the onboarding process, follow these steps to navigate to the iDEAL payment method settings:
 
-* Go to **WooCommerce  > Settings > Mollie Settings > General**.
-* Click the **iDEAL** edit button under Mollie Settings.
+* Go to **WooCommerce > Settings > Mollie Settings**.
+* Open the **Payment methods** tab.
+* Click **Manage Payment Method** next to iDEAL.
 
 ![](images/iDEAL_Gateway.PNG)
 
@@ -63,21 +68,22 @@ You can configure the following settings for iDEAL gateway:
 * **Enable/Disable** - Once enabled, the iDEAL option will show up in checkout.
 * **Title** - This controls the title that the user sees during checkout. Default iDEAL.
 * **Display logo** - Display logo on the checkout page. Default enabled.
-* **Enable custom logo** - Enable the feature to add a custom logo for this gateway. This feature will have precedence over other logo options. Default: Disabled.
+* **Upload custom logo** - Upload a custom logo file for this gateway. Leave empty to use the Mollie API logo.
 * **Description** - Payment method description that the customer will see on your checkout. Default Select your bank.
 * **Sell to specific countries** - Drop down list of all available countries. To select the  desired countries select one or several countries from the drop down list. To select all countries click on the “Select all” button, or if you wish to unselect all countries click on the “Select none” button. If the field is left empty, then the countries from the WooCommerce general settings will be set.
 * **Payment Surcharge** - Choose between ‘no fee’, ‘fixed fee’, ‘percentage’ and ‘fixed fee and percentage’ payment surcharge for this gateway. Default: No fee.
-* **Activate expiry date setting** - Enable expiry date for payments checkbox. Enable this option if you want to be able to set the number of days after the payment will expire. This will turn all transactions into payments instead of orders.
-* **Expiry date** - Number input field. Number of minutes after the payment will expire. Default 0 days.
-* **Show iDEAL banks dropdown** - If you disable this, a dropdown with various  iDEAL banks will not be shown in WooCommerce checkout, so users will select a iDEAL bank on the Mollie payment page after checkout. Default enabled.
-* **Issuers empty option** - This text will be displayed as the first option in the iDEAL issuers drop down. If nothing is entered, "Select your bank" will be shown. Only if the above 'Show iDEAL banks dropdown' is enabled.
+* **Activate expiry time setting** - Enable expiry time for payments checkbox. Enable this option if you want to be able to set the number of minutes after which the payment will expire. This will turn all transactions into payments instead of orders.
+* **Expiry time** - Number input field. Number of minutes after the payment will expire. Default 10 minutes.
+
+Note: since Mollie's iDEAL 2.0 upgrade (June 2024), there is no longer a bank selector dropdown on the WooCommerce checkout page. Buyers now select their bank directly on Mollie's iDEAL payment page, so the "Show iDEAL banks dropdown" and "Issuers empty option" settings described in older versions of this guide no longer exist.
 
 ## Setting up Klarna Pay later gateway
 
 After you have completed the onboarding process, follow these steps to navigate to the Klarna Pay later payment method settings:
 
-* Go to **WooCommerce  > Settings > Mollie Settings > General**.
-* Click the **Klarna Pay later** edit button under Mollie Settings.
+* Go to **WooCommerce > Settings > Mollie Settings**.
+* Open the **Payment methods** tab.
+* Click **Manage Payment Method** next to Klarna Pay later.
 
 ![](images/Klarna_Pay_later_Gateway.PNG)
 
@@ -99,19 +105,20 @@ You can configure the following settings for Klarna Pay later gateway:
 * **Enable/Disable** - Once enabled, the Klarna Pay later option will show up in checkout.
 * **Title** - This controls the title that the user sees during checkout. Default Klarna Pay later.
 * **Display logo** - Display logo on the checkout page. Default enabled.
-* **Enable custom logo** - Enable the feature to add a custom logo for this gateway. This feature will have precedence over other logo options. Default: Disabled.
+* **Upload custom logo** - Upload a custom logo file for this gateway. Leave empty to use the Mollie API logo.
 * **Description** - Payment method description that the customer will see on your checkout.
 * **Sell to specific countries** - Drop down list of all available countries. To select the  desired countries select one or several countries from the drop down list. To select all countries click on the “Select all” button, or if you wish to unselect all countries click on the “Select none” * button. If the field is left empty, then the countries from the WooCommerce general settings will be set.
 * **Payment Surcharge** - Choose between ‘no fee’, ‘fixed fee’, ‘percentage’ and ‘fixed fee and percentage’ payment surcharge for this gateway. Default: No fee.
-* **Activate expiry date setting** - Enable expiry date for payments checkbox. Enable this option if you want to be able to set the number of days after the payment will expire. This will turn all transactions into payments instead of orders.
-* **Expiry date** - Number input field. Number of minutes after the payment will expire. Default 0 days.
+* **Activate expiry time setting** - Enable expiry time for payments checkbox. Enable this option if you want to be able to set the number of minutes after which the payment will expire. This will turn all transactions into payments instead of orders.
+* **Expiry time** - Number input field. Number of minutes after the payment will expire. Default 10 minutes.
 
 ## Setting up PayPal gateway
 
 After you have completed the onboarding process, follow these steps to navigate to the PayPal payment method settings:
 
-* Go to **WooCommerce  > Settings > Mollie Settings > General**.
-* Click the **PayPal** edit button under Mollie Settings.
+* Go to **WooCommerce > Settings > Mollie Settings**.
+* Open the **Payment methods** tab.
+* Click **Manage Payment Method** next to PayPal.
 
 ![](images/PayPal_Gateway.PNG)
 
@@ -133,7 +140,7 @@ You can configure the following settings for PayPal gateway:
 
 **PayPal custom logo**
 
-* **Enable custom logo** - Enable the feature to add a custom logo for this gateway. This feature will have precedence over other logo options. Default: Disabled.
+* **Upload custom logo** - Upload a custom logo file for this gateway. Leave empty to use the Mollie API logo.
 
 **PayPal surcharge**
 
@@ -145,39 +152,19 @@ The PayPal button is optimized for digital goods. And will only appear if the pr
 
 The customer's address information can only be retrieved if the transaction has been done with the Orders API.
 
-* **Display on cart page** - Enable the PayPal button to be used in the cart page. Default: Disabled.
+* **Display on cart page** - Enable the PayPal button to be used in the cart page. On the block cart, Mollie express checkout shows the button where it can run; otherwise the classic PayPal button is shown.
 * **Display on product page** - Enable the PayPal button to be used in the product page. Default: Disabled.
+* **Display on checkout page** - Enable the PayPal button in the Express Buttons section of the checkout page. On the block checkout, Mollie express checkout shows the button where it can run; otherwise the classic PayPal button is shown.
 * **Button text language and color** - Select the text and the color of the button.
 * **Minimum amount to display button** - If the product or the cart total amount is under this number, then the button will not show up.
-
-## Setting up SOFORT Banking gateway
-
-After you have completed the on-boarding process, follow these steps to navigate to the SOFORT Banking payment method settings:
-
-* Go to **WooCommerce  > Settings > Mollie Settings > General**.
-* Click the **SOFORT Banking** edit button under Mollie Settings.
-
-![](images/SOFORT_Banking_Gateway.PNG)
-
-You can configure the following settings for SOFORT Banking gateway:
-
-![](images/SOFORT_Banking_Settings.PNG)
-
-* **Enable/Disable** - Once enabled, the SOFORT Banking option will show up in checkout.
-* **Title** - This controls the title that the user sees during checkout. Default SOFORT Banking.
-* **Display logo** - Display logo on the checkout page. Default enabled.
-* **Enable custom logo** - Enable the feature to add a custom logo for this gateway. This feature will have precedence over other logo options. Default: Disabled.
-* **Description** - Payment method description that the customer will see on your checkout.
-* **Sell to specific countries** - Drop down list of all available countries. To select the  desired countries select one or several countries from the drop down list. To select all countries click on the “Select all” button, or if you wish to unselect all countries click on the “Select none” button. If the field is left empty, then the countries from the WooCommerce general settings will be set.
-* **Payment Surcharge** - Choose between ‘no fee’, ‘fixed fee’, ‘percentage’ and ‘fixed fee and percentage’ payment surcharge for this gateway. Default: No fee.
-* **Initial order status** - Select box with options Pending payment and On hold (default). Some payment methods take longer than a few hours to complete. The initial order state is then set to 'On hold'. This ensures the order is not cancelled when the setting Hold Stock (minutes) is used.
 
 ## Setting up MyBank gateway
 
 After you have completed the onboarding process, follow these steps to navigate to the MyBank payment method settings:
 
-* Go to **WooCommerce  > Settings > Mollie Settings > General**.
-* Click the **MyBank** edit button under Mollie Settings.
+* Go to **WooCommerce > Settings > Mollie Settings**.
+* Open the **Payment methods** tab.
+* Click **Manage Payment Method** next to MyBank.
 
 ![](images/MyBank_Gateway.PNG)
 
@@ -188,7 +175,7 @@ You can configure the following settings for MyBank gateway:
 * **Enable/Disable** - Once enabled, the MyBank option will show up in checkout.
 * **Title** - This controls the title that the user sees during checkout. Default MyBank.
 * **Display logo** - Display logo on the checkout page. Default enabled.
-* **Enable custom logo** - Enable the feature to add a custom logo for this gateway. This feature will have precedence over other logo options. Default: Disabled.
+* **Upload custom logo** - Upload a custom logo file for this gateway. Leave empty to use the Mollie API logo.
 * **Description** - Payment method description that the customer will see on your checkout.
 * **Sell to specific countries** - Drop down list of all available countries. To select the  desired countries select one or several countries from the drop down list. To select all countries click on the “Select all” button, or if you wish to unselect all countries click on the “Select none” button. If the field is left empty, then the countries from the WooCommerce general settings will be set.
 * **Payment Surcharge** - Choose between ‘no fee’, ‘fixed fee’, ‘percentage’ and ‘fixed fee and percentage’ payment surcharge for this gateway. Default: No fee.
@@ -197,8 +184,9 @@ You can configure the following settings for MyBank gateway:
 
 After you have completed the onboarding process, follow these steps to navigate to the Belfius Direct Net payment method settings:
 
-* Go to **WooCommerce  > Settings > Mollie Settings > General**.
-* Click the **Belfius Direct** Net edit button under Mollie Settings.
+* Go to **WooCommerce > Settings > Mollie Settings**.
+* Open the **Payment methods** tab.
+* Click **Manage Payment Method** next to Belfius Direct Net.
 
 ![](images/Belfus_Direct_Net_Gateway.PNG)
 
@@ -209,7 +197,7 @@ You can configure the following settings for Belfius Direct Net gateway:
 * **Enable/Disable** - Once enabled, the Belfius Direct Net option will show up in checkout.
 * **Title** - This controls the title that the user sees during checkout. Default Belfius Direct Net.
 * **Display logo** - Display logo on the checkout page. Default enabled.
-* **Enable custom logo** - Enable the feature to add a custom logo for this gateway. This feature will have precedence over other logo options. Default: Disabled.
+* **Upload custom logo** - Upload a custom logo file for this gateway. Leave empty to use the Mollie API logo.
 * **Description** - Payment method description that the customer will see on your checkout.
 * **Sell to specific countries** - Drop down list of all available countries. To select the  desired countries select one or several countries from the drop down list. To select all countries click on the “Select all” button, or if you wish to unselect all countries click on the “Select none” button. If the field is left empty, then the countries from the WooCommerce general settings will be set.
 * **Payment Surcharge** - Choose between ‘no fee’, ‘fixed fee’, ‘percentage’ and ‘fixed fee and percentage’ payment surcharge for this gateway. Default: No fee.
@@ -219,8 +207,9 @@ You can configure the following settings for Belfius Direct Net gateway:
 
 After you have completed the onboarding process, follow these steps to navigate to the EPS payment method settings:
 
-* Go to **WooCommerce  > Settings > Mollie Settings > General**.
-* Click the **EPS** edit button under Mollie Settings.
+* Go to **WooCommerce > Settings > Mollie Settings**.
+* Open the **Payment methods** tab.
+* Click **Manage Payment Method** next to EPS.
 
 ![](images/EPS_Gateway.PNG)
 
@@ -231,7 +220,7 @@ You can configure the following settings for EPS gateway:
 * **Enable/Disable** - Once enabled, the EPS option will show up in checkout.
 * **Title** - This controls the title that the user sees during checkout. Default EPS.
 * **Display logo** - Display logo on the checkout page. Default enabled.
-* **Enable custom logo** - Enable the feature to add a custom logo for this gateway. This feature will have precedence over other logo options. Default: Disabled.
+* **Upload custom logo** - Upload a custom logo file for this gateway. Leave empty to use the Mollie API logo.
 * **Description** - Payment method description that the customer will see on your checkout.
 * **Sell to specific countries** - Drop down list of all available countries. To select the  desired countries select one or several countries from the drop down list. To select all countries click on the “Select all” button, or if you wish to unselect all countries click on the “Select none” button. If the field is left empty, then the countries from the WooCommerce general settings will be set.
 * **Payment Surcharge** - Choose between ‘no fee’, ‘fixed fee’, ‘percentage’ and ‘fixed fee and percentage’ payment surcharge for this gateway. Default: No fee.
@@ -241,8 +230,9 @@ You can configure the following settings for EPS gateway:
 
 After you have completed the onboarding process, follow these steps to navigate to the Klarna Slice it payment method settings:
 
-* Go to **WooCommerce  > Settings > Mollie Settings > General**.
-* Click the **Klarna Slice it** edit button under Mollie Settings.
+* Go to **WooCommerce > Settings > Mollie Settings**.
+* Open the **Payment methods** tab.
+* Click **Manage Payment Method** next to Klarna Slice it.
 
 ![](images/Klarna_Slice_it_Gateway.PNG)
 
@@ -264,7 +254,7 @@ You can configure the following settings for Klarna Slice it gateway:
 * **Enable/Disable** - Once enabled, the Klarna Slice it option will show up in checkout.
 * **Title** - This controls the title that the user sees during checkout. Default Klarna Slice it.
 * **Display logo** - Display logo on the checkout page. Default enabled.
-* **Enable custom logo** - Enable the feature to add a custom logo for this gateway. This feature will have precedence over other logo options. Default: Disabled.
+* **Upload custom logo** - Upload a custom logo file for this gateway. Leave empty to use the Mollie API logo.
 * **Description** - Payment method description that the customer will see on your checkout.
 * **Sell to specific countries** - Drop down list of all available countries. To select the  desired countries select one or several countries from the drop down list. To select all countries click on the “Select all” button, or if you wish to unselect all countries click on the “Select none” button. If the field is left empty, then the countries from the WooCommerce general settings will be set.
 * **Payment Surcharge** - Choose between ‘no fee’, ‘fixed fee’, ‘percentage’ and ‘fixed fee and percentage’ payment surcharge for this gateway. Default: No fee.
@@ -273,8 +263,9 @@ You can configure the following settings for Klarna Slice it gateway:
 
 After you have completed the onboarding process, follow these steps to navigate to the paysafecard payment method settings:
 
-* Go to **WooCommerce  > Settings > Mollie Settings > General**.
-* Click the **paysafecard** edit button under Mollie Settings.
+* Go to **WooCommerce > Settings > Mollie Settings**.
+* Open the **Payment methods** tab.
+* Click **Manage Payment Method** next to paysafecard.
 
 ![](images/paysafecard_Gateway.PNG)
 
@@ -285,7 +276,7 @@ You can configure the following settings for paysafecard gateway:
 * **Enable/Disable** - Once enabled, the paysafecard option will show up in checkout.
 * **Title** - This controls the title that the user sees during checkout. Default paysafecard.
 * **Display logo** - Display logo on the checkout page. Default enabled.
-* **Enable custom logo** - Enable the feature to add a custom logo for this gateway. This feature will have precedence over other logo options. Default: Disabled.
+* **Upload custom logo** - Upload a custom logo file for this gateway. Leave empty to use the Mollie API logo.
 * **Description** - Payment method description that the customer will see on your checkout.
 * **Sell to specific countries** - Drop down list of all available countries. To select the  desired countries select one or several countries from the drop down list. To select all countries click on the “Select all” button, or if you wish to unselect all countries click on the “Select none” button. If the field is left empty, then the countries from the WooCommerce general settings will be set.
 * **Payment Surcharge** - Choose between ‘no fee’, ‘fixed fee’, ‘percentage’ and ‘fixed fee and percentage’ payment surcharge for this gateway. Default: No fee.
@@ -294,8 +285,9 @@ You can configure the following settings for paysafecard gateway:
 
 After you have completed the onboarding process, follow these steps to navigate to the Gift cards payment method settings:
 
-* Go to **WooCommerce  > Settings > Mollie Settings > General**.
-* Click the **Gift cards** edit button under Mollie Settings.
+* Go to **WooCommerce > Settings > Mollie Settings**.
+* Open the **Payment methods** tab.
+* Click **Manage Payment Method** next to Gift cards.
 
 ![](images/Gift_cards_Gateway.PNG)
 
@@ -306,7 +298,7 @@ You can configure the following settings for Gift cards gateway:
 * **Enable/Disable** - Once enabled, the Gift cards option will show up in checkout.
 * **Title** - This controls the title that the user sees during checkout. Default Gift cards.
 * **Display logo** - Display logo on the checkout page. Default enabled.
-* **Enable custom logo** - Enable the feature to add a custom logo for this gateway. This feature will have precedence over other logo options. Default: Disabled.
+* **Upload custom logo** - Upload a custom logo file for this gateway. Leave empty to use the Mollie API logo.
 * **Description** - Payment method description that the customer will see on your checkout.
 * **Sell to specific countries** - Drop down list of all available countries. To select the  desired countries select one or several countries from the drop down list. To select all countries click on the “Select all” button, or if you wish to unselect all countries click on the “Select none” button. If the field is left empty, then the countries from the WooCommerce general settings will be set.
 * **Payment Surcharge** - Choose between ‘no fee’, ‘fixed fee’, ‘percentage’ and ‘fixed fee and percentage’ payment surcharge for this gateway. Default: No fee.
@@ -317,8 +309,9 @@ Issuers empty option - This text will be displayed as the first option in the gi
 
 After you have completed the onboarding process, follow these steps to navigate to the Voucher payment method settings:
 
-* Go to **WooCommerce  > Settings > Mollie Settings > General**.
-* Click the **Voucher** edit button under Mollie Settings.
+* Go to **WooCommerce > Settings > Mollie Settings**.
+* Open the **Payment methods** tab.
+* Click **Manage Payment Method** next to Voucher.
 
 ![](images/Voucher_Gateway.PNG)
 
@@ -329,7 +322,7 @@ You can configure the following settings for Voucher gateway:
 * **Enable/Disable** - Once enabled, the Voucher option will show up in checkout.
 * **Title** - This controls the title that the user sees during checkout. Default Voucher.
 * **Display logo** - Display logo on the checkout page. Default enabled.
-* **Enable custom logo** - Enable the feature to add a custom logo for this gateway. This feature will have precedence over other logo options. Default: Disabled.
+* **Upload custom logo** - Upload a custom logo file for this gateway. Leave empty to use the Mollie API logo.
 * **Description** - Payment method description that the customer will see on your checkout.
 * **Sell to specific countries** - Drop down list of all available countries. To select the  desired countries select one or several countries from the drop down list. To select all countries click on the “Select all” button, or if you wish to unselect all countries click on the “Select none” button. If the field is left empty, then the countries from the WooCommerce general settings will be set.
 * **Payment Surcharge** - Choose between ‘no fee’, ‘fixed fee’, ‘percentage’ and ‘fixed fee and percentage’ payment surcharge for this gateway. Default: No fee. 
@@ -351,8 +344,9 @@ Once you enable Voucher gateway, when you do the bulk edit on the products overv
 
 After you have completed the onboarding process, follow these steps to navigate to the Credit Card payment method settings:
 
-* Go to **WooCommerce  > Settings > Mollie Settings > General**.
-* Click the **Credit Card** edit button under Mollie Settings.
+* Go to **WooCommerce > Settings > Mollie Settings**.
+* Open the **Payment methods** tab.
+* Click **Manage Payment Method** next to Credit Card.
 
 ![](images/Credit_Card_Gateway.PNG)
 
@@ -363,7 +357,7 @@ You can configure the following settings for Credit Card gateway:
 * **Enable/Disable** - Once enabled, the Credit Card option will show up in checkout.
 * **Title** - This controls the title that the user sees during checkout. Default Credit Card.
 * **Display logo** - Display logo on the checkout page. Default enabled.
-* **Enable custom logo** - Enable the feature to add a custom logo for this gateway. This feature will have precedence over other logo options. Default: Disabled.
+* **Upload custom logo** - Upload a custom logo file for this gateway. Leave empty to use the Mollie API logo.
 * **Description** - Payment method description that the customer will see on your checkout.
 * **Sell to specific countries** - Drop down list of all available countries. To select the  desired countries select one or several countries from the drop down list. To select all countries click on the “Select all” button, or if you wish to unselect all countries click on the “Select none” button. If the field is left empty, then the countries from the WooCommerce general settings will be set.
 * **Payment Surcharge** - Choose between ‘no fee’, ‘fixed fee’, ‘percentage’ and ‘fixed fee and percentage’ payment surcharge for this gateway. Default: No fee.
@@ -380,34 +374,13 @@ You can configure the following settings for Credit Card gateway:
 * **Show Visa Icon**
 * **Show VPay Icon**
 
-## Setting up Giropay gateway
-
-After you have completed the onboarding process, follow these steps to navigate to the Giropay payment method settings:
-
-* Go to **WooCommerce  > Settings > Mollie Settings > General**.
-* Click the **Giropay** edit button under Mollie Settings.
-
-![](images/Giropay_Gateway.PNG)
-
-You can configure the following settings for Giropay gateway:
-
-![](images/Giropay_Settings.PNG)
-
-* **Enable/Disable** - Once enabled, the Giropay option will show up in checkout.
-* **Title** - This controls the title that the user sees during checkout. Default Giropay.
-* **Display logo** - Display logo on the checkout page. Default enabled.
-* **Enable custom logo** - Enable the feature to add a custom logo for this gateway. This feature will have precedence over other logo options. Default: Disabled.
-* **Description** - Payment method description that the customer will see on your checkout.
-* **Sell to specific countries** - Drop down list of all available countries. To select the  desired countries select one or several countries from the drop down list. To select all countries click on the “Select all” button, or if you wish to unselect all countries click on the “Select none” button. If the field is left empty, then the countries from the WooCommerce general settings will be set.
-* **Payment Surcharge** - Choose between ‘no fee’, ‘fixed fee’, ‘percentage’ and ‘fixed fee and percentage’ payment surcharge for this gateway. Default: No fee.
-* **Initial order status** - Select box with options Pending payment and On hold (default). Some payment methods take longer than a few hours to complete. The initial order state is then set to 'On hold'. This ensures the order is not cancelled when the setting Hold Stock (minutes) is used.
-
 ## Setting up KBC CBC Payment Button gateway
 
 After you have completed the onboarding process, follow these steps to navigate to the KBC/CBC Payment Button payment method settings:
 
-* Go to **WooCommerce  > Settings > Mollie Settings > General.**
-* Click the **KBC/CBC Payment Button** edit button under Mollie Settings.
+* Go to **WooCommerce > Settings > Mollie Settings**.
+* Open the **Payment methods** tab.
+* Click **Manage Payment Method** next to KBC/CBC Payment Button.
 
 ![](images/KBC_CBC_Payment_Button_Gateway.PNG)
 
@@ -418,7 +391,7 @@ You can configure the following settings for KBC/CBC Payment Button gateway:
 * **Enable/Disable** - Once enabled, the KBC/CBC Payment Button option will show up in checkout.
 * **Title** - This controls the title that the user sees during checkout. Default KBC/CBC Payment Button.
 * **Display logo** - Display logo on the checkout page. Default enabled.
-* **Enable custom logo** - Enable the feature to add a custom logo for this gateway. This feature will have precedence over other logo options. Default: Disabled.
+* **Upload custom logo** - Upload a custom logo file for this gateway. Leave empty to use the Mollie API logo.
 * **Description** - Payment method description that the customer will see on your checkout.
 * **Sell to specific countries** - Drop down list of all available countries. To select the  desired countries select one or several countries from the drop down list. To select all countries click on the “Select all” button, or if you wish to unselect all countries click on the “Select none” button. If the field is left empty, then the countries from the WooCommerce general settings will be set.
 * **Payment Surcharge** - Choose between ‘no fee’, ‘fixed fee’, ‘percentage’ and ‘fixed fee and percentage’ payment surcharge for this gateway. Default: No fee.
@@ -430,8 +403,9 @@ You can configure the following settings for KBC/CBC Payment Button gateway:
 
 After you have completed the onboarding process, follow these steps to navigate to the Bancontact payment method settings:
 
-* Go to **WooCommerce  > Settings > Mollie Settings > General**.
-* Click the **Bancontact** edit button under Mollie Settings.
+* Go to **WooCommerce > Settings > Mollie Settings**.
+* Open the **Payment methods** tab.
+* Click **Manage Payment Method** next to Bancontact.
 
 ![](images/Bancontact_Gateway.PNG)
 
@@ -442,7 +416,7 @@ You can configure the following settings for Bancontact gateway:
 * **Enable/Disable** - Once enabled, the Bancontact option will show up in checkout.
 * **Title**- This controls the title that the user sees during checkout. Default Bancontact.
 * **Display logo** - Display logo on the checkout page. Default enabled.
-* **Enable custom logo** - Enable the feature to add a custom logo for this gateway. This feature will have precedence over other logo options. Default: Disabled.
+* **Upload custom logo** - Upload a custom logo file for this gateway. Leave empty to use the Mollie API logo.
 * **Description** - Payment method description that the customer will see on your checkout.
 * **Sell to specific countries** - Drop down list of all available countries. To select the  desired countries select one or several countries from the drop down list. To select all countries click on the “Select all” button, or if you wish to unselect all countries click on the “Select none” button. If the field is left empty, then the countries from the WooCommerce general settings will be set.
 * **Payment Surcharge** - Choose between ‘no fee’, ‘fixed fee’, ‘percentage’ and ‘fixed fee and percentage’ payment surcharge for this gateway. Default: No fee.
@@ -452,8 +426,9 @@ You can configure the following settings for Bancontact gateway:
 
 After you have completed the onboarding process, follow these steps to navigate to the Przelewy24 payment method settings:
 
-* Go to **WooCommerce  > Settings > Mollie Settings > General**.
-* Click the **Przelewy24** edit button under Mollie Settings.
+* Go to **WooCommerce > Settings > Mollie Settings**.
+* Open the **Payment methods** tab.
+* Click **Manage Payment Method** next to Przelewy24.
 
 ![](images/Przelewy24_Gateway.PNG)
 
@@ -466,7 +441,7 @@ You can configure the following settings for Przelewy24 gateway:
 * **Enable/Disable** - Once enabled, the Przelewy24 option will show up in checkout.
 * **Title** - This controls the title that the user sees during checkout. Default Przelewy24.
 * **Display logo** - Display logo on the checkout page. Default enabled.
-* **Enable custom logo** - Enable the feature to add a custom logo for this gateway. This feature will have precedence over other logo options. Default: Disabled.
+* **Upload custom logo** - Upload a custom logo file for this gateway. Leave empty to use the Mollie API logo.
 * **Description** - Payment method description that the customer will see on your checkout.
 * **Sell to specific countries** - Drop down list of all available countries. To select the  desired countries select one or several countries from the drop down list. To select all countries click on the “Select all” button, or if you wish to unselect all countries click on the “Select none” button. If the field is left empty, then the countries from the WooCommerce general settings will be set.
 * **Payment Surcharge** - Choose between ‘no fee’, ‘fixed fee’, ‘percentage’ and ‘fixed fee and percentage’ payment surcharge for this gateway. Default: No fee.
@@ -475,8 +450,9 @@ You can configure the following settings for Przelewy24 gateway:
 
 After you have completed the onboarding process, follow these steps to navigate to the Apple Pay payment method settings:
 
-* Go to **WooCommerce  > Settings > Mollie Settings > General**.
-* Click the **Apple Pay** edit button under Mollie Settings.
+* Go to **WooCommerce > Settings > Mollie Settings**.
+* Open the **Payment methods** tab.
+* Click **Manage Payment Method** next to Apple Pay.
 
 ![](images/Apple_Pay_Gateway.PNG)
 
@@ -489,12 +465,12 @@ The following options are required to use the Apple Pay gateway:
 * **Enable/Disable** - Once enabled, the Apple Pay option will show up in checkout.
 * **Title** - This controls the title that the user sees during checkout. Default Apple Pay.
 * **Display logo** - Display logo on the checkout page. Default enabled.
-* **Enable custom logo** - Enable the feature to add a custom logo for this gateway. This feature will have precedence over other logo options. Default: Disabled.
 * **Description** - Payment method description that the customer will see on your checkout.
 
-The following options are required to use the Apple Pay Direct button:
+The following options are available for the Apple Pay direct buy buttons:
 
-* **Enable Apple Pay Button on Cart page** - Enable the Apple Pay direct buy button on the Cart page.
-* **Enable Apple Pay Button on Product page**  - Enable the Apple Pay direct buy button on the Product page.
+* **Enable Apple Pay Button on Cart page** - Enable the Apple Pay direct buy button on the Cart page. On the block cart, Mollie express checkout shows the button where it can run; otherwise the classic Apple Pay button is shown.
+* **Enable Apple Pay Button on Product page** - Enable the Apple Pay direct buy button on the Product page.
+* **Enable Apple Pay Express Button on Checkout page** - Enable the Apple Pay direct buy button in the Express Buttons section of the Checkout page. On the block checkout, Mollie express checkout shows the button where it can run; otherwise the classic Apple Pay button is shown.
 
-
+Note: the appearance of the Apple Pay button itself can also be controlled from the Checkout page editor (block editor), when using the block-based checkout.

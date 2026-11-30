@@ -62,6 +62,8 @@ To test, go to WooCommerce > Subscriptions, open one of the new subscriptions. O
 # Automatic import via script
 **This script was developed for Mollie Payments for WooCommerce 3.x. If you want to use this script, also use that version of the plugin. **
 
+> ⚠️ Compatibility note: the plugin is now at version 8.2.0 and this script has not been re-verified against current releases. It may need adjustment before it works correctly on current versions — don't assume it will run as-is.
+
 It's possible to import existing SEPA direct debit (recurring) payments into a WooCommerce shop with WooCommerce Subscriptions and Mollie Payments for WooCommerce if all required information is available. The import can be done if all required data is available in a CSV file in the correct format. Mollie provides a PHP script which can then process the CSV file and import the data into WooCommerce in the correct way.
 
 This script is offered "as is, where is", and without dedicated support (off course, you can always ask some questions). If merchants want to use this script to import subscriptions, we expect that their technical people will use this script as a starting point to build there own script that works in their specific situation.

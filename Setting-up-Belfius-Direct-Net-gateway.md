@@ -1,7 +1,6 @@
 After you have completed the onboarding process, follow these steps to navigate to the Belfius Direct Net payment method settings:
 
-* Go to **WooCommerce  > Settings > Mollie Settings > General**.
-* Click the **Belfius Direct** Net edit button under Mollie Settings.
+* Go to **WooCommerce > Settings > Payments** and click on **Belfius Direct Net** in the payment gateways list. (Alternatively, go to **WooCommerce > Settings > Mollie Settings > Payment methods** and click **Manage Payment Method** next to Belfius Direct Net.)
 
 ![](images/Belfus_Direct_Net_Gateway.PNG)
 

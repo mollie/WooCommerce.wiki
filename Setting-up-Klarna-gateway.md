@@ -1,7 +1,9 @@
-After you have completed the onboarding process, follow these steps to navigate to the Klarna Pay later payment method settings:
+This page covers the unified **Klarna** payment method (shown as "Pay with Klarna" at checkout), which Mollie enabled by default for merchants from plugin version 7.5.0 onward. It replaces the older, individual Klarna Pay later / Klarna Slice it / Klarna Pay now gateways for new setups — if you already have one of those legacy gateways enabled, it keeps working and is documented separately on the [Klarna Pay later](https://github.com/mollie/WooCommerce/wiki/Setting-up-Klarna-Pay-later-gateway) and [Klarna Slice it](https://github.com/mollie/WooCommerce/wiki/Setting-up-Klarna-Slice-it-gateway) pages.
+
+After you have completed the onboarding process, follow these steps to navigate to the Klarna payment method settings:
 
 * Go to **WooCommerce  > Settings > Mollie Settings > Payment Methods**.
-* Click the **Manage Payment Method** button next to **Klarna Pay later** edit button under **Currently Active Payment Methods**.
+* Click the **Manage Payment Method** button next to **Klarna** under **Currently Active Payment Methods**.
 
 <img alt="image" src="https://github.com/user-attachments/assets/7b99f64d-ac71-4608-9f19-69d54f7172f3" />
 
@@ -17,7 +19,7 @@ To accept payments via Klarna, all default WooCommerce checkout fields should be
 * Phone
 * Email address
 
-You can configure the following settings for the Pay with Klarna  gateway:
+You can configure the following settings for the Klarna ("Pay with Klarna") gateway:
 
 ![](images/Klarna_Pay_later_Settings.PNG)
 

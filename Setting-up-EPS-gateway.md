@@ -1,7 +1,6 @@
 After you have completed the onboarding process, follow these steps to navigate to the EPS payment method settings:
 
-* Go to **WooCommerce  > Settings > Mollie Settings > General**.
-* Click the **EPS** edit button under Mollie Settings.
+* Go to **WooCommerce > Settings > Payments** and click on **EPS** in the payment gateways list. (Alternatively, go to **WooCommerce > Settings > Mollie Settings > Payment methods** and click **Manage Payment Method** next to EPS.)
 
 ![](images/EPS_Gateway.PNG)
 
