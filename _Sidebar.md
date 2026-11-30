@@ -4,14 +4,14 @@
 
 ## Mollie Plugin Documentation
 
-* [Plugin Documentation Overview](https://help.mollie.com/hc/en-us/sections/12858723658130-Mollie-for-WooCommerce)
-* [Get Started](https://help.mollie.com/hc/en-us/sections/12858755202322-WooCommerce-Get-started) 
-* [Set up your checkout](https://help.mollie.com/hc/en-us/sections/12858739216402-WooCommerce-Set-up-your-checkout)
-* [Set up order management](https://help.mollie.com/hc/en-us/sections/12858771586066-WooCommerce-Set-up-order-management)
-* [Set up subscriptions](https://help.mollie.com/hc/en-us/sections/12858771611538-WooCommerce-Set-up-subscriptions)
-* [Go live](https://help.mollie.com/hc/en-us/sections/12858748146578-WooCommerce-Go-live)
-* [Manage orders](https://help.mollie.com/hc/en-us/sections/12858723861906-WooCommerce-Manage-orders)
-* [Troubleshoot](https://help.mollie.com/hc/en-us/sections/12858748212370-WooCommerce-Troubleshoot)
+* [Plugin Documentation Overview](https://docs.mollie.com/docs/woo-get-started)
+* [Get Started](https://docs.mollie.com/docs/woo-get-started) 
+* [Set up your checkout](https://docs.mollie.com/docs/woo-set-up-your-checkout)
+* [Set up order management](https://docs.mollie.com/docs/woo-set-up-order-management)
+* [Set up subscriptions](https://docs.mollie.com/docs/woo-set-up-subscriptions)
+* [Go live](https://docs.mollie.com/docs/woo-test-and-go-live)
+* [Manage orders](https://docs.mollie.com/docs/woo-manage-orders)
+* [Troubleshoot](https://docs.mollie.com/docs/woo-troubleshooting)
 
 ## Developer Documentation
 
